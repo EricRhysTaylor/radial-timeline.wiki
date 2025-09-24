@@ -13,12 +13,12 @@ Welcome to the Radial Timeline plugin wiki! This Obsidian plugin creates an inte
 ## Key Features
 
 - **Radial visualization** of numerically ordered scenes by acts and subplots
-- **All Scenes and Main Plot Modes to emphasize either complete scene flow or simplified Publish Stage progress
+- **All Scenes and Main Plot Mode** to emphasize either complete scene flow or simplified Publish Stage progress
 - **Interactive elements** - hover for details, click to open scene files for editing
 - **AI beats analysis** - automated scene analysis with OpenAI/Anthropic/Gemini
-- **Search** by title, character, subplot
+- **Search** by title, synopsis, character, subplot
 - **Progress tracking** with completion estimates and due dates
-- **Save the Cat beats** support with plot slices
+- **Save the Cat beats** or any other beat system with plot slices
 
 ## Getting Help
 
