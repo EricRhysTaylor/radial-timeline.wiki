@@ -20,6 +20,7 @@ Welcome to the Radial Timeline plugin wiki! This Obsidian plugin creates an inte
 
 ## Getting Help
 
+- **This Wiki**: See page on the right sidebar
 - **Documentation**: See the main [README](README.md) for detailed setup and usage
 - **Issues**: Report bugs or request features on [GitHub Issues](https://github.com/EricRhysTaylor/radial-timeline/issues)
 - **Video Guide**: Watch the [complete walkthrough](https://youtu.be/DctCvSzzZ5M) on YouTube
@@ -31,7 +32,7 @@ This plugin is designed for creative fiction writers who want a visual alternati
 - See your entire story structure at a glance
 - Track progress across multiple subplots
 - Identify pacing issues and gaps
-- Stay organized with due dates and status tracking
+- Stay organized with publish stage, due dates and status tracking
 - Get AI-powered scene analysis and feedback
 
 ## Support Development
