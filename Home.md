@@ -6,15 +6,17 @@ Welcome to the Radial Timeline plugin wiki! This Obsidian plugin creates an inte
 
 1. **Install** the plugin from Obsidian's Community Plugins
 2. **Create scenes** with `Class: Scene` in frontmatter
+3. **Create plot beats** with `Class: Plot` in frontmatter
 3. **Open timeline** via command palette or ribbon icon
 4. **Explore** your story's structure visually
 
 ## Key Features
 
-- **Radial visualization** of scenes organized by acts and subplots
-- **Interactive elements** - hover for details, click to open scenes
-- **AI beats analysis** - automated scene analysis with OpenAI/Anthropic
-- **Search and filter** by title, character, subplot, or date
+- **Radial visualization** of numerically ordered scenes by acts and subplots
+- **All Scenes and Main Plot Modes to emphasize either complete scene flow or simplified Publish Stage progress
+- **Interactive elements** - hover for details, click to open scene files for editing
+- **AI beats analysis** - automated scene analysis with OpenAI/Anthropic/Gemini
+- **Search** by title, character, subplot
 - **Progress tracking** with completion estimates and due dates
 - **Save the Cat beats** support with plot slices
 
