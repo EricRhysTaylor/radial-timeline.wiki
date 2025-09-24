@@ -25,7 +25,7 @@ You should clear the cache when:
 
 ### **What Happens When You Clear**
 - Removes all cached triplet identifiers from `processedBeatContexts`
-- Next time you run "Update beats" commands, ALL flagged scenes will be processed again
+- Next time you run "Update beats" commands, ALL flagged (BeatsUpdate = Yes) scenes will be processed again
 - You'll see "Skipped - Already processed" messages disappear
 
 The cache essentially remembers "I've already analyzed this specific scene in this specific context" and won't touch it again unless you explicitly clear the cache.
