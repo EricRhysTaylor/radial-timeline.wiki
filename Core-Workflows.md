@@ -18,7 +18,7 @@
 **Settings**: Publishing stage colors
 
 ### Zero Draft Mode
-Prevents edits to completed zero-draft scenes. Click completed scene → modal for pending edits → save ideas for later revision. Keeps you progress to new scenes instead of endlessly revising.
+Prevents edits to completed zero-draft scenes. Click completed scene → modal for pending edits → save ideas for later revision. Keeps you progress to new scenes instead of endlessly revising. See the **[Zero Draft Mode](Zero-Draft-Mode)** guide for full details.
 
 **Settings**: → Radial Timeline → Zero draft mode
 
