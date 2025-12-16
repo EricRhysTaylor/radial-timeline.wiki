@@ -83,8 +83,8 @@ Always update both:
 In recent versions of Radial Timeline:
 
 - Switch to **Narrative Mode**
-- Drag the **numbered scene squares** on the outer ring
-- Drop the scene into its new position
+- Drag the **numbered scene squares** on the outer ring (cursor becomes double arrow)
+- Drop the scene into its new position on the **numbered scene square**
 - Confirm the change when prompted
 
 This method automatically updates ordering for you.
