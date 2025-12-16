@@ -1,12 +1,12 @@
 ### Reordering Scenes
 
-Scenes in Radial Timeline can be reordered in two ways: **by renaming the scene title** or **by dragging scenes in Narrative Mode** (newer versions).
+Scenes in Radial Timeline can be reordered in two ways: **by renaming the scene title** or **by dragging scenes in Narrative Mode**.
 
 ---
 
 #### Method 1: Reorder by Scene Title (All Versions)
 
-Radial Timeline uses the **leading number in the scene title** to determine order.
+Radial Timeline uses the **leading scene number in the scene title** to determine order.
 
 Example:
 
@@ -54,6 +54,8 @@ In recent versions of Radial Timeline:
 - Drag the **numbered scene squares** on the outer ring (cursor becomes double arrow)
 - Drop the scene into its new position on the **numbered scene square**
 - Confirm the change when prompted
+
+**Note:** You can only drag a scene to another act if that act already contains at least one scene. To move a scene to an empty act, either create a new scene in that act first or manually update the `Act` field in the scene's YAML frontmatter.
 
 This method automatically updates ordering for you.
 
