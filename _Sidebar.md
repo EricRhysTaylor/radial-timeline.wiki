@@ -11,3 +11,4 @@
     *   [[Settings]]
 *   **Technical & FAQ**
     *   [[Technical]]
+    *   [[FAQ]]
