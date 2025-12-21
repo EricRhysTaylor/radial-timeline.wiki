@@ -74,7 +74,7 @@ Duration: 6 hours
 Synopsis: What happens in a few lines.
 Subplot:
   - Subplot 1
-
+  - Subplot 2
 Character:
   - "[[Character 1]]"
 Place:
@@ -82,7 +82,7 @@ Place:
 Questions:                           #Analysis Block
 Reader Emotion:
 Internal: How do the characters change?
-Type:
+Type:                                 
 Shift:
 Publish Stage: Zero
 Status: Todo
