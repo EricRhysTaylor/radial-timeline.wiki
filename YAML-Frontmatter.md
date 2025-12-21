@@ -17,8 +17,6 @@ Pending Edits:            # Notes for next revision (especially for zero draft m
 Pulse Update:             # AI-generated scene pulse analysis flag
 ```
 
-Example: If you use `Timeline: 2024-01-01` instead of `When: 2024-01-01`, create a mapping from `Timeline` to `When`.
-
 **For multiple subplots or characters, use YAML list format:**
 ```yaml
 Subplot:
@@ -29,7 +27,7 @@ Character:
   - "Mentor"
   - Child One                #No link
 Place:
-  - "[[Castle]]"            #wikilink
+  - "[[Castle]]"            #Obsidian wikilink
   - "Forest"
   - Planet Nine
 ```
@@ -101,4 +99,4 @@ Pulse Update: No
 
 If your vault already uses different frontmatter keys for scene metadata, you can map them to Radial Timeline's system keys in **Settings → Custom Metadata Mapping**.
 
-
+Example: If you use `Timeline: 2024-01-01` instead of `When: 2024-01-01`, create a mapping from `Timeline` to `When`.
