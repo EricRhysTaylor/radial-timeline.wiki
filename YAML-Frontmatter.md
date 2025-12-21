@@ -57,7 +57,7 @@ Gossamer2 Justification:
 ### Backdrop
 
 ```yaml
-Class: Backdrop                   # Used to special context events that move the plot
+Class: Backdrop                   # Used for special context events that move the plot. Appears under All Scenes outer ring in Chronologue mode.
 When:                             # Start Date time (YYYY-MM-DD HH:MM)
 End:                              # End Date time (YYYY-MM-DD HH:MM)
 Synopsis: What this special backdrop is and how it relates to the story.
@@ -79,7 +79,7 @@ Character:
   - "[[Character 1]]"
 Place:
   - "[[Earth]]"
-Questions:                           #Analsys Block
+Questions:                           #Analysis Block
 Reader Emotion:
 Internal: How do the characters change?
 Type:
