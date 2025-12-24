@@ -4,7 +4,7 @@
 *   **Story Beats**: Use story beat systems (Save the Cat, Hero's Journey, Story Grid, or Custom) to lay out the momentum scaffolding.
 *   **Backdrop**: Whether it's the sun setting for a half year (north or south pole) or a sun reigniting after centuries of dormancy in an exotic star system, mark major plot backdrop events using the special context ring placed below the outer ring.
 
-### Tracking Progress with the status grid and scene colors
+### Subplot Mode and Tracking Progress
 *   **Scene Status Colors**: In Subplot Mode, scenes are color-coded by status: Todo = plaid, Working = pink, Overdue = red, Complete = publish stage color. In Narrative and Chronologue modes, scenes display their subplot color.
 *   **Publishing Stages**: Track manuscript through Zero → Author → House → Press.
 *   **Completion Estimate Mark**: Plugin calculates target completion date based on your recent writing pace. The calculation is most accurate when the `Due` date is updated to the day of scene completion.
