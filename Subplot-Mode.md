@@ -5,13 +5,13 @@
 Subplot Mode isolates each subplot into its own radial pass, removing the combined outer ring. This mode focuses on **Author time** (your writing status) and **Publishing time** (revision stages), making it ideal for tracking progress.
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="images/screenshot3.jpeg" alt="Subplot Mode" style="width: 300px; max-width: 100%; border-radius: 8px;" />
+  <img src="images/subplot.jpeg" alt="Subplot Mode" style="width: 300px; max-width: 100%; border-radius: 8px;" />
 </div>
 
 ## Key Features
 
 *   **Single Thread Focus**: View one subplot at a time to analyze its specific arc and continuity.
-*   **3-Act Structure**: Like Narrative Mode, scenes are distributed across three acts (120° per act).
+*   **Act Structure**: Like Narrative Mode, scenes are distributed across your configured act count (default 3). Each act spans \(360° / \text{Act Count}\).
 *   **Cleaner View**: Removes story beats to reduce visual noise while you focus on workflow.
 
 ## Workflow Visualization
