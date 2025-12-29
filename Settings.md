@@ -16,7 +16,7 @@ Manage your project's milestones and status tracking.
 *   **Zero draft mode**: A focused mode for reviewing. Intercepts clicks on scenes with `Publish Stage: Zero` and `Status: Complete` to open a "Pending Edits" modal instead of the full note.
 *   **Show completion estimate**: Toggles the predicted completion tick mark on the timeline, calculated based on your recent writing pace.
 
-> [!INFO]
+> [!NOTE]
 > Learn more about workflows in [[Core-Workflows]].
 
 <a name="pov"></a>
@@ -25,7 +25,7 @@ Control how narrative perspective is visualized.
 *   **Global POV**: Sets a default Point of View mode (e.g., First Person, Third Person) for the entire project.
 *   **Scene level YAML overrides**: You can override the global default on a per-scene basis using the `POV` YAML key.
 
-> [!INFO]
+> [!NOTE]
 > See [[Advanced-YAML#point-of-view]] for configuration details and supported keywords.
 
 <a name="chronologue"></a>
@@ -34,7 +34,7 @@ Configure the time-based visualization of your story.
 *   **Chronologue duration arc cap**: Determines the maximum duration used for scaling the "duration arcs" (outer ring segments). Can be set to "Auto" or specific timeframes.
 *   **Discontinuity gap threshold**: Controls the sensitivity of the Shift Mode (Time gaps). When the gap between scenes exceeds this threshold, an ∞ symbol appears. Default is auto-calculated (3× median gap).
 
-> [!INFO]
+> [!NOTE]
 > Read more about [[Chronologue-Mode]].
 
 <a name="acts"></a>
@@ -44,7 +44,7 @@ Configure the high-level structure of your narrative ring.
 *   **Act labels**: (Optional) Define custom names for your acts (e.g., "Part 1, Part 2, Part 3").
 *   **Show act labels**: Toggle to hide labels and show only act numbers.
 
-> [!INFO]
+> [!NOTE]
 > See [[Narrative-Mode]] for details on the act structure.
 
 <a name="story-beats"></a>
@@ -54,7 +54,7 @@ Configure the structural pacing guide for your story.
 *   **Custom story beat system**: (Visible when "Custom" is selected) Define your own beat names and assign them to acts. Drag to reorder.
 *   **Create story beat template notes**: A utility button to generate empty beat notes in your source folder based on the selected system.
 
-> [!INFO]
+> [!NOTE]
 > Learn more about using beats in [[Gossamer-Mode]].
 
 <a name="yaml-templates"></a>
@@ -63,7 +63,7 @@ Manage how Radial Timeline reads and writes metadata.
 *   **Custom Metadata Mapping**: Map existing frontmatter keys in your vault (e.g., `story_date`) to the system keys (e.g., `When`) without changing your files.
 *   **Advanced YAML editor**: Enable this to customize the "Advanced" scene template. You can add, remove, or reorder optional fields while keeping the required system keys intact.
 
-> [!INFO]
+> [!NOTE]
 > *   For template customization: [[Advanced-YAML]]
 > *   For a full list of keys: [[YAML-Frontmatter]]
 
@@ -74,7 +74,7 @@ Configure custom calendars for sci-fi and fantasy worlds.
 *   **Active profile**: Selects which custom calendar profile is currently active.
 *   **Profiles**: Create and edit profiles. define day length, year length, epoch offsets, and custom month/day names.
 
-> [!INFO]
+> [!NOTE]
 > See [[Chronologue-Mode#planetary-time]] for usage details.
 
 <a name="ai"></a>
@@ -85,7 +85,7 @@ Configure the AI assistant for narrative analysis.
 *   **Model**: Select your preferred LLM (Anthropic Claude, Google Gemini, OpenAI GPT, or Local/Ollama).
 *   **API logging**: When enabled, saves detailed JSON logs of every AI request and response to the AI output folder.
 
-> [!INFO]
+> [!NOTE]
 > Learn how to interpret the analysis in [[AI-Analysis]].
 
 <a name="advanced"></a>
