@@ -1,6 +1,6 @@
 # Welcome Screen
 
-When you open Radial Timeline in an empty vault (or a vault with no scenes configured), a **Welcome Screen** greets you with a quick-start guide to get you up and running fast.
+When you open Radial Timeline in an empty vault (or a vault with no scenes configured), a **Welcome Screen** greets you with a quick-start guide to get you writing fast.
 
 <div style="display: flex; justify-content: center; margin: 20px 0;">
   <div style="text-align: center;">
@@ -9,17 +9,35 @@ When you open Radial Timeline in an empty vault (or a vault with no scenes confi
   </div>
 </div>
 
-## From Zero to Timeline
+## Get Started in a Few Steps
 
-The Welcome Screen walks you through the essentials:
+### 1. Set your source path
+Point Radial Timeline at the folder containing (or that will contain) your manuscript scene files. Go to **Settings → Core → General → Source path**, or the Welcome Screen will prompt you.
 
-1.  **Set your source path** — Point Radial Timeline at the folder containing (or that will contain) your manuscript scene files. You can do this from **Settings → Core → General → Source path**, or the Welcome Screen will prompt you.
+### 2. Create scenes
+You have two paths:
 
-2.  **Create scenes** — You have two paths:
-    *   **[[Book Designer]]** — Generate a complete manuscript scaffold with acts, subplots, characters, and optional beat notes in one click. This is the fastest way to see Radial Timeline in action.
-    *   **Manual** — Use the command palette (`Cmd/Ctrl + P`) → **Radial Timeline: Create basic scene note** or **Create advanced scene note** to add scenes one at a time.
+*   **[[Book Designer]]** — Generate a complete manuscript scaffold with acts, subplots, characters, and optional beat notes in one click. This is the fastest way to see Radial Timeline in action.
+*   **Manual** — Use the command palette (`Cmd/Ctrl + P`) → **Radial Timeline: Create basic scene note** or **Create advanced scene note** to add scenes one at a time.
 
-3.  **Explore modes** — Once you have scenes, switch between the four [[View Modes|Timeline modes]] using keyboard shortcuts `1` through `4` to see your story from different angles.
+### 3. Set up your structure
+
+*   **Acts** — Default is 3-act structure. Adjust in **Settings → Core → Acts**.
+*   **Story beats** — Activate a beat system (Save the Cat, Hero's Journey, Story Grid) or create your own custom system in **Settings → Core → Story beats system**.
+
+### 4. Explore modes
+Switch between the three primary Timeline modes using keyboard shortcuts **1** (Narrative), **2** (Publication), and **3** (Chronologue) to see your story from different angles. Once you have a zero draft, try Gossamer mode (**4**) to map out the initial AI take on your momentum graph.
+
+---
+
+## Backup & Sync
+
+Back up your Obsidian vault regularly to protect against data loss. Sync does not protect against all forms of data loss.
+
+*   **[Obsidian Backup Guide](https://help.obsidian.md/backup)**
+*   **[Obsidian Sync](https://obsidian.md/sync)** or **[Obsidian Git](https://obsidian.md/plugins?id=obsidian-git)**
+
+See [[Advanced-YAML#data-integrity--backups]] for additional recommendations.
 
 ## Next Steps
 
