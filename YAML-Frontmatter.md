@@ -5,12 +5,12 @@ This page covers scene metadata (basic and advanced), beat notes, and backdrop n
 ## Minimal Scene (Required Fields)
 
 ```yaml
-Class: Scene              # Type: Scene or Beat
+Class: Scene              # Type: Scene
 Act: 1                    # Which act (1-3)
 When:                     # Story chronology date (YYYY-MM-DD 12:34pm)
 Duration:                 # How long the scene lasts (e.g., "45 seconds", "45s", "45sec", "2 hours", "3days")
-Synopsis:                 # Concise scene summary for hovers and outlines (1-3 sentences)
-Summary:                  # AI-generated longform scene analysis for inquiry and exports
+Synopsis:                 # Concise present-tense snapshot for hovers/outlines (1-3 sentences)
+Summary:                  # Longform scene expansion (events, emotional turns, subtext, outcome)
 Subplot: Main Plot        # Single subplot (or use array format below for multiple)
 Character:                # Characters in the scene (use array format below for multiple)
 POV:                      # blank, first, you, third, omni, narrator, two, all, count
@@ -48,9 +48,10 @@ Obsidian links are supported in properties. Use the double-bracket wikilink form
 
 You can control how POV is displayed in **Settings → Point of view**.
 
-## Advanced Scene Template
+<a name="advanced-scene-template"></a>
+## Advanced Scene Set
 
-The Advanced scene template adds optional fields for deeper workflows (Story Grid, Dramatica, custom analysis, and more). This template is **customizable**.
+The Advanced Scene Set adds optional fields for deeper workflows (Story Grid, Dramatica, custom analysis, and more). This set is **customizable**.
 
 ```yaml
 Class: Scene
@@ -82,11 +83,12 @@ Pulse Update: No
 Summary Update:
 ```
 
-### Advanced YAML Editor
+<a name="advanced-yaml-editor"></a>
+### Scene Properties Editor
 
-The Advanced YAML editor lets you tailor the Advanced scene template while keeping required base keys intact. Add, remove, or reorder optional fields to match your workflow.
+The Scene properties editor lets you tailor the Advanced Scene Set while keeping required base keys intact. Add, remove, or reorder optional fields to match your workflow.
 
-*   Enable **Settings → Scene YAML templates & remapping → Advanced YAML editor**.
+*   Enable **Settings → Scene sets & remapping → Scene properties editor**.
 *   Required base keys stay locked and auto-included in order.
 *   Optional keys can be drag-reordered, renamed, deleted, or added.
 *   Use the restore icon to revert to the shipped defaults.
@@ -96,8 +98,7 @@ The Advanced YAML editor lets you tailor the Advanced scene template while keepi
 ```yaml
 Class: Beat                   # Formerly Plot, Deprecated
 Act: 1
-When:                         # Optional: Story timeline date for chronological positioning (YYYY-MM-DD HH:MM)
-Description: The first impression of your story. A snapshot before the journey begins.
+Purpose: Why this beat exists in the structure (1-2 sentences, avoid retelling scene events).
 Beat Model: Save The Cat
 Range: 0-20
 Gossamer1: 12                 # First run (oldest) - Up to 30 evaluation passes
@@ -106,7 +107,9 @@ Gossamer2: 21                 # Second run (most recent in this example)
 Gossamer2 Justification:
 ```
 
-Beat notes have their own **Beat YAML editor** in **Settings → Story beats system**. Use it to add custom keys and choose which fields appear in beat hovers. Beat YAML is stored per beat system.
+> **Beat semantics**: Beats are structural, not temporal. They do not use the `When` field — ordering comes from Act assignment and filename prefix.
+
+Beat notes have their own **Beat properties editor** in **Settings → Story beats system**. Use it to add custom keys and choose which fields appear in beat hovers. Beat properties are stored per beat system.
 
 ## Backdrop Notes (YAML)
 
@@ -114,15 +117,15 @@ Beat notes have their own **Beat YAML editor** in **Settings → Story beats sys
 Class: Backdrop                   # Used for special context events that move the plot. Appears as a dedicated ring in Chronologue mode. See also micro-backdrop rings for lighter-weight context.
 When:                             # Start Date time (YYYY-MM-DD HH:MM)
 End:                              # End Date time (YYYY-MM-DD HH:MM)
-Synopsis: What this special backdrop is and how it relates to the story.
+Context: Static world context this backdrop represents (no scene-level unfolding).
 ```
 
-Backdrop note YAML is **not customizable at this time**.
+Backdrop notes can be extended using the **Backdrop properties editor** in Settings.
 
 ## YAML Managers in Settings
 
-*   **Advanced YAML editor**: Customize the Advanced scene template (optional fields and hover metadata).
-*   **Beat YAML editor**: Customize beat note fields and beat hover metadata.
+*   **Scene properties editor**: Customize the Advanced Scene Set (optional fields and hover metadata).
+*   **Beat properties editor**: Customize beat note fields and beat hover metadata.
 *   **Custom Metadata Mapping**: Map your existing keys to Radial Timeline keys without rewriting your files.
 
 See [[Settings#yaml-templates]] and [[Settings#story-beats]] for configuration details.
@@ -140,5 +143,9 @@ The plugin automatically recognizes legacy field names, so you don't need to upd
 | Current Name | Legacy Names (still work) |
 |--------------|---------------------------|
 | `Iteration:` | `Revision:`, `Iterations:` |
+| `Purpose:` | `Description:` |
+| `Context:` | `Synopsis:` (Backdrop only) |
 
-Existing notes with old field names will continue to work. Only new notes created from templates will use the current field names.
+Beat notes do not use `When:` — they are ordered structurally by Act and filename prefix.
+
+Existing notes with old field names will continue to work. Only new notes created from sets will use the current field names.

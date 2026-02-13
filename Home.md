@@ -46,7 +46,7 @@ Narrative and Chronologue modes keep subplot colors front-and-center so you can 
   </div>
   <div style="text-align: center;">
     <img src="images/chronologue.jpeg" alt="Chronologue Mode: scenes ordered by When/Duration with overlaps and adaptive time labeling" style="width: 300px; max-width: 100%; border-radius: 8px;" />
-    <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Chronologue Mode — chronological backbone with duration arcs, overlaps, and adaptive time scale</div>
+    <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Chronologue Mode — story chronology with duration arcs and overlaps plus adaptive time scale</div>
   </div>
 </div>
 
@@ -67,5 +67,5 @@ Narrative and Chronologue modes keep subplot colors front-and-center so you can 
 *   **[[Fresh-Vault-Onboarding|Fresh Vault Onboarding]]**: Start from scratch with Book Designer and beats.
 *   **[[Existing-Vault-Onboarding|Existing Vault Onboarding]]**: Connect an existing manuscript to Radial Timeline.
 *   **[[Migrating-from-Other-Apps|Migrating from Scrivener & Other Apps]]**: How Obsidian’s markdown workflow differs from traditional writing tools.
-*   **[[Book Designer]]**: Instantly generate a manuscript template with acts, subplots, and beats.
+*   **[[Book Designer]]**: Instantly generate a manuscript set with acts, subplots, and beats.
 *   **[[Core Workflows]]**: Learn the basics of Radial Timeline.
