@@ -10,12 +10,12 @@ Act: 1                    # Which act (1-3)
 When:                     # Story chronology date (YYYY-MM-DD 12:34pm)
 Duration:                 # How long the scene lasts (e.g., "45 seconds", "45s", "45sec", "2 hours", "3days")
 Synopsis:                 # Concise present-tense snapshot for hovers/outlines (1-3 sentences)
-Summary:                  # Longform scene expansion (events, emotional turns, subtext, outcome)
+Summary:                  # Extended scene expansion (events, emotional turns, subtext, outcome)
 Subplot: Main Plot        # Single subplot (or use array format below for multiple)
 Character:                # Characters in the scene (use array format below for multiple)
 POV:                      # blank, first, you, third, omni, narrator, two, all, count
 Status: Todo              # Scene status (Todo/Working/Complete)
-Publish Stage: Zero       # Publication stage (Zero/Author/House/Press)
+Publish Stage: Zero       # Progress stage (Zero/Author/House/Press)
 Due:                      # Target completion date (YYYY-MM-DD). When setting Scene to Complete, change this to that day's date for better novel completion estimate
 Pending Edits:            # Notes for next revision (especially for zero draft mode)
 Pulse Update:             # AI-generated scene pulse analysis flag
@@ -107,7 +107,7 @@ Gossamer2: 21                 # Second run (most recent in this example)
 Gossamer2 Justification:
 ```
 
-> **Beat semantics**: Beats are structural, not temporal. They do not use the `When` field — ordering comes from Act assignment and filename prefix.
+> **Beat semantics**: Beats are structural, not temporal. They do not use the `When` field — ordering comes from Act assignment and filename prefix (`sceneInteger.minor`, for example `7.01`).
 
 Beat notes have their own **Beat properties editor** in **Settings → Story beats system**. Use it to add custom keys and choose which fields appear in beat hovers. Beat properties are stored per beat system.
 
@@ -146,6 +146,6 @@ The plugin automatically recognizes legacy field names, so you don't need to upd
 | `Purpose:` | `Description:` |
 | `Context:` | `Synopsis:` (Backdrop only) |
 
-Beat notes do not use `When:` — they are ordered structurally by Act and filename prefix.
+Beat notes do not use `When:` — they are ordered structurally by Act and filename prefix. Recommended format: fixed-width decimal minors (`1.01`, `1.02`, ...).
 
 Existing notes with old field names will continue to work. Only new notes created from sets will use the current field names.

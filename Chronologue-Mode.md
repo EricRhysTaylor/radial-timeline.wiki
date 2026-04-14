@@ -10,7 +10,7 @@
   </p>
 </a>
 
-Chronologue is one of four modes within the Timeline view. It is essential for constructing and visualizing the chronological backbone of your story — particularly valuable for non-linear narratives, mysteries, thrillers, or any story where **when events happen** differs from **when you reveal them**. The palette matches Narrative mode (subplot colors only) so the timing comparisons stay clean while Publication mode retains the Todo/Working/Overdue and publish-stage overlays.
+Chronologue is one of four modes within the Timeline view. It is essential for constructing and visualizing the chronological backbone of your story — particularly valuable for non-linear narratives, mysteries, thrillers, or any story where **when events happen** differs from **when you reveal them**. The palette matches Narrative mode (subplot colors only) so the timing comparisons stay clean while Progress mode retains the Todo/Working/Overdue and progress-stage overlays.
 
 ### Core Workflow
 1.  **Add chronological metadata**: As you create scenes, fill in the `When` field (YYYY-MM-DD HH:MM) and `Duration` field (e.g., "2 hours", "3 days", "1 week").
@@ -110,7 +110,7 @@ Chronologue mode offers two ways to layer contextual information behind your sce
 ### Backdrop Notes
 Backdrop notes visualize major contextual events — historical wars, planetary alignments, or seasonal changes — that drive your plot but aren't specific scenes.
 
-*   **Create**: Use the command **Create backdrop note** to generate a file with start/end times.
+*   **Create**: Use **Radial Timeline: Create note…** and choose **Story world** → **Backdrop** to generate a file with start/end times.
 *   **Visualize**: These appear as a dedicated ring in Chronologue mode, grounding your scenes in their temporal context.
 *   **Overlaps**: Two backdrops may overlap partially, shown with a visual plaid pattern.
 

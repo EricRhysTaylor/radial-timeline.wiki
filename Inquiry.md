@@ -129,7 +129,7 @@ Each finding includes:
 
 *   **Auto-save**: When enabled, Inquiry saves a brief after each successful run to your configured Artifact folder (default `Radial Timeline/Inquiry/Briefing`).
 *   **Embed JSON payload**: Optionally includes the raw validated JSON response in the artifact file.
-*   **Session cache**: Stores recent Inquiry sessions for fast reloads (configurable limit, default 30 sessions).
+*   **Inquire session history**: This does not affect Inquiry Briefs. It only controls Inquiry View rehydration via the Session Manager Popover, bounded by your "Remember up to" setting (max 100 sessions).
 
 ---
 

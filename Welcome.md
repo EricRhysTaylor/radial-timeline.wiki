@@ -13,7 +13,7 @@ Radial Timeline is a writing system that transforms how you visualize, organize,
 
 If you have a new empty vault, click the Radial Timeline icon in the Obsidian command palette or use the command palette (`Cmd/Ctrl + P`) to select **Radial Timeline: Open**. The welcome screen will appear. Once you've read this, you can click the **[[Book-Designer|Book Designer]]** button on the welcome screen. Book Designer lets you specify the number of scenes and scope by setting the last scene of your story, along with optional example subplots, characters, and time increments for each scene. This creates a framework model for your book and demonstrates Radial Timeline's capabilities out of the box. Use the Preview timeline and manually move scenes to customize it. Generate notes and see how it looks in the Radial Timeline. If you want to start over, just delete the files in the Obsidian File View and start over. It's fast and easy.
 
-Or you can **create your first scene** using the command palette (`Cmd/Ctrl + P`) and selecting **Radial Timeline: Create basic scene note**. This gives you a place to write immediately. Scene details—like the characters in the scene, subplot assignments can stay blank until you're ready to add them.
+Or you can **create your first scene** using the command palette (`Cmd/Ctrl + P`) and selecting **Radial Timeline: Create note…**, then choosing **Scene** → **Basic scene**. This gives you a place to write immediately. Scene details—like the characters in the scene, subplot assignments can stay blank until you're ready to add them.
 
 As your manuscript grows, you'll add new scenes, view them in the Radial Timeline, and reorganize them as needed. The timeline is where you do most things, including reordering scenes and beats. You can create new scenes from scratch or duplicate existing ones to build out your story.
 
@@ -29,6 +29,6 @@ This wiki is designed to explain all operations of the Radial Timeline plugin fo
 
 For hands-on guidance, **[[Fresh-Vault-Onboarding|Fresh Vault Onboarding]]** walks you through building a new manuscript with Book Designer and structural beats, while **[[Existing-Vault-Onboarding|Existing Vault Onboarding]]** shows how to connect notes you've already written. Once you're comfortable, **[[Core-Workflows|Core Workflows]]** reveals techniques for planning, drafting, and tracking progress across your novel.
 
-As your needs deepen, explore **[[Timeline-Modes|Timeline Modes]]** to visualize your story through Narrative, Publication, Chronologue, and Gossamer views. The **[[Inquiry]]** tools help you analyze scenes and themes, while the **[[Author-Progress-Report|Author Progress Report]]** tracks your drafting and revision momentum.
+As your needs deepen, explore **[[Timeline-Modes|Timeline Modes]]** to visualize your story through Narrative, Progress, Chronologue, and Gossamer views. The **[[Inquiry]]** tools help you analyze scenes and themes, while the **[[Author-Progress-Report|Author Progress Report]]** tracks your drafting and revision momentum.
 
 Advanced writers can dive into **[[YAML-Frontmatter|Scene YAML]]** for full schema control and custom fields, consult the **[[Commands]]** reference for command palette shortcuts, or experiment with **[[AI-Analysis|AI Analysis]]** workflows to unlock optional scene analysis features.
