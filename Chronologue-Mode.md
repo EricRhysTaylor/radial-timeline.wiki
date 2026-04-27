@@ -10,7 +10,7 @@
   </p>
 </a>
 
-Chronologue is one of four modes within the Timeline view. It is essential for constructing and visualizing the chronological backbone of your story — particularly valuable for non-linear narratives, mysteries, thrillers, or any story where **when events happen** differs from **when you reveal them**. The palette matches Narrative mode (subplot colors only) so the timing comparisons stay clean while Progress mode retains the Todo/Working/Overdue and progress-stage overlays.
+Chronologue is one of four modes within the Radial Timeline View. It is essential for constructing and visualizing the chronological backbone of your story — particularly valuable for non-linear narratives, mysteries, thrillers, or any story where **when events happen** differs from **when you reveal them**. The palette matches Narrative mode (subplot colors only) so the timing comparisons stay clean while Progress mode retains the Todo/Working/Overdue and progress-stage overlays.
 
 ### Core Workflow
 1.  **Add chronological metadata**: As you create scenes, fill in the `When` field (YYYY-MM-DD HH:MM) and `Duration` field (e.g., "2 hours", "3 days", "1 week").
@@ -50,6 +50,7 @@ Some authors choose to organize scenes in manuscript/narrative order, but Chrono
 
 Chronologue mode includes three sub-modes, each rendering a distinct wireframe overlay. Only one sub-mode can be active at a time.
 
+<a name="shift-sub-mode"></a>
 ### Shift sub-mode (bones view)
 - Toggle with **Shift** (or Caps Lock) to strip the overlays and see the raw chronological scaffold.
 - Gray wireframe. Click any two scenes to measure elapsed story time; keep clicking to update the arc.
@@ -60,6 +61,7 @@ Chronologue mode includes three sub-modes, each rendering a distinct wireframe o
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Shift sub-mode — gray wireframe view</div>
 </div>
 
+<a name="alt-sub-mode"></a>
 ### Alt sub-mode (alien/planetary overlay)
 - Use **Alt** to enter the planetary wireframe for your active local time profile.
 - Alt+Shift mirrors the Shift sub-mode but tinted red for alien time — great for comparing Earth vs local calendars.
@@ -70,6 +72,7 @@ Chronologue mode includes three sub-modes, each rendering a distinct wireframe o
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Alt sub-mode — planetary wireframe overlay</div>
 </div>
 
+<a name="runtime-sub-mode"></a>
 <a name="runtime-mode-pro"></a>
 ### Runtime sub-mode ✦ Pro
 
@@ -103,6 +106,7 @@ The Runtime sub-mode replaces elapsed story time with **runtime duration arcs** 
 
 ---
 
+<a name="backdrop-notes-and-micro-backdrop-rings"></a>
 ## Backdrop Notes & Micro-backdrop Rings
 
 Chronologue mode offers two ways to layer contextual information behind your scenes.
@@ -126,6 +130,7 @@ For lighter-weight context that doesn't need its own note file, **micro-backdrop
 
 ---
 
+<a name="planetary-time"></a>
 ### Planetary Time
 
 For sci-fi and fantasy authors, Chronologue mode includes a **Planetary Time** system. While Radial Timeline requires Earth time (Gregorian calendar) for its internal logic and physics, you can create custom "Local Time" profiles to translate these dates into your world's calendar.

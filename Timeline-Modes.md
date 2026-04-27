@@ -1,4 +1,4 @@
-Radial Timeline has two co-equal **[[Views]]**: the Timeline view and the Inquiry view. Within the Timeline view, four **modes** let you examine your story from different structural perspectives. Switch modes using the keyboard shortcuts or the top-right navigation.
+Radial Timeline has two co-equal **[[Views]]**: the [[Radial-Timeline-View|Radial Timeline View]] and the [[Inquiry-View|Inquiry View]]. Within the Radial Timeline View, four **modes** let you examine your story from different structural perspectives. Switch modes using the keyboard shortcuts or the top-right navigation.
 
 ### Progress Mode (keyboard 1)
 Isolates each subplot into its own unitary radial pass — no combined outer ring — so you can focus on one thread at a time. Scenes inherit the author workflow palette (Todo plaid, Working pink, Overdue red, Complete = progress-stage color) along with progress-stage indicators. Removes story beats for a cleaner view. Structured around your configured **act count** (default 3) with acts spanning equal segments of the 360° circle. Emphasizes **Author time** (writing status) and **Progress stages** (revision stages) and completion readiness. Use the top-right navigation or keyboard 1 to cycle between subplots.
@@ -30,5 +30,5 @@ Visualizes beat-level scoring across your active story beat system. Gossamer sup
 ---
 <div style="text-align: center; margin: 20px 0;">
   <img src="images/navigation.png" alt="Navigating in Radial Timeline" style="width: 235; max-width: 100%;" />
-  <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Mode navigation in the Timeline view</div>
+  <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Mode navigation in the Radial Timeline View</div>
 </div>

@@ -207,7 +207,7 @@ Generate shareable, spoiler-safe progress graphics for social media, crowdfundin
 <a name="social-media-publishing"></a>
 #### Sharing & Automation
 *   **Update Frequency**: How often to auto-update the live embed file. Options: Manual Only, Daily, Weekly, or Monthly. "Manual" requires clicking the update button in the Author Progress Report modal.
-*   **Refresh Alert Threshold**: Days before showing a refresh reminder in the Timeline view (1-90 days, default 30). Only shown when Update Frequency is set to Manual.
+*   **Refresh Alert Threshold**: Days before showing a refresh reminder in the Radial Timeline View (1-90 days, default 30). Only shown when Update Frequency is set to Manual.
 *   **Embed File Path**: Location for the "Live Embed" SVG file. Must end with `.svg`. Default: `Radial Timeline/Social/book/apr-default-manual-medium.svg`.
 *   **Auto-update embed paths**: When size or schedule changes, update default and campaign embed paths if they still match the default pattern.
 
@@ -254,12 +254,12 @@ Create multiple APR configurations for different platforms (Kickstarter, Patreon
 ## Inquiry Tab
 
 ### Inquiry
-Configure how Inquiry scans, stores, and annotates briefs. See [[Inquiry]] for full feature documentation.
+Configure how Inquiry scans, stores, and annotates briefings. See [[Inquiry]] for full feature documentation.
 
-**Artifacts & auto-save:**
-*   **Artifact folder**: Where Inquiry briefs are stored when auto-save is enabled (default `Radial Timeline/Inquiry/Briefing`).
-*   **Embed JSON payload in Artifacts**: Includes the validated Inquiry JSON payload in the Artifact file.
-*   **Auto-save Inquiry briefs**: Save a brief automatically after each successful Inquiry run.
+**Briefings & auto-save:**
+*   **Briefing folder**: Where Inquiry markdown briefings are stored when auto-save is enabled (default `Radial Timeline/Inquiry/Briefing`).
+*   **Embed JSON payload in briefings**: Includes the validated Inquiry JSON payload in the saved briefing.
+*   **Auto-save Inquiry briefings**: Save a briefing automatically after each successful Inquiry run.
 
 **Action notes:**
 *   **Write Inquiry action notes to scenes**: Append Inquiry action notes to the target YAML field on hit scenes.

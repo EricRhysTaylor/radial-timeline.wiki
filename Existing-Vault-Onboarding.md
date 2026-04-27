@@ -15,7 +15,7 @@ This page covers the existing vault flow. If you are starting fresh, see [[Fresh
 3. Keep non-scene notes outside the Source path if you want them ignored.
 
 ## 2. Map your metadata
-- Minimum fields for Timeline view: `Class: Scene`, `Act`, `Synopsis`, `Subplot`.
+- Minimum fields for Radial Timeline View: `Class: Scene`, `Act`, `Synopsis`, `Subplot`.
 - Chronologue mode needs `When` and `Duration` to place scenes in time.
 - Progress mode needs `Status` and `Publish Stage` for progress tracking.
 - If your frontmatter uses different keys, use **Settings -> Custom Metadata Mapping**.

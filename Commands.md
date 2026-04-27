@@ -17,8 +17,8 @@ Type "Radial Timeline" to filter the list.
 
 | Command | Description | Documentation |
 | :--- | :--- | :--- |
-| **Open** | Opens the main Timeline view. | [[Home#getting-started]] |
-| **Search timeline** | Opens the search bar in the Timeline view to filter scenes by text across multiple fields. | [[How-to#search]] |
+| **Open** | Opens the main Radial Timeline View. | [[Radial-Timeline-View|Radial Timeline View]] |
+| **Search timeline** | Opens the search bar in the Radial Timeline View to filter scenes by text across multiple fields. | [[How-to#search]] |
 | **Manage subplots** | Opens the Subplot Manager to rename or delete subplots in bulk across all scene files. | [[How-to#manage-subplots-in-bulk]] |
 | **Book designer** | Opens Book Designer to generate a manuscript set with acts, subplots, and beats. | [Book Designer](Book-Designer) |
 | **Timeline order** | Opens the Timeline Repair wizard to fix chronological ordering, sync patterns, and repair frontmatter. | — |
@@ -50,7 +50,7 @@ Type "Radial Timeline" to filter the list.
 
 | Command | Description | Documentation |
 | :--- | :--- | :--- |
-| **Open Inquiry** | Opens the Inquiry view — the second of two views in Radial Timeline — for corpus-level story analysis. | [[Inquiry]] |
+| **Open Inquiry** | Opens the Inquiry View for corpus-level story analysis. | [[Inquiry-View|Inquiry View]] |
 | **Inquiry Omnibus Pass** | Runs all enabled Inquiry questions across configured scopes in a single batch. | [[Inquiry]] |
 
 ### Pro & Social
