@@ -10,7 +10,7 @@ Gossamer Mode visualizes beat-level scoring across your active story beat system
 
 **Timeline mode**: Gossamer (key **4**)
 **Command**: `Gossamer score manager`
-**Settings**: [[Settings#story-beats|Story beats system]]
+**Settings**: [Story beats system](Settings#story-beats)
 
 <div style="text-align: center; margin: 20px 0;">
   <img src="images/gossamer.jpeg" alt="Gossamer with saved runs and signal controls" style="width: 400; max-width: 100%;" />

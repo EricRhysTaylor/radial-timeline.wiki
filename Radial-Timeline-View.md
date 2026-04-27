@@ -8,10 +8,10 @@ The Radial Timeline View is the main authoring and analysis workspace in Radial 
 
 The Radial Timeline View arranges your manuscript as a radial workspace and lets you switch between four modes depending on the question you are asking:
 
-*   [[Progress-Mode|Progress Mode]] — drafting status, revision stages, and completion tracking
-*   [[Narrative-Mode|Narrative Mode]] — manuscript reading order and visual scene reordering
-*   [[Chronologue-Mode|Chronologue Mode]] — story-world chronology, time gaps, and duration relationships
-*   [[Gossamer-Mode|Gossamer Mode]] — beat-level scoring across Momentum, Tension, Activity, and Interiority
+*   [Progress Mode](Progress-Mode) — drafting status, revision stages, and completion tracking
+*   [Narrative Mode](Narrative-Mode) — manuscript reading order and visual scene reordering
+*   [Chronologue Mode](Chronologue-Mode) — story-world chronology, time gaps, and duration relationships
+*   [Gossamer Mode](Gossamer-Mode) — beat-level scoring across Momentum, Tension, Activity, and Interiority
 
 ## Working in the View
 
@@ -21,7 +21,7 @@ Use the Radial Timeline View when you want to:
 *   compare subplot balance and structure
 *   check chronology and elapsed time
 *   score beats and compare Gossamer runs
-*   review scene-level AI feedback via [[AI-Pulse-Analysis|AI Pulse Triplet Analysis]]
+*   review scene-level AI feedback via [AI Pulse Triplet Analysis](AI-Pulse-Analysis)
 
 ## Modes
 

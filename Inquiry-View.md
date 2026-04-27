@@ -28,4 +28,4 @@ Use Inquiry View when you want to:
 
 ## Full Guide
 
-See [[Inquiry]] for the detailed feature guide and the operational sections for Minimap, Corpus Manager, Briefing Manager, AI Engine Popover, briefings, and prompts.
+See [Inquiry](Inquiry) for the detailed feature guide and the operational sections for Minimap, Corpus Manager, Briefing Manager, AI Engine Popover, briefings, and prompts.

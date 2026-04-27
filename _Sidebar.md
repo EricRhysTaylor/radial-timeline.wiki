@@ -26,7 +26,6 @@
         *   [Planetary Calendar](Chronologue-Mode#alt-sub-mode)
         *   [Runtime](Chronologue-Mode#runtime-sub-mode)
         *   [Backdrop](Chronologue-Mode#backdrop-notes-and-micro-backdrop-rings)
-        *   [Planetary Time](Chronologue-Mode#planetary-time)
     *   [Gossamer Mode](Gossamer-Mode)
         *   [Signals](Gossamer-Mode#signals)
         *   [Manual Entry](Gossamer-Mode#manual-entry)

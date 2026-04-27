@@ -8,7 +8,7 @@ The Radial Timeline View is the primary visual workspace for scenes, structure, 
 
 **Open**: Command palette → **Radial Timeline: Open**, or click the shell icon in the ribbon.
 
-**Full guide**: [[Radial-Timeline-View|Radial Timeline View]]
+**Full guide**: [Radial Timeline View](Radial-Timeline-View)
 
 ## Inquiry View
 
@@ -16,13 +16,13 @@ The Inquiry View is the manuscript-level analysis workspace. It focuses on corpu
 
 **Open**: Command palette → **Radial Timeline: Open Inquiry**, or click the waves icon in the ribbon.
 
-**Full guide**: [[Inquiry-View|Inquiry View]]
+**Full guide**: [Inquiry View](Inquiry-View)
 
 ## Working with Both Views
 
 The two views complement each other at different altitudes:
 
-*   **Radial Timeline View** — Scene-level work: writing, ordering, tracking status, chronology, beats, and [[AI-Pulse-Analysis|AI Pulse Triplet Analysis]].
+*   **Radial Timeline View** — Scene-level work: writing, ordering, tracking status, chronology, beats, and [AI Pulse Triplet Analysis](AI-Pulse-Analysis).
 *   **Inquiry View** — Manuscript-level work: corpus controls, briefings, scene citations, and structural analysis across one book or a saga.
 
 A typical workflow might be: draft and arrange scenes in the Radial Timeline View, then open Inquiry View to check the structural health of your manuscript.

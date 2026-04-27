@@ -1,6 +1,6 @@
 # Inquiry
 
-Inquiry is the main operating guide for the Inquiry View. While the [[Radial-Timeline-View|Radial Timeline View]] focuses on scene-level work, Inquiry takes a higher-altitude perspective — scanning your manuscript corpus and worldbuilding to surface structural signals, loose ends, continuity issues, and pressure gaps across a book or saga.
+Inquiry is the main operating guide for the Inquiry View. While the [Radial Timeline View](Radial-Timeline-View) focuses on scene-level work, Inquiry takes a higher-altitude perspective — scanning your manuscript corpus and worldbuilding to surface structural signals, loose ends, continuity issues, and pressure gaps across a book or saga.
 
 <div style="text-align: center; margin: 20px 0;">
   <img src="images/inquiry-view.png" alt="The Inquiry visual interface with Flow and Depth rings" style="width: 500px; max-width: 100%; border-radius: 8px;" />
@@ -16,7 +16,7 @@ Inquiry sends your manuscript corpus to an AI provider and asks structured quest
 *   `Open Inquiry` — Opens the Inquiry view
 *   `Inquiry Omnibus Pass` — Runs all enabled questions in a single batch
 
-**Settings**: [[Settings#inquiry]]
+**Settings**: [Inquiry settings](Settings#inquiry)
 
 ---
 
@@ -133,7 +133,7 @@ Inquiry builds a "corpus" from your manuscript files before sending them to the 
 | **Summary** | `Summary` field only | Lower token usage while preserving high-level context |
 | **None** | Excluded entirely | Reference notes, worldbuilding docs you want to skip |
 
-Configure per-class material modes in [[Settings#inquiry-sources]].
+Configure per-class material modes in [Inquiry sources](Settings#inquiry-sources).
 
 ### Corpus Content (CC) Thresholds
 
@@ -146,7 +146,7 @@ The Corpus system classifies notes by word count to help you spot thin content:
 | Medium | ≥ 300 words |
 | Substantive | ≥ 1,000 words |
 
-When **Highlight completed docs with low substance** is enabled, completed notes that remain Empty or Sketchy are flagged. Adjust thresholds in [[Settings#inquiry-corpus]].
+When **Highlight completed docs with low substance** is enabled, completed notes that remain Empty or Sketchy are flagged. Adjust thresholds in [Corpus (CC)](Settings#inquiry-corpus).
 
 ---
 
@@ -205,7 +205,7 @@ Inquiry can also produce **Briefing Articles** — HTML-formatted presentation o
 
 Inquiry can write findings directly into your scene frontmatter:
 
-*   **Enable**: Toggle **Write Inquiry action notes to scenes** in [[Settings#inquiry]].
+*   **Enable**: Toggle **Write Inquiry action notes to scenes** in [Inquiry settings](Settings#inquiry).
 *   **Target field**: Findings are appended to the configured YAML field (default `Pending Edits`).
 *   **Purge**: Use the purge function in the Inquiry view to remove all Inquiry-generated action notes from scenes.
 
@@ -222,7 +222,7 @@ Inquiry comes with built-in prompt questions for each zone. You can also add cus
 *   Toggle individual questions on/off.
 *   Reset to built-in defaults using the restore button.
 
-Configure prompts in [[Settings#inquiry-prompts]].
+Configure prompts in [Inquiry prompts](Settings#inquiry-prompts).
 
 ---
 
@@ -235,7 +235,7 @@ Control which vault content Inquiry can access:
 *   **Class scope**: Filter which YAML `Class` values are scanned. Use `/` to allow all classes.
 *   **Presets**: Choose Default (recommended), Light (fast, lower token usage), or Deep (comprehensive, higher token usage).
 
-Configure sources in [[Settings#inquiry-sources]].
+Configure sources in [Inquiry sources](Settings#inquiry-sources).
 
 ---
 
@@ -244,5 +244,5 @@ Configure sources in [[Settings#inquiry-sources]].
 *   Start with **Book** scope and a single question to calibrate before running an Omnibus Pass.
 *   Use **Summary** material mode for large manuscripts to reduce token usage while maintaining context.
 *   Review the **token estimate** indicator before running — amber and red tiers indicate high token consumption.
-*   Combine Inquiry findings with [[AI-Pulse-Analysis|AI Pulse Triplet Analysis]] for both macro and micro-level feedback.
+*   Combine Inquiry findings with [AI Pulse Triplet Analysis](AI-Pulse-Analysis) for both macro and micro-level feedback.
 *   Inquiry works best when you calibrate scope, corpus, and prompt count before running larger passes.
