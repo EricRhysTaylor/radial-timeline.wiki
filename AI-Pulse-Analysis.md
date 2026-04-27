@@ -7,7 +7,7 @@
 
 The Pulse Triplet Analysis is the key first line of defense in stress testing the manuscript from a developmental editor's viewpoint.
 
-**Modes**: Progress mode (key 1), Narrative mode (key 2), Chronologue mode (key 3)
+**Modes**: Progress mode (key `1`), Narrative mode (key `2`), Chronologue mode (key `3`)
 **Command**: `Scene pulse analysis (manuscript order)`, `Scene pulse analysis (subplot order)`
 **Settings**: `AI LLM for scene analysis`
 
@@ -16,38 +16,30 @@ The Pulse Triplet Analysis is the key first line of defense in stress testing th
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">AI Pulse Triplet Analysis</div>
 </div>
 
-## Local LLM / Ollama Guide
+## Supported Providers
 
-The AI Pulse Triplet Analysis feature in Radial Timeline is a powerful tool that reads your current scene along with the previous and next scenes to analyze narrative flow. Because this task is complex, using a Local LLM (via Ollama, LM Studio, etc.) requires a bit of specific configuration to get good results.
+Pulse currently works best with the hosted AI providers:
 
-### 1. Context Window is Critical
-The plugin sends **three full scenes** to the AI at once (Previous + Current + Next) to ensure the analysis is contextually aware.
-*   **The Math**: If your scenes average 2,000 words, that is ~6,000 words of input, plus the system instructions.
-*   **Requirement**: You must use a model with a context window of **at least 8k tokens**.
-*   **Recommendation**: Models with **16k** or **32k** context windows are safer to avoid the text being cut off mid-stream.
-    *   *Good choices*: **Llama 3.1** (128k context), **Mistral** (32k), or **Qwen 2.5**.
+*   **Anthropic Claude**
+*   **OpenAI GPT**
+*   **Google Gemini**
 
-### 2. Strict Instruction Following (JSON)
-The plugin requires the AI to output **pure, valid JSON**. If the AI adds conversational filler (e.g., *"Here is the analysis you requested..."*) or messes up the brackets, the plugin will fail to parse the results.
-*   **Avoid Base Models**: Do not use raw "base" models.
-*   **Use Instruct/Chat Models**: Always select the "Instruct" or "Chat" versions of models (e.g., `llama3.1:8b-instruct`), as they are trained to follow formatting rules strictly.
+Local/OpenAI-compatible setups are documented separately in [Local LLM](Local-LLM). For Pulse itself, use the hosted providers above for now.
 
-### 3. Recommended Models
-For the best balance of speed and accuracy on consumer hardware (like a MacBook Pro or a PC with a good GPU):
+## Why Pulse Is Strict
 
-*   **Llama 3.1 8B**: A fantastic all-rounder. Fast, smart enough for narrative analysis, and has a massive context window.
-*   **Mistral 7B / Nemo**: Excellent reasoning capabilities and very compliant with instructions.
+Pulse reads your **previous**, **current**, and **next** scenes together so it can judge transitions, narrative pressure, and local story flow rather than isolated scene quality.
 
-> [!NOTE]
-> Larger models (like 70B parameters) will provide analysis comparable to GPT-4 or Claude 3.5 Sonnet but require significant hardware (e.g., Mac Studio with 64GB+ RAM or dual RTX 3090s).
+That means the provider must do two things reliably:
 
-### 4. Troubleshooting
-*   **"JSON Parse Error"**: This usually means the model tried to "talk" to you instead of just giving the data. Try a different model or ensure you are using an "Instruct" version.
-*   **Incomplete Analysis**: If the analysis stops halfway through, your context window might be too small. Check your local server settings (e.g., in Ollama or LM Studio) to ensure the context limit isn't set to a low default like 2048 or 4096.
+*   handle a larger prompt that includes three scene bodies plus instructions
+*   return clean structured output that Radial Timeline can parse into hover metadata
 
-### 5. Required JSON Response Format
+Hosted providers are the supported path here because they are currently the most reliable at both.
 
-For users developing custom integrations or troubleshooting local LLM responses, here is the **exact JSON schema** the plugin expects. The LLM must return **only** this JSON structure with no additional text.
+## Expected Output Shape
+
+Radial Timeline expects structured Pulse output in this shape:
 
 ```json
 {
@@ -115,11 +107,11 @@ Each array item must have:
     *   `?` = Neutral/uncertain
 
 > [!IMPORTANT]
-> The response must be **pure JSON only**—no markdown code fences, no preamble like "Here is the analysis...", no trailing commentary. If the model wraps the JSON in \`\`\`json blocks, the plugin will attempt to strip them, but raw JSON is preferred.
+> Pulse depends on structured output. If the provider returns malformed or incomplete data, the scene hover analysis will not populate correctly.
 
 ---
 
-**Example from Pride & Prejudice**
+## Example
 
 ```YAML
 previousSceneAnalysis:
@@ -137,5 +129,3 @@ nextSceneAnalysis:
   - Social Embarrassment + / Elizabeth's anxiety here is fully realized by mother's behavior.
   - Darcy's Attraction + / His interest in her 'fine eyes' escalates significantly.
 ```
-
-The cloud providers (Claude, Gemini, GPT-4) remain the recommended option as they have the highest intelligence and reliably follow the json return formatting.
