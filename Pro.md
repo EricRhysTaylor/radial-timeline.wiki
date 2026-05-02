@@ -48,9 +48,9 @@ Runtime Estimation analyzes your scenes to calculate realistic duration estimate
 
 ## Advanced Publishing Layouts
 
-*Extend the Core publishing flow with advanced Pandoc layouts.*
+*Extend the Core publishing flow with extra Pandoc layouts and deeper publishing customization.*
 
-Core includes the standard publishing setup and Core PDF layouts. Pro adds advanced bundled layouts, imported LaTeX templates, and specialized formats.
+Core already includes Pandoc-based PDF export and the bundled Core publishing layouts. Pro adds extra bundled layouts, imported LaTeX templates, and deeper publishing customization.
 
 **Supported formats:**
 - **Screenplay** — Industry-standard screenplay formatting

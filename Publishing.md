@@ -1,5 +1,7 @@
 Radial Timeline turns your scene notes into a finished manuscript using **Pandoc** and **LaTeX**. You pick a template that defines the look of the page — fonts, headers, chapter openers, part dividers — and the plugin assembles your scenes into that format and hands the result to Pandoc to produce a PDF.
 
+**Core includes Pandoc-based PDF export.** Core users can export PDFs with the bundled Core publishing layouts. **Pro** extends that system with extra templates and more advanced publishing customization.
+
 This page covers:
 - The template catalog (what's bundled and what each one looks like)
 - Installing, duplicating, and importing templates
@@ -16,6 +18,8 @@ This page covers:
 ## Template Catalog
 
 Bundled templates live in **Settings → Publish → PDF Styles**. Each row shows a status pill (**Installed** / **Not installed**), a preview card, and buttons for **Install** and **Duplicate**.
+
+Core includes the standard publishing layouts needed for Pandoc PDF export. Pro adds additional advanced layouts and deeper template customization/import workflows.
 
 ### Novel templates
 

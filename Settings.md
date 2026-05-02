@@ -323,7 +323,7 @@ Everything you need to go from draft to finished manuscript.
 *   **Novel Manuscript** — Standard submission format for prose
 
 > [!NOTE]
-> Core includes the standard publishing setup and Core PDF layouts. Pro adds advanced layouts, imported templates, and expanded publishing controls. See [Publishing](Publishing) for the full guide — template catalog, Book Details, BookMeta-backed page slots, the `Chapter:` field, and scene opener heading options.
+> Core includes the standard publishing setup, Pandoc PDF export, and bundled Core PDF layouts. Pro adds extra templates, imported-template support, and deeper publishing customization. See [Publishing](Publishing) for the full guide — template catalog, Book Details, BookMeta-backed page slots, the `Chapter:` field, and scene opener heading options.
 
 ---
 
