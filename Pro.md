@@ -2,6 +2,8 @@
 
 Pro Mode extends Radial Timeline with deeper analysis, polished exports, campaign tools, and specialized visualization modes. The core writing experience remains free — Pro adds capabilities for authors ready to go further.
 
+This page is also the main reference page for the **PRO** settings tab.
+
 > **Early Access**: During the Open Beta, all Pro features are available free to early adopters. Your feedback shapes the future of Radial Timeline. When paid licensing launches, early supporters may receive special perks.
 
 ---
@@ -42,7 +44,7 @@ Runtime Estimation analyzes your scenes to calculate realistic duration estimate
 - `(runtime: 3m)`
 - `(allow 5 minutes)` — for demos, podcasts, presentations
 
-> **Settings**: [Runtime estimation](Settings#runtime-estimation)
+> **Settings**: [Runtime estimation](Settings-Core#runtime-estimation)
 
 ---
 
@@ -63,7 +65,7 @@ Core already includes Pandoc-based PDF export and the bundled Core publishing la
 - Output to your export folder alongside analysis files
 
 > **Full guide**: [Publishing](Publishing) — template catalog, Modern Classic setup, Chapters, Parts, act epigraphs.
-> **Settings**: [Publish](Settings#publish)
+> **Settings**: [Publish](Publishing)
 
 ---
 
@@ -80,7 +82,7 @@ Campaign Manager lets you manage multiple APR configurations for different platf
 - **Manual reveal options** - Toggle acts, subplots, status colors, and percent display when Teaser Reveal is disabled
 - **Teaser Reveal presets** - Slow (15/40/70), Standard (10/30/60), Fast (5/20/45), or custom thresholds
 
-> **Settings**: [Social](Settings#social)
+> **Settings**: [Social](Author-Progress-Report)
 
 ---
 

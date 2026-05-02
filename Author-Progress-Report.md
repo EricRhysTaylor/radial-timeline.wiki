@@ -2,6 +2,8 @@
 
 The Author Progress Report is a shareable, spoiler-safe graphic that shows your book's progress without revealing story details. Perfect for Kickstarter updates, Patreon posts, newsletters, and social media.
 
+This page is also the main reference page for the **Social** settings tab.
+
 <div style="text-align: center; margin: 20px 0;">
   <img src="images/Author progress report.png" alt="Author Progress Report modal with preview and export options" style="width: 500px; max-width: 100%; border-radius: 8px;" />
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Author Progress Report — configure, preview, and export your progress graphic</div>
@@ -81,6 +83,15 @@ You can click the middle stages in the preview (Scenes, Colors) to skip them and
 - **Theme Contrast**: Light or dark strokes for visibility against your background
 - **Book/Author Color**: Color for the perimeter text ring
 - **Branding Color**: Color for the "RT" badge
+
+## Live Embed And Refresh
+
+The Social tab also controls the APR live embed/export behavior:
+
+*   **Update Frequency**: Manual Only, Daily, Weekly, or Monthly auto-updates.
+*   **Refresh Alert Threshold**: Days before showing a refresh reminder in the Radial Timeline View.
+*   **Embed File Path**: Location for the live embed SVG file.
+*   **Auto-update embed paths**: Updates default embed paths when size or schedule changes and the path still matches the default pattern.
 
 ## Campaigns (Pro)
 
