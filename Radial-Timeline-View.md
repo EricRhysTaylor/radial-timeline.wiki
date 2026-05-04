@@ -41,4 +41,9 @@ See the individual mode pages for full behavior and controls.
 
 The tab title bar includes a book selector. Choose an individual Book Manager profile to focus the timeline on one manuscript, or choose **Saga** to view all configured books together in Narrative Mode.
 
+<div style="text-align: center; margin: 20px 0;">
+  <img src="images/tab-bar-actions.png" alt="Radial Timeline tab bar actions and book selector" style="width: 720px; max-width: 100%; border-radius: 8px;" />
+  <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Tab title bar actions — book selector, mode controls, and quick view actions</div>
+</div>
+
 Saga scope is intended for multi-book structure checks: act balance, subplot distribution, and series-wide scene order. Other timeline modes remain book-focused.
