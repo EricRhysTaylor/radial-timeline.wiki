@@ -1,4 +1,4 @@
-The Core tab is the main structural control center for Radial Timeline. It covers book profiles, progress tracking, story beats, chronology, scene properties, POV, planetary time, and timeline color systems.
+The Core tab is the main structural control center for Radial Timeline. It covers book profiles, progress tracking, runtime estimation, story beats, scene properties, chronology, POV, planetary time, and ring colors.
 
 ## Books
 
@@ -9,8 +9,6 @@ The Core tab is the main structural control center for Radial Timeline. It cover
 *   **Reorder books**: Drag books to control saga order.
 *   **Create draft**: Make a sibling draft copy of a book folder and add it as a new book profile.
 *   **Remove profile**: Deletes the profile only. It does not delete files.
-*   **Logs & generated files output folder**: Storage location for AI logs and local LLM reports (default `Radial Timeline/Logs`).
-*   **Export folder**: Destination for manuscript, outline, and cue card exports — Markdown, PDF, beat sheets, and index cards (default `Radial Timeline/Export`).
 
 ## Progress And Status
 
@@ -77,7 +75,7 @@ Configure the structural pacing guide for your story.
 
 *   **Story beats system**: Select a preset structure (**Save The Cat**, **Hero's Journey**) or choose **Custom**.
 *   **Custom story beat system editor**: Name your beat system, add beats, assign each beat to an act, and drag to reorder.
-*   **Create sets**: Generate beat notes in the active book folder.
+*   **Create beat notes**: Generate beat notes in the active book folder.
 *   **Beat filename numbering**: Generated beat notes use decimal minor prefixes (for example, `7.01 Midpoint.md`) so scene integer slots remain canonical.
 *   **Repair beat notes**: Updates frontmatter (`Act`, `Beat Model`, `Class`) only. Does not rename files.
 *   **Beat properties editor**: Customize additional beat properties and choose which fields appear in beat hover metadata. Stored per beat system.
@@ -98,19 +96,22 @@ Configure the high-level structure of your narrative ring.
 > [!NOTE]
 > See [Narrative Mode](Narrative-Mode) for how acts render in the timeline.
 
-<a name="scene-properties-and-remapping"></a>
-## Scene Properties And Remapping
+<a name="scene-properties"></a>
+## Scene Properties
 
-Manage how Radial Timeline reads and maintains scene metadata.
+Manage the scene note properties that Radial Timeline maintains and shows in hover metadata.
 
-*   **Custom Metadata Mapping**: Map existing frontmatter keys in your vault (for example, `story_date`) to RT system keys (for example, `When`) without changing your files.
-*   **Scene properties editor**: Customize the advanced scene properties, add optional fields, and control hover metadata icons/order.
+*   **Core properties**: Always included in scene notes and maintained automatically.
+*   **Advanced properties**: Optional scene note properties you can enable, edit, and reveal in hover.
+*   **Scene hover preview**: Preview how enabled scene note properties appear in hover metadata.
+*   **Scene note maintenance**: Check notes, add missing properties, add missing IDs, reorder maintained properties, and clean up duplicate IDs.
 
 Important behavior:
 
 *   RT-maintained scene normalization only manages the **core** and current **advanced** scene-property fields.
 *   External or foreign YAML properties from other plugins or your own custom workflows are **not deleted** by scene-property maintenance.
 *   During reorder, foreign keys stay anchored to the RT-managed item directly above them instead of being dumped into a generic end block.
+*   **Remap frontmatter field keys** now lives in [Settings → Advanced → Configuration](Settings-Advanced#configuration).
 
 > [!NOTE]
 > Use [Scene Properties (Core + Advanced)](YAML-Frontmatter) for the full schema and examples.

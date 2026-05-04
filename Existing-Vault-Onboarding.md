@@ -13,13 +13,13 @@ This page covers the existing vault flow. If you are starting fresh, see [Fresh 
 1. Decide which folder contains the scene notes for this book.
 2. Open **Settings -> Core -> Books**.
 3. Add a book profile, set its title, and link its **Source folder** to that manuscript folder.
-4. Keep non-scene notes outside that book folder if you want them ignored by the main timeline scan.
 
 ## 2. Map your metadata
-- Minimum fields for Radial Timeline View: `Class: Scene`, `Act`, `Synopsis`, `Subplot`.
-- Chronologue mode needs `When` and `Duration` to place scenes in time.
-- Progress mode needs `Status` and `Publish Stage` for progress tracking.
-- If your frontmatter uses different keys, use **Settings -> Core -> Scene Properties and Remapping**.
+- Your scene notes should use the `Scene` note type.
+- For Radial Timeline View, the main scene note properties are `Act`, `Synopsis`, and `Subplot`.
+- Chronologue uses `When` and `Duration`.
+- Progress uses `Status` and `Publish Stage`.
+- If your vault uses different property names, use **Settings -> Advanced -> Configuration** and enable **Remap frontmatter field keys**.
 
 See [Scene Properties (Core + Advanced)](YAML-Frontmatter) for the full schema.
 

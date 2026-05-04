@@ -54,7 +54,7 @@ Use **Gossamer analysis** to run the built-in AI evaluation for the active signa
 <a name="story-beats-configuration"></a>
 ## Story Beats Configuration
 
-You can configure the underlying system that powers Gossamer Mode in **Settings → Story beats system**.
+You can configure the underlying system that powers Gossamer Mode in **Settings → Core → Story beats system**.
 
 ### 1. Select a System
 Choose a preset structure:
