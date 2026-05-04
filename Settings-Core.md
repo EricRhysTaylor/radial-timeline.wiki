@@ -1,9 +1,14 @@
-The Core tab is the main structural control center for Radial Timeline. It covers manuscript scope, progress tracking, story beats, chronology, scene properties, POV, planetary time, and timeline color systems.
+The Core tab is the main structural control center for Radial Timeline. It covers book profiles, progress tracking, story beats, chronology, scene properties, POV, planetary time, and timeline color systems.
 
-## General
+## Books
 
-*   **Source path**: The root folder in your vault containing your manuscript scene files (for example, `Book 1`). Leave blank to scan the entire vault.
-*   **Show source path as title**: When enabled, the timeline uses the source folder name as the central title. When disabled, it displays `Work in Progress`.
+*   **Books manager**: Create one profile per book, set the title, and link each profile to its manuscript folder.
+*   **Active book**: The active book drives the timeline view, central title, and exports.
+*   **Source folder**: Each book profile stores its own linked folder. This is where Radial Timeline looks for that book's scene notes.
+*   **Scene count**: Each book card shows how many `Class: Scene` notes are currently found in that folder.
+*   **Reorder books**: Drag books to control saga order.
+*   **Create draft**: Make a sibling draft copy of a book folder and add it as a new book profile.
+*   **Remove profile**: Deletes the profile only. It does not delete files.
 *   **Logs & generated files output folder**: Storage location for AI logs and local LLM reports (default `Radial Timeline/Logs`).
 *   **Export folder**: Destination for manuscript, outline, and cue card exports — Markdown, PDF, beat sheets, and index cards (default `Radial Timeline/Export`).
 
@@ -72,7 +77,7 @@ Configure the structural pacing guide for your story.
 
 *   **Story beats system**: Select a preset structure (**Save The Cat**, **Hero's Journey**) or choose **Custom**.
 *   **Custom story beat system editor**: Name your beat system, add beats, assign each beat to an act, and drag to reorder.
-*   **Create sets**: Generate beat set notes in your source folder.
+*   **Create sets**: Generate beat notes in the active book folder.
 *   **Beat filename numbering**: Generated beat notes use decimal minor prefixes (for example, `7.01 Midpoint.md`) so scene integer slots remain canonical.
 *   **Repair beat notes**: Updates frontmatter (`Act`, `Beat Model`, `Class`) only. Does not rename files.
 *   **Beat properties editor**: Customize additional beat properties and choose which fields appear in beat hover metadata. Stored per beat system.
