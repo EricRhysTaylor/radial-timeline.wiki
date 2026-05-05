@@ -79,7 +79,7 @@ Core already includes Pandoc-based PDF export and the bundled Core publishing la
 Campaign Manager lets you manage multiple APR configurations for different platforms (Kickstarter, Patreon, newsletter, website) with independent schedules and export targets. Teaser Reveal adds a progressive reveal system that exposes more detail as your completion percentage rises.
 
 **Capabilities:**
-- **Multiple campaigns** - Separate refresh schedules, export sizes, and embed paths per platform
+- **Multiple campaigns** - Separate refresh schedules, export sizes, and export paths per platform
 - **Update frequency** - Manual, Daily, Weekly, or Monthly auto-updates
 - **Refresh alerts** - Custom reminder thresholds for manual campaigns
 - **Manual reveal options** - Toggle acts, subplots, status colors, and percent display when Teaser Reveal is disabled
