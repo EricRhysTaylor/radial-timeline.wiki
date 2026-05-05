@@ -137,11 +137,11 @@ Configure per-class material modes in [Inquiry sources](Settings-Inquiry#sources
 
 The Corpus system classifies notes by word count to help you spot thin content:
 
-| Tier | Default Threshold |
+| Tier | Default Range |
 | :--- | :--- |
-| Empty | < 10 words |
-| Sketchy | ≥ 100 words |
-| Medium | ≥ 300 words |
+| Empty | ≤ 10 words |
+| Sketchy | 11–299 words |
+| Medium | 300–999 words |
 | Substantive | ≥ 1,000 words |
 
 When **Highlight completed docs with low substance** is enabled, completed notes that remain Empty or Sketchy are flagged. Adjust thresholds in [Corpus (CC)](Settings-Inquiry#corpus).

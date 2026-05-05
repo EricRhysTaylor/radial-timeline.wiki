@@ -5,6 +5,11 @@ The Author Progress Report is a shareable, spoiler-safe graphic that shows your 
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Author Progress Report — configure, preview, and export your progress graphic</div>
 </div>
 
+<div style="text-align: center; margin: 20px 0;">
+  <img src="images/social-settings.jpg" alt="Social tab settings — APR configuration, campaigns, and live embed controls" style="width: 600px; max-width: 100%; border-radius: 8px;" />
+  <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Settings → Social — APR configuration, campaigns, and live embed controls</div>
+</div>
+
 ## Progress Tracking
 
 APR can measure progress in three ways:

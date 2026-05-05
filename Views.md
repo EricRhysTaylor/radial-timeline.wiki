@@ -14,4 +14,4 @@ The Inquiry View is the manuscript-level analysis workspace for corpus scope, br
 
 **Open**: Command palette → **Radial Timeline: Open Inquiry**, or click the waves icon in the ribbon.
 
-**Full guide**: [Inquiry View](Inquiry-View)
+**Full guide**: [Inquiry View](Inquiry)

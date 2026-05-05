@@ -21,5 +21,5 @@ Depending on provider and engine path, the run may execute as a combined omnibus
 
 ## Related Docs
 
-*   [Inquiry](Inquiry#running-an-inquiry)
-*   [Inquiry View](Inquiry-View)
+*   [Inquiry View](Inquiry)
+*   [Running an Inquiry](Inquiry#running-an-inquiry)

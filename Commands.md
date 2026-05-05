@@ -17,7 +17,7 @@ These are the main command-palette entries, listed in the same order as the pale
 
 1. [Open](Radial-Timeline-View)
 2. [Create note…](Create-Note)
-3. [Open inquiry](Inquiry-View)
+3. [Open inquiry](Inquiry)
 4. [Book Designer](Book-Designer)
 5. [Timeline order](Timeline-Order)
 6. [Timeline audit](Timeline-Audit)

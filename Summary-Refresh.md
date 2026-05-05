@@ -37,4 +37,4 @@ This command is separate from scene pulse analysis.
 ## Related Docs
 
 *   [AI Pulse Triplet Analysis](AI-Pulse-Analysis)
-*   [Inquiry View](Inquiry-View)
+*   [Inquiry View](Inquiry)
