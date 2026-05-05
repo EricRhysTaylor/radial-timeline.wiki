@@ -4,6 +4,11 @@ Pro Mode extends Radial Timeline with deeper analysis, polished exports, campaig
 
 > **Early Access**: During the Open Beta, all Pro features are available free to early adopters. Your feedback shapes the future of Radial Timeline. When paid licensing launches, early supporters may receive special perks.
 
+<div style="text-align: center; margin: 20px 0;">
+  <img src="images/settings-pro.png" alt="Settings → PRO tab" style="width: 600px; max-width: 100%; border-radius: 8px;" />
+  <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Settings → PRO — entitlement and activation</div>
+</div>
+
 ---
 
 ## What Pro Adds

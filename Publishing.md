@@ -2,6 +2,11 @@ Radial Timeline turns your scene notes into a finished manuscript using **Pandoc
 
 **Core includes Pandoc-based PDF export.** Core users can export PDFs with the bundled Core publishing layouts. **Pro** extends that system with extra bundled PDF layouts and more advanced publishing customization.
 
+<div style="text-align: center; margin: 20px 0;">
+  <img src="images/settings-publish.png" alt="Settings → Publish tab" style="width: 600px; max-width: 100%; border-radius: 8px;" />
+  <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Settings → Publish</div>
+</div>
+
 This page covers:
 - The template catalog (what's bundled and what each one looks like)
 - Installing and duplicating templates
