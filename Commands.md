@@ -119,6 +119,11 @@ Lists active subplots with scene counts and gives you bulk actions:
 *   **Rename** a subplot across scene files.
 *   **Remove** a subplot from the timeline.
 
+<div style="text-align: center; margin: 20px 0;">
+  <img src="images/panel-manage-subplots-rename.png" alt="Manage subplots — rename detail" style="width: 450px; max-width: 100%; border-radius: 8px;" />
+  <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Rename a subplot — automatically updates the frontmatter of every scene using it</div>
+</div>
+
 `Main Plot` is protected and cannot be renamed or deleted. Removing a subplot moves any scenes that only belonged to it back to `Main Plot`.
 
 Related: [Narrative Mode](Narrative-Mode), [How to](How-to#manage-subplots-in-bulk).

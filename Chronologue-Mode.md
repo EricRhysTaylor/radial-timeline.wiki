@@ -139,11 +139,11 @@ For sci-fi and fantasy authors, Chronologue mode includes a **Planetary Time** s
 > **Note**: You must still plan and enter metadata using standard Earth format (`When: 2045-05-20`). This feature provides a "translation layer" to help you write scene content (e.g., "The sun set at 19:00 local time") without breaking the timeline's chronological structure.
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="images/feature-planet.jpg" alt="Planetary Time overlay in Chronologue" style="width: 420; max-width: 100%;" />
+  <img src="images/mode-chronologue-planet.jpg" alt="Planetary Time overlay in Chronologue" style="width: 420; max-width: 100%;" />
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Planetary Time — red planetary overlay for the active local time profile</div>
 </div>
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="images/feature-planet-elapsed.png" alt="Planetary Time elapsed-time comparison in Chronologue" style="width: 420; max-width: 100%;" />
+  <img src="images/mode-chronologue-planet-elapsed.png" alt="Planetary Time elapsed-time comparison in Chronologue" style="width: 420; max-width: 100%;" />
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Planetary Time — click two scenes to compare elapsed time in local planetary time</div>
 </div>

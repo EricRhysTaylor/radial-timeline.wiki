@@ -3,7 +3,7 @@
 Progress Mode isolates each subplot into its own radial pass, removing the combined outer ring. This mode focuses on **Author time** (your writing status) and **Progress stages** (revision stages), making it ideal for tracking workflow at a glance.
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="images/mode-progress.jpeg" alt="Progress Mode" style="width: 300px; max-width: 100%; border-radius: 8px;" />
+  <img src="images/mode-progress.png" alt="Progress Mode" style="width: 300px; max-width: 100%; border-radius: 8px;" />
 </div>
 
 ## Key Features
