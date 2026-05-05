@@ -14,6 +14,11 @@ The Pulse Triplet Analysis is the key first line of defense in stress testing th
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">AI Pulse Triplet Analysis</div>
 </div>
 
+<div style="text-align: center; margin: 20px 0;">
+  <img src="images/feature-pulse.png" alt="Pulse triplet output in scene hover metadata" style="width: 720px; max-width: 100%; border-radius: 8px;" />
+  <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Pulse triplet output — previous, current, and next scene grades surfaced in hover</div>
+</div>
+
 ## Supported Providers
 
 Pulse currently works best with the hosted AI providers:

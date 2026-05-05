@@ -1,9 +1,9 @@
-The AI tab configures provider access, model selection, and scene-analysis behavior across Radial Timeline.
-
 <div style="text-align: center; margin: 20px 0;">
   <img src="images/settings-ai.png" alt="Settings → AI tab" style="width: 600px; max-width: 100%; border-radius: 8px;" />
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Settings → AI</div>
 </div>
+
+The AI tab configures provider access, model selection, and scene-analysis behavior across Radial Timeline.
 
 ## AI LLM For Scene Analysis
 

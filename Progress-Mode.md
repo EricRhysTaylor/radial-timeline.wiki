@@ -28,7 +28,7 @@ Unlike Narrative Mode, this mode replaces subplot colors with your workflow stat
     *   These colors can be customized in [Progress stage colors](Settings-Core#progress-stage-colors).
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="images/modal-zero-draft.png" alt="Zero Draft Mode modal" style="width: 480px; max-width: 100%; border-radius: 8px;" />
+  <img src="images/panel-zero-draft.png" alt="Zero Draft Mode panel" style="width: 480px; max-width: 100%; border-radius: 8px;" />
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Zero Draft Mode — focused drafting entry point</div>
 </div>
 
