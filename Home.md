@@ -51,33 +51,33 @@ Radial Timeline™ captures and visualizes all 4 critical timelines:
 
 <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
   <div style="text-align: center;">
-    <img src="images/narrative.jpeg" alt="Narrative Mode: all scenes outer ring, subplot rings, and story beats (e.g., Save the Cat)" style="width: 300px; max-width: 100%; border-radius: 8px;" />
+    <img src="images/mode-narrative.jpeg" alt="Narrative Mode: all scenes outer ring, subplot rings, and story beats (e.g., Save the Cat)" style="width: 300px; max-width: 100%; border-radius: 8px;" />
     <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Narrative Mode — story beats + subplot rings (dominant subplot shown via folded corners)</div>
   </div>
   <div style="text-align: center;">
-    <img src="images/synopsis.jpeg" alt="Hover synopsis: metadata + AI pulse triplet analysis (previous/current/next)" style="width: 300px; max-width: 100%; border-radius: 8px;" />
+    <img src="images/ui-synopsis.jpeg" alt="Hover synopsis: metadata + AI pulse triplet analysis (previous/current/next)" style="width: 300px; max-width: 100%; border-radius: 8px;" />
     <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Hover synopsis — information-dense metadata + pulse triplet feedback</div>
   </div>
 </div>
 
 <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 20px;">
   <div style="text-align: center;">
-    <img src="images/subplot.jpeg" alt="Progress Mode: author status (Todo/Working/Overdue/Complete) and progress stage colors" style="width: 300px; max-width: 100%; border-radius: 8px;" />
+    <img src="images/mode-progress.jpeg" alt="Progress Mode: author status (Todo/Working/Overdue/Complete) and progress stage colors" style="width: 300px; max-width: 100%; border-radius: 8px;" />
     <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Progress Mode — schedule/status + progress stage view</div>
   </div>
   <div style="text-align: center;">
-    <img src="images/chronologue.jpeg" alt="Chronologue Mode: scenes ordered by When/Duration with overlaps and adaptive time labeling" style="width: 300px; max-width: 100%; border-radius: 8px;" />
+    <img src="images/mode-chronologue.jpeg" alt="Chronologue Mode: scenes ordered by When/Duration with overlaps and adaptive time labeling" style="width: 300px; max-width: 100%; border-radius: 8px;" />
     <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Chronologue Mode — story chronology with duration arcs and overlaps plus adaptive time scale</div>
   </div>
 </div>
 
 <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 20px;">
   <div style="text-align: center;">
-    <img src="images/shift.jpeg" alt="Chronologue Shift mode: elapsed-time arc between selected scenes and infinity gap markers" style="width: 300px; max-width: 100%; border-radius: 8px;" />
+    <img src="images/mode-chronologue-shift.jpeg" alt="Chronologue Shift mode: elapsed-time arc between selected scenes and infinity gap markers" style="width: 300px; max-width: 100%; border-radius: 8px;" />
     <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Chronologue Shift — compare elapsed time between scenes and surface discontinuity gaps</div>
   </div>
   <div style="text-align: center;">
-    <img src="images/gossamer.jpeg" alt="Gossamer Mode: beat-level scoring with multiple signals, saved runs, and momentum ranges" style="width: 300px; max-width: 100%; border-radius: 8px;" />
+    <img src="images/mode-gossamer.jpeg" alt="Gossamer Mode: beat-level scoring with multiple signals, saved runs, and momentum ranges" style="width: 300px; max-width: 100%; border-radius: 8px;" />
     <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Gossamer Mode — compare Momentum, Tension, Activity, and Interiority across beats</div>
   </div>
 </div>

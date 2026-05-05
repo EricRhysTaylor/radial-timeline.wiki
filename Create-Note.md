@@ -1,7 +1,7 @@
 `Create note…` opens the guided RT note picker.
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="images/Create note.png" alt="Create note command panel" style="width: 560px; max-width: 100%; border-radius: 8px;" />
+  <img src="images/panel-create-note.png" alt="Create note command panel" style="width: 560px; max-width: 100%; border-radius: 8px;" />
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Create note — guided picker for scene, matter, and story-world note types</div>
 </div>
 

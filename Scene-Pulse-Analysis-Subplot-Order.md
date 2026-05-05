@@ -1,7 +1,7 @@
 `Scene pulse analysis (subplot order)` opens the subplot pulse picker first, then runs pulse analysis for a selected subplot.
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="images/Scene pulse analysis (subplot order).png" alt="Scene pulse analysis subplot order command panel" style="width: 560px; max-width: 100%; border-radius: 8px;" />
+  <img src="images/panel-scene-pulse-subplot.png" alt="Scene pulse analysis subplot order command panel" style="width: 560px; max-width: 100%; border-radius: 8px;" />
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Scene pulse analysis (subplot order) — choose a subplot and process flagged scenes or the entire arc</div>
 </div>
 

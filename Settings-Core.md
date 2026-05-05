@@ -1,5 +1,10 @@
 The Core tab is the main structural control center for Radial Timeline. It covers book profiles, progress tracking, runtime estimation, story beats, scene properties, chronology, POV, planetary time, and ring colors.
 
+<div style="text-align: center; margin: 20px 0;">
+  <img src="images/settings-core.png" alt="Settings → Core tab" style="width: 600px; max-width: 100%; border-radius: 8px;" />
+  <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Settings → Core</div>
+</div>
+
 ## Books
 
 *   **Books manager**: Create one profile per book, set the title, and link each profile to its manuscript folder.

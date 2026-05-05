@@ -7,7 +7,7 @@ To open the Command Palette:
 Type `Radial Timeline` to filter the list.
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="images/commands.png" alt="Radial Timeline Commands" style="max-width: 100%;" />
+  <img src="images/ui-commands.png" alt="Radial Timeline Commands" style="max-width: 100%;" />
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Radial Timeline Commands in the palette</div>
 </div>
 

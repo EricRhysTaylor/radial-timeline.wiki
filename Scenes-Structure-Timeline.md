@@ -8,8 +8,3 @@ Structure is the framework that helps you see your story clearly. In Radial Time
 
 ## Timeline
 The timeline is a visual map of your story. You can reorder and explore scenes in the timeline without shuffling files around. File order stays stable while story order stays flexible.
-
-## Fresh Vault, Quick Start
-1. Create your first scene note.
-2. Write a bit of prose.
-3. Add structure only when it helps you think.

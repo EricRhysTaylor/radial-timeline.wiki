@@ -10,7 +10,7 @@ The Pulse Triplet Analysis is the key first line of defense in stress testing th
 **Settings**: `AI LLM for scene analysis`
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="images/beats.png" alt="AI Pulse Triplet Analysis" style="width: 600; max-width: 100%;" />
+  <img src="images/panel-scene-pulse.png" alt="AI Pulse Triplet Analysis" style="width: 600px; max-width: 100%;" />
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">AI Pulse Triplet Analysis</div>
 </div>
 

@@ -1,7 +1,7 @@
 `Gossamer score manager` opens the manual score-entry panel for the active signal.
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="images/Gossamer score manager.png" alt="Gossamer score manager panel" style="width: 560px; max-width: 100%; border-radius: 8px;" />
+  <img src="images/panel-gossamer-score-manager.png" alt="Gossamer score manager panel" style="width: 560px; max-width: 100%; border-radius: 8px;" />
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Gossamer score manager — manual scores, justifications, and history cleanup</div>
 </div>
 

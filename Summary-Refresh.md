@@ -1,7 +1,7 @@
 `Summary refresh` regenerates scene summaries with AI.
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="images/Summary refresh.png" alt="Summary refresh command panel" style="width: 560px; max-width: 100%; border-radius: 8px;" />
+  <img src="images/panel-summary-refresh.png" alt="Summary refresh command panel" style="width: 560px; max-width: 100%; border-radius: 8px;" />
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Summary refresh — regenerate longer scene summaries and optionally update Synopsis</div>
 </div>
 

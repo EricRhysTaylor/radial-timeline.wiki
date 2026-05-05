@@ -1,7 +1,7 @@
 `Runtime estimator` opens the runtime estimation panel.
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="images/Runtime estimator.png" alt="Runtime estimator panel" style="width: 520px; max-width: 100%; border-radius: 8px;" />
+  <img src="images/panel-runtime-estimator.png" alt="Runtime estimator panel" style="width: 520px; max-width: 100%; border-radius: 8px;" />
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Runtime estimator — choose scope and profile for duration estimates</div>
 </div>
 
