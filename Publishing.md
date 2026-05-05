@@ -13,7 +13,7 @@ This page covers:
 - Export checks and template readiness
 - Exporting
 
-> **Prerequisites**: Pandoc installed, and LaTeX installed for PDF output. See [Setting Up Pandoc Export](Core-Workflows#setting-up-pandoc-export) for the one-time install.
+> **Prerequisites**: Pandoc installed, and LaTeX installed for PDF output. See [Setting Up Pandoc Export](Getting-Started#setting-up-pandoc-export) for the one-time install.
 
 ---
 
@@ -271,7 +271,7 @@ The export panel lets you:
 
 Files land in `Radial Timeline/Export/` unless you've set a custom export folder.
 
-For the end-to-end export workflow and troubleshooting (Pandoc install, LaTeX issues), see [Export Workflow](Core-Workflows#exporting-a-manuscript).
+For the end-to-end export workflow and troubleshooting (Pandoc install, LaTeX issues), see [Export Workflow](Getting-Started#exporting-a-manuscript).
 
 ---
 
@@ -281,7 +281,7 @@ For the end-to-end export workflow and troubleshooting (Pandoc install, LaTeX is
 
 **Parts don't appear in my Modern Classic export.** Parts only emit when scenes cross an act boundary. Check that your scenes have `Act:` values in their frontmatter and that more than one act is represented in the selection.
 
-**Chapter numbering is wrong.** The exporter numbers chapters by the order `Chapter:` values appear in the timeline. If a `Chapter:` value appears out of order, renumbering will reflect that. Check narrative order via [Timeline Modes](Timeline-Modes).
+**Chapter numbering is wrong.** The exporter numbers chapters by the order `Chapter:` values appear in the timeline. If a `Chapter:` value appears out of order, renumbering will reflect that. Check narrative order via [Timeline Modes](Radial-Timeline-View#modes-at-a-glance).
 
 **Duplicated template looks different from the original.** If you're on an older plugin build, duplicates lost their preview card due to a bug. Update to the latest build — duplicates now render with the same preview card as the original and can be edited in place.
 

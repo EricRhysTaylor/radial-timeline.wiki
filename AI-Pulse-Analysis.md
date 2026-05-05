@@ -26,6 +26,6 @@ Local/OpenAI-compatible setups are documented under [Settings → AI](Settings-A
 
 For the command-specific batch workflows, see:
 
-*   [Scene pulse analysis (manuscript order)](Scene-Pulse-Analysis-Manuscript-Order)
-*   [Scene pulse analysis (subplot order)](Scene-Pulse-Analysis-Subplot-Order)
-*   [Summary refresh](Summary-Refresh)
+*   [Scene pulse analysis (manuscript order)](Commands#scene-pulse-analysis-manuscript-order)
+*   [Scene pulse analysis (subplot order)](Commands#scene-pulse-analysis-subplot-order)
+*   [Summary refresh](Commands#summary-refresh)

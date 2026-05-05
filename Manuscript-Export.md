@@ -29,4 +29,4 @@ The selected novel PDF layout is remembered per book. Narrative Mode uses that s
 ## Related Docs
 
 *   [Publishing](Publishing)
-*   [Workflow Overview](Core-Workflows#exporting-a-manuscript)
+*   [Workflow Overview](Getting-Started#exporting-a-manuscript)

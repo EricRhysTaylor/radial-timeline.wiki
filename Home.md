@@ -14,9 +14,9 @@ Radial Timeline™ transforms your manuscript into a live visual map where you c
 
 ### YouTube Video Suite
 
-*   **[Volume 1: Intro](Welcome)**: [Original home page intro video](https://youtu.be/7noTSFaj8Eo)
+*   **[Volume 1: Intro](Getting-Started)**: [Original home page intro video](https://youtu.be/7noTSFaj8Eo)
 *   **[Volume 2: Chronologue Mode](Chronologue-Mode)**: [Chronologue Mode Volume 2](https://youtu.be/XKWq32LB0d0?si=VF6S1OELNKIAB-h-)
-*   **[Volume 3: Release 6 Overview](Views)**: [Overview of New Features](https://youtu.be/YO6hWevwSWc?si=SilQ6xgnQYReGgd0)
+*   **[Volume 3: Release 6 Overview](Getting-Started)**: [Overview of New Features](https://youtu.be/YO6hWevwSWc?si=SilQ6xgnQYReGgd0)
 *   **[Volume 4: Inquiry View](Inquiry)**: [Inquiry View Volume 4](https://youtu.be/xfX0rP4-Hv4?si=gSTRnPwbM0wsnlEZ)
 *   **[Volume 5: Author Progress Report (APR)](Author-Progress-Report)**: [Author Progress Report (APR) Volume 5](https://youtu.be/euJ2qOUZgco?si=hjx3aegx7bka7Z61)
 *   **[Volume 6: Gossamer Mode](Gossamer-Mode)**: [Gossamer Mode Volume 6](https://youtu.be/DOUVYXFwigM?si=vBuzvxPteXVjVFmM)
@@ -84,10 +84,7 @@ Radial Timeline™ captures and visualizes all 4 critical timelines:
 
 ### Getting Started
 
-*   **[Welcome](Welcome)**: Opening Radial Timeline in an empty vault greets you with a quick-start guide.
-*   **[Fresh Vault Onboarding](Fresh-Vault-Onboarding)**: Start from scratch with Book Designer and beats.
-*   **[Existing Vault Onboarding](Existing-Vault-Onboarding)**: Connect an existing manuscript to Radial Timeline.
-*   **[Migrating from Scrivener & Other Apps](Migrating-from-Other-Apps)**: How Obsidian’s markdown workflow differs from traditional writing tools.
-*   **[Book Designer](Book-Designer)**: Instantly generate a manuscript set with acts, subplots, and beats.
-*   **[Workflow Overview](Core-Workflows)**: Learn the main Radial Timeline working loop.
-*   **[Timeline Modes](Timeline-Modes)**: Compare Progress, Narrative, Chronologue, and Gossamer at a glance.
+*   **[Getting Started](Getting-Started)** — fresh vault setup, existing vault setup, migrating from Scrivener, and the core workflow.
+*   **[Book Designer](Book-Designer)** — instantly generate a manuscript set with acts, subplots, and beats.
+*   **[Radial Timeline View](Radial-Timeline-View)** — the four modes at a glance: Progress, Narrative, Chronologue, Gossamer.
+*   **[How to](How-to)** — task recipes for reordering scenes, managing subplots, search, and rotation.
