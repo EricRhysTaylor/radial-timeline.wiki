@@ -1,3 +1,8 @@
+<div style="text-align: center; margin: 20px 0;">
+  <img src="images/view-radialtimeline-chronologue.png" alt="Radial Timeline View in Chronologue mode" style="width: 720px; max-width: 100%; border-radius: 8px;" />
+  <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Radial Timeline View — shown in Chronologue mode</div>
+</div>
+
 The Radial Timeline View is the main authoring and analysis workspace in Radial Timeline. It is where you work directly with scenes, subplots, chronology, beats, and scene-level AI feedback.
 
 **Open**: Command palette → **`Radial Timeline: Open`**, or click the shell icon in the ribbon.
