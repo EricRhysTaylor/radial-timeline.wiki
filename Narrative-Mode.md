@@ -1,6 +1,6 @@
 **Keyboard Shortcut**: `2`
 
-Narrative Mode is your primary manuscript-order workspace. It displays all scenes from all subplots on the outer ring, organized by **act divisions** (default 3 acts, configurable in **Settings → Core → Acts**). Each act spans an equal segment of the 360° circle. This view emphasizes **Narrative time** (the order readers will experience the story).
+Narrative Mode is your primary manuscript-order workspace. It displays all scenes from all subplots on the outer ring, organized by **act divisions** (default 3 acts, configurable in **Settings → Core → Acts**). Each act spans an equal segment of the 360° circle. This view emphasizes **Narrative time** (the order readers will experience the story). Status and progress stage overlays are hidden so the focus stays on story structure and subplot balance.
 
 <div style="text-align: center; margin: 20px 0;">
   <img src="images/mode-narrative.jpeg" alt="Narrative Mode Timeline" style="width: 300px; max-width: 100%; border-radius: 8px;" />
@@ -74,4 +74,3 @@ When a scene belongs to multiple subplots, the outer All Scenes ring must choose
     *   **Missing** — the subplot is not assigned to this scene.
     *   **Gray** — the subplot is assigned but is not dominant.
     *   **Darker hue** of the subplot ring color — this subplot is dominant and expressed on the outer ring above all others.
-This mode hides status and progress stage overlays to keep the focus on story structure and the weaving of subplots.
