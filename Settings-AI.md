@@ -15,7 +15,7 @@ This is the main routing section for cloud and local AI.
 
 *   **Provider**: Choose **Anthropic**, **OpenAI**, **Google**, or **Local LLM**.
 *   **Model**: Leave it on the latest stable lane or pin a specific model.
-*   **Access**: Set your provider tier when the provider uses access tiers for context limits and capability headroom.
+*   **Access**: Set the tier that your provider account has granted you. These tiers are applied for and approved by the provider, then reflected here for context limits and capability headroom.
 *   **Cost Estimate**: Shows estimated Inquiry pricing for your current manuscript scope.
 *   **What gets sent to the AI**: Breakdown cards for Inquiry and Gossamer so you can see the rough corpus, prompt, output, and processing footprint.
 
@@ -38,8 +38,8 @@ These settings control AI feature defaults rather than provider identity.
 
 ### Inquiry
 
-*   **Enable citations (temporarily unavailable)**: Provider-level inline citations are currently disabled across providers.
-*   Findings still use the per-finding evidence quote system shown in Inquiry results.
+*   **Enable citations (temporarily unavailable)**: Strict provider-level inline citations are still paused.
+*   Inquiry currently uses a looser partial-citation path instead, centered on per-finding evidence quotes and Sources blocks in the result view.
 
 ### Timeline Display
 
@@ -49,7 +49,7 @@ These settings control AI feature defaults rather than provider identity.
 ### Summary Refresh Defaults
 
 *   **Target summary length**: Default word target when opening Summary Refresh.
-*   **Treat summary as weak if under**: Default threshold for selecting scenes as weak/stale.
+*   **Treat summary as weak if under**: Default threshold for selecting scenes as weak/stale in the Inquiry View Corpus model.
 *   **Also update Synopsis**: When enabled, Summary Refresh also rewrites `Synopsis` using the configured cap.
 
 ## Logging
