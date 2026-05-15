@@ -174,16 +174,16 @@ Configure the Chronologue backdrop ring and micro-backdrop rings.
 > [!NOTE]
 > See [Backdrop](Chronologue-Mode#backdrop-notes-and-micro-backdrop-rings).
 
-<a name="progress-stage-colors"></a>
-## Progress Stage Colors
-
-*   **Progress stage colors**: Customize the colors used for the progress stages (`Zero`, `Author`, `House`, `Press`).
-
 ## Working Patterns
 
 *   **Working patterns**: The pattern library used for scenes whose `Status` is `Working`.
 *   **Working pattern**: Choose the live motif used on the timeline for `Working` scenes.
 *   **Custom patterns**: Pro adds a custom-pattern editor for author-defined motifs.
+
+<a name="progress-stage-colors"></a>
+## Progress Stage Colors
+
+*   **Progress stage colors**: Customize the colors used for the progress stages (`Zero`, `Author`, `House`, `Press`).
 
 ## Subplot Ring Colors
 
