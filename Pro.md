@@ -1,6 +1,6 @@
 <div style="text-align: center; margin: 20px 0;">
   <img src="images/settings-pro.png" alt="Settings → PRO tab" style="width: 600px; max-width: 100%; border-radius: 8px;" />
-  <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Settings → PRO — entitlement and activation</div>
+  <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Settings → PRO</div>
 </div>
 
 **Advanced workflows for authors who want more.**
@@ -21,7 +21,7 @@ Pro Mode extends Radial Timeline with deeper analysis, polished exports, campaig
 
 ---
 
-## Access and Entitlement
+## Access
 
 1. **Open Beta** — Pro is active by default during the beta period.
 2. **Pro access key** — When paid licensing launches, enter your key in Settings → PRO to unlock Pro features.
