@@ -12,14 +12,14 @@ Progress Mode isolates each subplot into its own radial pass, removing the combi
 *   **Act Structure**: Like Narrative Mode, scenes are distributed across your configured act count (default 3). Each act spans an equal segment of the 360° circle.
 *   **Cleaner View**: Removes story beats to reduce visual noise while you focus on workflow.
 
-<a name="inner-status-and-stage-grid"></a>
-## Inner Status & Stage Grid
+<a name="status-and-progress-stage"></a>
+## Status & Progress Stage
 
 Unlike Narrative Mode, this mode replaces subplot colors with your workflow status:
 
 1.  **Author Status**:
-    *   **Todo**: Plaid pattern.
-    *   **Working**: Pink.
+    *   **Todo**: Solid light pink.
+    *   **Working**: Pink, with an optional Hero Patterns plaid motif overlaid on top. The motif is customizable with the **Pro Signature Tier** — paste any pattern from [heropatterns.com](https://heropatterns.com) in Settings.
     *   **Overdue**: Red.
     *   **Complete**: Inherits the color of the scene Progress Stage.
 
@@ -27,10 +27,10 @@ Unlike Narrative Mode, this mode replaces subplot colors with your workflow stat
     *   Once a scene is "Complete", it displays the color of its current stage (Zero Draft, Author's Draft, House Edit, Press Ready).
     *   These colors can be customized in [Progress stage colors](Settings-Core#progress-stage-colors).
 
-Together, inner status and the stage grid answer two questions:
+Together, status and progress stage answer two questions:
 
-*   **Inner status**: what is happening with this scene right now?
-*   **Stage grid**: which draft or editing stage has this scene reached?
+*   **Status**: what is happening with this scene right now?
+*   **Progress stage**: which draft or editing stage has this scene reached?
 
 Together they turn the radial view into a project-management dashboard, highlighting what needs to be written, what is overdue, and what is ready for the next stage of editing.
 
