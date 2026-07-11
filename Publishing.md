@@ -18,7 +18,27 @@ This page covers:
 - Export checks and template readiness
 - Exporting
 
-> **Prerequisites**: Pandoc installed, and LaTeX installed for PDF output. See [Exporting a Manuscript](#exporting-a-manuscript) for the export workflow and checks.
+> **Prerequisites**: Pandoc installed (all Pandoc-based exports, including Word), plus LaTeX for PDF output. See below for the two-installer setup, and [Exporting a Manuscript](#exporting-a-manuscript) for the export workflow and checks.
+
+---
+
+## Installing Pandoc and LaTeX
+
+Two official installers, no terminal required:
+
+**macOS**
+1. **Pandoc** — download the macOS `.pkg` installer from [pandoc.org/installing](https://pandoc.org/installing.html) and run it.
+2. **LaTeX** — download **MacTeX** from [mactex.org](https://www.tug.org/mactex/) and run it. (Full MacTeX is large, ~5 GB; the ~100 MB **BasicTeX** package from the same page also works for exporting.)
+3. In Obsidian: **Settings → Publish → Auto locate**. It finds both installs and fills the path for you. It also repairs a saved path that no longer exists — if you ever see "Pandoc not found at the configured path", one click here fixes it.
+
+**Windows**
+1. **Pandoc** — the Windows installer from [pandoc.org/installing](https://pandoc.org/installing.html).
+2. **LaTeX** — [MiKTeX](https://miktex.org/download) (lets LaTeX fetch what it needs on first export).
+3. **Settings → Publish → Auto locate**.
+
+Word (DOCX) export needs only step 1 — Pandoc, no LaTeX.
+
+*Alternative for terminal users:* Homebrew on macOS also works — `brew install pandoc` and `brew install --cask mactex-no-gui` — as does the standalone Pandoc binary in `~/.local/bin`. Auto locate probes all of these locations.
 
 ---
 
@@ -30,12 +50,12 @@ Core includes the standard publishing layouts needed for Pandoc PDF export. Pro 
 
 ### Novel templates
 
-| Template | Structure | Best for |
-|---|---|---|
-| **Basic** | Standard double-spaced submission format | Sending to agents / editors |
-| **Standard** | Book-style with contemporary serif body, running headers, chapter openers | A finished book look with simple chapters |
-| **Professional** | Literary book style with refined typography | Polished prose fiction |
-| **Signature** | Full book structure — **Parts**, Chapters, act epigraphs, ornament scene breaks | Novels with act structure and multiple chapters per act |
+| Template | Tier | Structure | Best for |
+|---|---|---|---|
+| **Basic** | Core | Standard double-spaced submission format | Sending to agents / editors |
+| **Standard** | Core | Book-style with contemporary serif body, running headers, chapter openers | A finished book look with simple chapters |
+| **Professional** | ✦ Pro | Literary book style with refined typography | Polished prose fiction |
+| **Signature** | ✦ Pro | Full book structure — **Parts**, Chapters, act epigraphs, ornament scene breaks | Novels with act structure and multiple chapters per act |
 
 The selected novel PDF layout also informs Narrative Mode publishing markers. Layouts that print chapters can show **C** placards on the timeline. Layouts that print Parts can show **P** placards at act boundaries.
 
@@ -44,21 +64,21 @@ The selected novel PDF layout also informs Narrative Mode publishing markers. La
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Narrative Mode perimeter markers — chapter starts, part boundaries, and combined Part/Chapter breaks</div>
 </div>
 
-PDF layouts require their intended fonts rather than substituting fallbacks. Bundled fonts are installed into `Radial Timeline/Pandoc/fonts/` when you install the PDF styles.
+PDF layouts require their intended fonts rather than substituting fallbacks. Bundled fonts are installed into `Radial Timeline/Pandoc/fonts/` when you install the PDF styles. Basic uses Arial from your operating system — it is not bundled.
 
 | Template | Font |
 |---|---|
-| **Basic** | Arial |
+| **Basic** | Arial (system font) |
 | **Standard** | Source Serif 4 |
 | **Professional** | Sorts Mill Goudy |
 | **Signature** | Latin Modern Roman |
 
 ### Other formats
 
-| Template | Format |
-|---|---|
-| **Screenplay** | Industry-standard screenplay |
-| **Podcast Script** | Audio script with structured cues |
+| Template | Tier | Format |
+|---|---|---|
+| **Screenplay** | ✦ Pro | Industry-standard screenplay |
+| **Podcast Script** | ✦ Pro | Audio script with structured cues |
 
 ---
 
@@ -74,10 +94,10 @@ Only installed templates can be used for export.
 
 Settings → Publish is split around Core and Pro publishing work:
 
-*   **Core** includes Pandoc setup, output folders, Book Details, Book Pages, bundled Core PDF layouts, and Auto configure publishing.
-*   **Pro** adds advanced bundled layouts and deeper designed publishing controls.
+*   **Core** includes Pandoc setup, output folders, Book Details, Book Pages, the **Basic** and **Standard** layouts, and Auto configure publishing.
+*   **Pro** adds the **Professional**, **Signature**, **Screenplay**, and **Podcast Script** layouts and deeper designed publishing controls.
 
-The export panel and **Settings → Publish** use the same template access rules. If a Core user selects a Pro-only layout, Radial Timeline falls back to a supported Core layout instead of leaving the export blocked.
+The export panel and **Settings → Publish** use the same template access rules. If a Core user selects a Pro-only layout, Radial Timeline exports with **Basic** instead of leaving the export blocked.
 
 ## Book Details and Matter Pages
 
@@ -169,6 +189,9 @@ Narrative Mode can show these same publishing structures as outer-ring placards.
 ---
 
 ## Setting Up Signature
+
+> [!NOTE]
+> Signature is a **✦ Pro** layout. Core users who select it will export with Basic instead.
 
 Signature is the most structured bundled template. It produces a book-style manuscript with:
 
@@ -272,13 +295,35 @@ The export panel lets you:
 - Select the output format (Novel, Screenplay, Podcast Script)
 - Choose the template for that format
 - Select which scenes to include (all, or filtered by act/subplot)
-- Toggle Markdown-only vs. PDF
+- Choose Markdown, PDF, or Word (DOCX) output
 - Review export checks for missing templates, missing fonts, template compatibility, and layout-specific warnings
 - Preview the selected layout's page structure before generating a PDF
 
 Files land in `Radial Timeline/Export/` by default, or in whatever vault folder you set under **Settings → Advanced → Configuration → Export folder**.
 
 For the end-to-end export workflow and troubleshooting, start here and use the checks in the export panel to catch missing Pandoc, LaTeX, templates, or fonts before rendering.
+
+---
+
+## What Survives Export — the Content Contract
+
+If you're migrating a manuscript that already carries Pandoc/LaTeX markup, this is the exact contract the exporter honors:
+
+**Preserved verbatim (PDF export):**
+- Inline LaTeX commands in scene text — `\newpage`, `\vspace{…}`, custom macros. Scene bodies are never LaTeX-escaped; they reach Pandoc exactly as written and render as real LaTeX.
+- Raw LaTeX environments (`\begin{…}…\end{…}`), fenced code blocks, and display math (`$$…$$`) — protected even from the export-cleanup toggles, so a `%%`, `[..](..)`, or task-marker pattern *inside* them is never collaterally stripped.
+
+**Always removed:**
+- YAML blocks (`---…---` with `key: value` lines) anywhere in the compiled text — including note frontmatter. Don't put content you need inside YAML fences.
+- Editorialist review blocks.
+
+**Removed only when the matching cleanup toggle is on:** `%%comments%%`, `%%ai: queries%%`, HTML comments, links (label kept), callouts, block IDs, and (PDF/Word) task-list markers.
+
+**Document metadata:** `title` and `author` always come from your BookMeta note. A YAML metadata block at the top of your old manuscript is *not* forwarded — use **Settings → Publish → Advanced Pandoc** (Pro) instead:
+- **Custom Pandoc metadata** — extra `--metadata key: value` pairs for custom/imported templates (`lang`, `subtitle`, or any variable your template reads).
+- **Custom LaTeX preamble** — raw LaTeX injected into the PDF preamble after the layout's own setup, so your `\usepackage`/`\newcommand` definitions win. This is the escape hatch for reproducing an existing Pandoc setup exactly.
+
+**Word (DOCX) export** converts the same compiled Markdown via Pandoc using a bundled reference document (standard manuscript format). LaTeX commands are not rendered in DOCX output — they pass through Pandoc's raw-LaTeX handling and are dropped from the Word file, so keep LaTeX-dependent formatting on the PDF path.
 
 ---
 
