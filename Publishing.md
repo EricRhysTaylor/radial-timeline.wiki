@@ -5,7 +5,7 @@
 
 Radial Timeline turns your scene notes into a finished manuscript using **Pandoc** and **LaTeX**. You select a template that defines the look of the page — fonts, headers, chapter openers, part dividers — and the plugin assembles your scenes into that format and hands the result to Pandoc to produce a PDF.
 
-**Core includes Pandoc-based PDF export.** Core users can export PDFs with the bundled Core publishing layouts. **Pro** extends that system with extra bundled PDF layouts and more advanced publishing customization.
+**Pandoc-based PDF export ships with the plugin.** The Core surface exports PDFs with the bundled Core publishing layouts. **Pro** covers extra bundled PDF layouts and deeper publishing customization. See [Pro](Pro).
 
 This page covers:
 - The template catalog (what's bundled and what each one looks like)
@@ -46,7 +46,7 @@ Word (DOCX) export needs only step 1 — Pandoc, no LaTeX.
 
 Bundled templates live in **Settings → Publish → PDF Styles**. Each row shows a status pill (**Installed** / **Not installed**), a preview card, and buttons for **Install** and **Duplicate**.
 
-Core includes the standard publishing layouts needed for Pandoc PDF export. Pro adds additional advanced layouts and deeper publishing controls.
+The Core surface includes the standard publishing layouts needed for Pandoc PDF export. Pro covers further advanced layouts and deeper publishing controls.
 
 ### Novel templates
 
@@ -90,14 +90,14 @@ PDF layouts require their intended fonts rather than substituting fallbacks. Bun
 
 Only installed templates can be used for export.
 
-## Core and Pro Publishing Tiers
+## Core Surface and Pro Layouts
 
-Settings → Publish is split around Core and Pro publishing work:
+Settings → Publish is split around Core-surface and Pro publishing work:
 
 *   **Core** includes Pandoc setup, output folders, Book Details, Book Pages, the **Basic** and **Standard** layouts, and Auto configure publishing.
-*   **Pro** adds the **Professional**, **Signature**, **Screenplay**, and **Podcast Script** layouts and deeper designed publishing controls.
+*   **Pro** covers the **Professional**, **Signature**, **Screenplay**, and **Podcast Script** layouts and deeper designed publishing controls.
 
-The export panel and **Settings → Publish** use the same template access rules. If a Core user selects a Pro-only layout, Radial Timeline exports with **Basic** instead of leaving the export blocked.
+The export panel and **Settings → Publish** use the same template rules. If a Pro layout is selected and unavailable, Radial Timeline exports with **Basic** instead of leaving the export blocked.
 
 ## Book Details and Matter Pages
 
@@ -225,7 +225,7 @@ Both appear on the PART preview card in the Publish panel and in the export chec
 ## Setting Up Signature
 
 > [!NOTE]
-> Signature is a **✦ Pro** layout. Core users who select it will export with Basic instead.
+> Signature is a **✦ Pro** layout. If it is unavailable, exporting falls back to Basic.
 
 Signature is the most structured bundled template. It produces a book-style manuscript with:
 
