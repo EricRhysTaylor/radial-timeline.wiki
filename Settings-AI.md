@@ -3,7 +3,7 @@
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Settings → AI</div>
 </div>
 
-The AI tab controls provider setup, model selection, prompt framing, cost awareness, and the defaults used by Inquiry, Pulse, Gossamer, and Summary Refresh.
+The AI tab controls provider setup, model selection, prompt framing, cost awareness, and the defaults used by Inquiry, Pulse, Gossamer, and Summary scene refresh.
 
 ## AI Toggle
 
@@ -48,11 +48,11 @@ Set defaults for analysis and scene hover display.
 *   **Pulse context**: Include previous and next scene analysis in the scene hover reveal.
 *   **Synopsis max words**: Base target for stored Synopsis generation.
 
-### Summary Refresh Defaults
+### Summary Scene Refresh Defaults
 
-*   **Target summary length**: Default word target when opening Summary Refresh.
+*   **Target summary length**: Default word target when opening Summary scene refresh.
 *   **Treat summary as weak if under**: Default threshold for selecting scenes as weak/stale in the Inquiry View Corpus model.
-*   **Also update Synopsis**: When enabled, Summary Refresh also rewrites `Synopsis` using the configured cap.
+*   **Also update Synopsis**: When enabled, Summary scene refresh also rewrites `Synopsis` using the configured cap.
 
 > [!NOTE]
 > AI diagnostics logging lives on the Advanced tab as **Enable AI content logs** — see [Settings → Advanced](Settings-Advanced).
@@ -113,7 +113,7 @@ Pulse sends three scenes together and requires structured JSON results. Choose a
 
 ### Onboarding And Local Model Hardware
 
-[Onboard manuscript](Commands#onboard-manuscript) is a beta workflow in development/testing builds. It supports structure-only import and optional Local LLM assistance; onboarding AI requests use the configured local endpoint.
+[Manuscript onboarding](Commands#onboard-manuscript) is undergoing testing and is not released yet; it does not appear in release builds. It supports structure-only import and optional Local LLM assistance; onboarding AI requests use the configured local endpoint.
 
 The verified hardware setup is a **Mac Studio M4 Max with 64GB unified memory** running **Qwen3-Next-80B-A3B-Instruct (4-bit)**. Earlier testing also used **Qwen3-30B-A3B-2507 (4-bit)**, with weaker results. Treat these as tested setups and validate your chosen model before importing a manuscript.
 

@@ -19,34 +19,33 @@ These are the main command-palette entries.
 2. **[Create note…](#create-note)**
 3. **Open inquiry** — opens the [Inquiry View](Inquiry).
 4. **[Book designer](Book-Designer)** ← standalone guide
-5. **[Onboard manuscript](#onboard-manuscript)** *(beta)*
-6. **[Timeline order](#timeline-order)** *(beta)*
-7. **[Timeline audit](#timeline-audit)** *(beta)*
-8. **[Manage subplots](#manage-subplots)**
-9. **[Summary refresh](#summary-refresh)**
-10. **[Search timeline](#search-timeline)**
+5. **[Manuscript onboarding](#onboard-manuscript)** *(in testing — not yet released)*
+6. **[Timeline date scaffold](#timeline-order)**
+7. **[Timeline date audit](#timeline-audit)** *(beta)*
+8. **[Subplot manager](#manage-subplots)**
+9. **[Summary scene refresh](#summary-refresh)**
+10. **[Timeline search](#search-timeline)**
 11. **[Gossamer analysis](#gossamer-analysis)**
 12. **[Runtime estimator](#runtime-estimator)** *(Pro)*
 13. **[Manuscript export](Manuscript-Export)** ← standalone guide
-14. **[Inquiry omnibus](#inquiry-omnibus-pass)** *(beta)*
+14. **[Inquiry omnibus](#inquiry-omnibus-pass)** *(in testing — not yet released)*
 15. **[Gossamer score manager](#gossamer-score-manager)**
 16. **[Planetary time calculator](#planetary-time-calculator)**
 17. **[Author progress report (APR)](Author-Progress-Report)** ← standalone guide
 18. **[Scene pulse analysis (subplot order)](#scene-pulse-analysis-subplot-order)**
 19. **[Scene pulse analysis (manuscript order)](#scene-pulse-analysis-manuscript-order)**
+20. **[Timeline share export](#timeline-share-export)**
 
 ## Conditional Visibility
 
 Some commands are hidden until their required feature is enabled. Others remain visible but stop with a setup message if prerequisites are missing:
 
-*   **Scene pulse analysis** and **Summary refresh** appear only when **AI LLM features** are enabled in [Settings → AI](Settings-AI).
+*   **Scene pulse analysis**, **Summary scene refresh**, and **Gossamer analysis** appear only when **AI LLM features** are enabled in [Settings → AI](Settings-AI).
 *   **Open inquiry** stays listed either way, but the same AI-enabled gate applies: enable AI in Settings → AI to open the view and show its ribbon icon.
-*   **Gossamer analysis** is visible, but the run requires an active beat system, story beats, scene content, and usable AI settings.
+*   **Gossamer analysis** also needs an active beat system, story beats, and scene content. To score by hand without AI, use **[Gossamer score manager](#gossamer-score-manager)**.
 *   **Runtime estimator** is a **Pro** workflow. Runtime configuration lives in [Settings → Core](Settings-Core#runtime-estimation).
 *   **Planetary time calculator** is visible, but it needs at least one configured planetary profile before it can produce a conversion.
-*   **Timeline order** and **Timeline audit** show a release-pending notice in public release builds and are usable in development/testing builds.
-*   **Inquiry omnibus** appears only in development/testing builds.
-*   **Onboard existing manuscript (BETA)** appears in development/testing builds. Choose structure-only import or Local LLM assistance.
+*   **Inquiry omnibus** and **Manuscript onboarding** are undergoing testing and are not released yet. They do not appear in release builds.
 
 ---
 
@@ -72,12 +71,12 @@ Related: [Scene Properties (Core + Advanced)](YAML-Frontmatter).
 ---
 
 <a name="onboard-manuscript"></a>
-## Onboard manuscript *(beta)*
+## Manuscript onboarding *(in testing — not yet released)*
 
 Opens the guided onboarding flow for importing an existing manuscript.
 
 > [!NOTE]
-> Currently undergoing beta testing. Available only in development/testing builds for now. Choose structure-only import or Local LLM assistance — see [Settings → AI → Local LLM](Settings-AI#local-llm) for setup and the hardware guidance in [Onboarding And Local Model Hardware](Settings-AI#onboarding-and-local-model-hardware).
+> Undergoing testing and not released yet — it does not appear in release builds of the plugin. It offers structure-only import or Local LLM assistance — see [Settings → AI → Local LLM](Settings-AI#local-llm) for setup and the hardware guidance in [Onboarding And Local Model Hardware](Settings-AI#onboarding-and-local-model-hardware).
 
 Walks a book folder through a four-stage sequence — preparing and reading the source text, proposing scene splits for confirmation, generating scene profiles (characters, places, summaries) for review, and writing the accepted result to the vault. Each stage is reviewable before it commits anything.
 
@@ -86,52 +85,46 @@ Related: [Settings → AI → Local LLM](Settings-AI#local-llm), [Book Designer]
 ---
 
 <a name="timeline-order"></a>
-## Timeline order *(beta)*
+## Timeline date scaffold
 
-Opens the timeline order normalizer (Timeline Repair wizard).
-
-> [!NOTE]
-> Currently undergoing beta testing. Public release builds show this command as release-pending; development/testing builds can open the workflow.
+Opens Timeline Date Scaffold, which fills missing `When` dates in story order. No AI is involved.
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="images/panel-timeline-order.png" alt="Timeline order command panel" style="width: 560px; max-width: 100%; border-radius: 8px;" />
+  <img src="images/panel-timeline-order.png" alt="Timeline date scaffold command panel" style="width: 560px; max-width: 100%; border-radius: 8px;" />
 </div>
 
 The wizard helps you normalize `When` values in manuscript order, then review the proposed timeline before writing changes back to frontmatter. It supports scaffold-based chronology setup, anchor date and time selection, time-bucket adjustments (morning/afternoon/evening/night), ripple mode for cascading changes, needs-review filtering, and undo/redo before applying.
 
-Use [Timeline audit](#timeline-audit) to review chronology and continuity findings.
+Use [Timeline date audit](#timeline-audit) to review chronology and continuity findings.
 
 Related: [Chronologue Mode](Chronologue-Mode).
 
 ---
 
 <a name="timeline-audit"></a>
-## Timeline audit *(beta)*
+## Timeline date audit *(beta)*
 
-Opens the timeline audit panel.
-
-> [!NOTE]
-> Currently undergoing beta testing. Public release builds show this command as release-pending; development/testing builds can open the workflow.
+Opens the Timeline Date Audit panel.
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="images/panel-timeline-audit.webp" alt="Timeline audit panel" style="width: 560px; max-width: 100%; border-radius: 8px;" />
+  <img src="images/panel-timeline-audit.webp" alt="Timeline date audit panel" style="width: 560px; max-width: 100%; border-radius: 8px;" />
 </div>
 
 Surfaces contradictions, missing `When` values, summary/body disagreement, continuity problems, and unresolved findings. The panel shows overview stats, finding filters, and finding cards with evidence and suggested actions.
 
 The audit includes a deterministic pass and can optionally run a continuity pass. AI findings appear alongside deterministic findings for review. From the panel you can filter findings by issue type, inspect evidence, mark items for review, apply accepted fixes where supported, and rerun the audit after changes.
 
-Related: [Timeline order](#timeline-order), [Chronologue Mode](Chronologue-Mode).
+Related: [Timeline date scaffold](#timeline-order), [Chronologue Mode](Chronologue-Mode).
 
 ---
 
 <a name="manage-subplots"></a>
-## Manage subplots
+## Subplot manager
 
 Opens the subplot manager for bulk cleanup. Use it when subplot names have drifted.
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="images/panel-manage-subplots.png" alt="Manage subplots panel" style="width: 500px; max-width: 100%; border-radius: 8px;" />
+  <img src="images/panel-manage-subplots.png" alt="Subplot manager panel" style="width: 500px; max-width: 100%; border-radius: 8px;" />
 </div>
 
 Lists active subplots with scene counts and gives you bulk actions:
@@ -140,7 +133,7 @@ Lists active subplots with scene counts and gives you bulk actions:
 *   **Remove** a subplot from the timeline.
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="images/panel-manage-subplots-rename.png" alt="Manage subplots — rename detail" style="width: 450px; max-width: 100%; border-radius: 8px;" />
+  <img src="images/panel-manage-subplots-rename.png" alt="Subplot manager — rename detail" style="width: 450px; max-width: 100%; border-radius: 8px;" />
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Rename a subplot — automatically updates the frontmatter of every scene using it</div>
 </div>
 
@@ -151,12 +144,12 @@ Related: [Narrative Mode](Narrative-Mode), [How to](How-to#manage-subplots-in-bu
 ---
 
 <a name="summary-refresh"></a>
-## Summary refresh
+## Summary scene refresh
 
 Regenerates scene summaries with AI.
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="images/panel-summary-refresh.png" alt="Summary refresh command panel" style="width: 560px; max-width: 100%; border-radius: 8px;" />
+  <img src="images/panel-summary-refresh.png" alt="Summary scene refresh command panel" style="width: 560px; max-width: 100%; border-radius: 8px;" />
 </div>
 
 Writes:
@@ -166,19 +159,19 @@ Writes:
 
 Run modes: flagged scenes, missing summaries only, missing/weak/stale, or regenerate all. You can also set target summary length, weak-summary threshold, and optional Synopsis update length.
 
-This command is separate from scene pulse analysis: **Pulse** writes short structured editorial feedback per scene; **Summary refresh** writes longer summary text for corpus-level use.
+This command is separate from scene pulse analysis: **Pulse** writes short structured editorial feedback per scene; **Summary scene refresh** writes longer summary text for corpus-level use.
 
 Related: [AI Pulse Triplet Analysis](AI-Pulse-Analysis), [Inquiry View](Inquiry).
 
 ---
 
 <a name="search-timeline"></a>
-## Search timeline
+## Timeline search
 
 Opens the timeline search bar.
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="images/panel-search-timeline.png" alt="Search timeline panel" style="width: 500px; max-width: 100%; border-radius: 8px;" />
+  <img src="images/panel-search-timeline.png" alt="Timeline search panel" style="width: 500px; max-width: 100%; border-radius: 8px;" />
 </div>
 
 Choose **Timeline fields**, **Scene body**, or both in **Search options**. Press **Enter** for text search, or enable **Local LLM assist** for concept matching with verified evidence quotes. See [Search](How-to#search) for scope, highlighting, and local AI setup.
@@ -190,7 +183,7 @@ Related: [How to → Search](How-to#search).
 <a name="gossamer-analysis"></a>
 ## Gossamer analysis
 
-Runs the built-in AI scoring workflow for the active Gossamer signal.
+Runs the built-in AI scoring workflow for the active Gossamer signal. Appears only when AI LLM features are on; to score by hand, use [Gossamer score manager](#gossamer-score-manager).
 
 <div style="text-align: center; margin: 20px 0;">
   <img src="images/panel-gossamer-analysis.png" alt="Gossamer analysis command panel" style="width: 560px; max-width: 100%; border-radius: 8px;" />
@@ -218,12 +211,12 @@ Related: [Settings → Core → Runtime estimation](Settings-Core#runtime-estima
 ---
 
 <a name="inquiry-omnibus-pass"></a>
-## Inquiry omnibus *(beta)*
+## Inquiry omnibus *(in testing — not yet released)*
 
 Runs all enabled Inquiry questions in one batch.
 
 > [!NOTE]
-> Currently undergoing beta testing. Available only in development/testing builds for now.
+> Undergoing testing and not released yet — it does not appear in release builds of the plugin.
 
 <div style="text-align: center; margin: 20px 0;">
   <img src="images/panel-inquiry-omnibus.png" alt="Inquiry omnibus command panel" style="width: 560px; max-width: 100%; border-radius: 8px;" />
@@ -276,7 +269,7 @@ Opens the subplot pulse selector first, then runs pulse analysis for a selected 
 
 The subplot selector shows flagged scenes, processable scenes, and total scenes. From there you can choose **Process flagged scenes**, **Process entire subplot**, or **Purge all pulse** for that subplot.
 
-Related: [AI Pulse Triplet Analysis](AI-Pulse-Analysis), [Manage subplots](#manage-subplots).
+Related: [AI Pulse Triplet Analysis](AI-Pulse-Analysis), [Subplot manager](#manage-subplots).
 
 ---
 
@@ -291,4 +284,20 @@ Opens the pulse command panel for manuscript-order analysis.
 
 Run modes: process open scenes, process flagged scenes, process unprocessed scenes, or reprocess all scenes.
 
-Related: [AI Pulse Triplet Analysis](AI-Pulse-Analysis), [Summary refresh](#summary-refresh).
+Related: [AI Pulse Triplet Analysis](AI-Pulse-Analysis), [Summary scene refresh](#summary-refresh).
+
+---
+
+<a name="timeline-share-export"></a>
+## Timeline share export
+
+Writes the file you upload on your Community **My Share** page to build your Interactive Timeline. Exporting shares nothing: the file is written to `Radial Timeline/Community/` in your vault and stays there until you upload it and activate the share.
+
+Before anything is written, a dialog lists what the file contains:
+
+*   **Shared when you activate:** scene numbers, acts, subplot names, status, publish stage, book title, and author.
+*   **Held for per-scene reveal:** scene titles, synopses, characters, POV, and story dates. They stay hidden on your public timeline until you reveal each scene from My Share.
+
+If your subplot names could themselves reveal plot, turn on **Generic ring names** in the dialog to export them as "Subplot 1, Subplot 2…".
+
+Related: [Settings → Community](Settings-Community).

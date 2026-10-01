@@ -91,15 +91,16 @@ The title bar also includes the compact count/session button used for Sessions.
   <div style="font-size: 0.85em; margin-top: 8px; color: #666;">Writing Session panel — timer, daily goal context, and session controls</div>
 </div>
 
-## Discord Presence Chip
+## Community Mailbox
 
-A small chip sits in the title bar, to the right of the writing-session count/session control. It links to the Radial Timeline Discord community.
+On a vault connected to the Community, a **Mailbox** button (a mail icon and the word Mailbox) sits just right of the writing-session control. It works like your account menu on the Community website, in the same colours:
 
-*   **Green ("Discord · online")** means presence has been confirmed recently — the community is actively staffed right now.
-*   **Muted ("Discord")** means either no one is confirmed present, or the chip's last successful check is stale. A failed network check always reads as muted, never green — the chip can only ever go quiet, never falsely light up.
-*   Clicking the chip opens the Discord invite.
+*   **A gold number** counts conversations with new replies: your requests the team has answered, plus your questions someone has replied to.
+*   **Click it** to open a menu like the website's: **Requests**, **New replies** (while there are some; it opens your newest question with a reply), each with its own count. Pick one to read it on the Community; reading it there clears the number the next time the plugin checks.
+*   The plugin checks about once an hour while a timeline is open, and again when you come back to Obsidian. It never marks anything as read.
+*   If a check fails, its icon dims and its tooltip says why.
 
-The chip polls a public status endpoint roughly every 60 seconds by default, for every user. **It is shown to everyone and is not gated on connecting to Community** — the Discord server is open to all Radial Timeline users regardless of whether you use Community Share. See [External Services & Network Access](https://github.com/EricRhysTaylor/Radial-Timeline#external-services--network-access) in the README for the network-access disclosure.
+The Mailbox does not appear on a vault that is not connected. To hide it on a connected vault, turn off **Show Community mailbox** in **Settings → Advanced**.
 
 ## Timeline Legend
 
