@@ -29,6 +29,8 @@ The plugin does **not** publish:
 
 Only the categories included in your selected sharing level are published.
 
+**[Desk Lamps](Desk-Lamps)** is separate from the sharing level and works at every level, Private included. For a session you choose to share, it sends the friends you tick only that your lamp is on, the kind of writing, and how long, in five-minute steps. Nothing is kept after the session ends.
+
 At Level 3, the hourly rollup behind the Community's **Working Clock** (the activity dial on the website) is coarse and undated by design: it reports minutes per local hour-of-day (0–23) and mode, folded across a trailing 28-day window — never a per-session row, never a calendar date, never tied to a specific scene or book.
 
 ## Basic Setup
@@ -42,13 +44,15 @@ At Level 3, the hourly rollup behind the Community's **Working Clock** (the acti
 7. Review the preview, which updates automatically to reflect your selection.
 8. Click **Begin sharing**.
 
-Connecting alone does not publish anything. It links this vault to your Community profile and sends each of your Book Manager books to your **private** My Share list as a project shell: the book's public label (or its working title if you have not set one), logline, stage target dates, and order. Shells stay private until you switch a project on from My Share; the plugin never changes that.
+Connecting alone does not publish anything. It links this vault to your Community profile and sends each of your Book Manager books to your **private** My Share list as a project shell: the book's public label (or its working title if you have not set one), logline, stage target dates, and order. Shells stay private until you switch a project on from My Share; the plugin never changes that. Choosing **Private** under **What you share** stops this sync.
+
+The connected book follows My Share: choose a different book with **Change book** on My Share, and the next book sync picks it up. The Community Share preview and the connected book in settings both show the book you chose.
 
 ## What You Share
 
 Sharing is controlled by a single **What you share** level:
 
-*   **Level 1 — Private** — nothing is published. Your private project shells still sync so My Share can list your books.
+*   **Level 1 — Private** — nothing is published, and your book list stops syncing to My Share. The [Mailbox](Radial-Timeline-View#community-mailbox) and [Desk Lamps](Desk-Lamps) still work.
 *   **Level 2 — Profile, books + APR** — your public profile and project shells, plus the option to send a campaign's visual progress report for one selected book. This level does not include writing days, streaks, minutes, inactivity, or session statistics.
 *   **Level 3 — Profile, books + writing activity** — includes Level 2 and adds two activity feeds: a daily aggregate feed (writing days, rounded minutes and word totals, and coarse mode mix) and the **Working Clock** rollup — a trailing 28-day summary of your writing minutes bucketed by the local hour of day you started each session and by mode (drafting/revising/planning). This is what your time-of-day writing pattern looks like on the website.
 

@@ -13,7 +13,7 @@ The Welcome screen offers these starting points:
 
 1.  **Set Book Project** — choose the manuscript folder that drives the timeline, exports, Inquiry scope, and Book Manager. The right first step for a fresh vault.
 2.  **Manuscript onboarding** *(in testing — not yet released)* — bring an existing draft in from a [Scrivener export, a Word document, or one big file](Onboard-Existing-Manuscript), with or without AI assistance.
-3.  **Explore a sample vault** — get the free, fully analyzed [Pride & Prejudice sample vault](Sample-Vault) (sign up with your email and the download link arrives in your inbox). No API key needed to explore it.
+3.  **Explore a demo vault** — download the free, fully analyzed [Pride & Prejudice demo vault](Sample-Vault) with the Welcome screen's **Download the free demo vault** button. No API key needed to explore it.
 4.  **Visit the website** — [radialtimeline.com](https://radialtimeline.com) for support docs and the [Community](Settings-Community), where you can share your writing journey at your own comfort level.
 
 > **Coming from Scrivener, Word, or another tool?** **[Manuscript onboarding](Onboard-Existing-Manuscript)** *(in testing — not yet released)* splits your draft into scene notes, fills the YAML across acts, and previews everything before anything is written. Scene order follows the leading number in each scene's filename and its `Act` field. See [Scene Properties (Core + Advanced)](YAML-Frontmatter) for the full schema.
@@ -33,7 +33,7 @@ Choose a vault layout and stick with it: a single-book vault, a single vault wit
 
 **3. Choose a beat system (optional).** Pick from the built-in systems (**Save the Cat**, **Hero's Journey**, **Classic Dramatic Structure**, plus podcast, video, documentary, romance, and thriller arcs) or build a **Custom** system in [Settings → Core → Story beats system](Settings-Core#story-beats-system). Use **Create** to generate beat notes; **Merge** to realign existing files after changes.
 
-**4. Enable AI (optional).** New installs ship with AI off. Turn it on under **Settings → AI → Enable AI LLM features** — this is required for [Inquiry](Inquiry), [AI Pulse Triplet Analysis](AI-Pulse-Analysis), Gossamer AI analysis, and Summary scene refresh. Configure a cloud provider key or a [Local LLM](Settings-AI#local-llm), then check model readiness before running analysis.
+**4. Enable AI (optional).** New installs ship with AI off. Turn it on under **Settings → AI → Enable AI LLM features** — this is required to run new [Inquiry](Inquiry) questions, [AI Pulse Triplet Analysis](AI-Pulse-Analysis), Gossamer AI analysis, and Summary scene refresh. Inquiry itself opens with AI off, so you can read saved sessions without an API key. Configure a cloud provider key or a [Local LLM](Settings-AI#local-llm), then check model readiness before running analysis.
 
 ---
 

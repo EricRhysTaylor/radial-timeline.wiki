@@ -22,9 +22,9 @@ Pro workflows appear throughout Radial Timeline in magenta.
 
 ---
 
-## Website Exclusives
+## Demo vaults
 
-Template vaults such as *Pride & Prejudice* and *Sherlock Holmes*, Omnibus Inquiry briefings, and guided workflow demonstrations. See [radialtimeline.com](https://radialtimeline.com).
+The **Demo vaults** section at the bottom of the PRO tab lists complete worked examples with saved analysis. The [Pride & Prejudice](Sample-Vault), [The Odyssey](Odyssey-Demo-Vault), and *Sherlock Holmes* demo vaults are free downloads: **View demo & download** opens the download page on radialtimeline.com. *The Faerie Queene* is marked **Coming soon**.
 
 ---
 
