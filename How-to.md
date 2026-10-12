@@ -70,7 +70,9 @@ Always update both:
 
 This method automatically updates ordering for you.
 
-**Note:** Dragging is supported on the **outer ring only**. You can drag into an empty act by dropping onto one of the empty **void** cells for that act.
+**Note:** Reordering works on the **outer ring only**. You can drag into an empty act by dropping onto one of the empty **void** cells for that act.
+
+**Move a scene to another subplot** (Narrative, Chronologue and Progress modes): drag the scene where it sits on one subplot ring and drop it on another subplot's ring, on a scene or an empty cell. It leaves the subplot you grabbed it from and joins the one you dropped it on; its other subplots stay. Hold **Shift** as you drop to add the subplot and keep the one you grabbed. The ring you're over lights up, and a label by the pointer says what the drop will do. In Narrative and Chronologue the outer ring lists every scene and keeps its own drag (reorder, re-date), so start from the scene's subplot ring. In Progress mode the outer ring is Main Plot and works like any subplot ring. A scene with no Subplot is in Main Plot. Only the scene's Subplot field changes: nothing is renamed or reordered, and its act stays put even if you drop it in another act. Each change offers **Undo**, and right-clicking a scene gives the same Move, Add and Remove actions.
 
 ---
 
