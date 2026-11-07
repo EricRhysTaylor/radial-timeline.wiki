@@ -98,6 +98,23 @@ Need to rename or delete a subplot across dozens of scenes? Use the **[Subplot m
 
 Use it to keep subplot names consistent after reorganizing your story.
 
+## Format Your Text
+
+Every note has a signature icon at the far right of its title bar. It lists Obsidian's formatting, with each one's hotkey and what to type, and every row can be clicked. The key opens in the right gutter, past the end of your text.
+
+Select some words, or put the cursor where you want it, then hover the icon and click a row. The key stays open while the pointer is on it, so you can apply several in a row. It closes when the pointer leaves.
+
+*   **Selected text** wraps the words you selected: bold, italic, strikethrough, highlight, comment and links. **Clear formatting** takes them off again. Highlights come in six colors with Obsidian 1.14 or later.
+*   **Whole line** applies to the line the cursor is on: headings, bullet and numbered lists, checkboxes and quotes.
+*   **Insert** adds a footnote after the selected words and moves you to its note, ready to type. Tables and dividers go below the line.
+*   **Callouts** wrap the selected lines in a colored box. With the cursor in a callout, click another type to change it.
+
+You can also select words and type the mark. `==`, `**`, `*`, `~~` and `[[` wrap the selection and keep it selected, as long as **Auto pair Markdown syntax** is on in Obsidian's Editor settings.
+
+The key shows your own hotkey if you've set one. In Reading view it's a sheet to read; switch to editing to apply formatting.
+
+Comments and callouts are left out of PDF and Word exports by default, so they suit notes to yourself. Highlighted words print as plain text in those exports.
+
 ## Search
 
 <p align="center"><img src="images/ui-search-results.png" alt="Search results with highlighted scene numbers on the timeline" width="500"></p>
@@ -112,6 +129,3 @@ Open **Radial timeline: Timeline search**, choose **Search options**, and press 
 Timeline fields is selected by default. Your scope choices are saved. Matching scene numbers light up across subplot rings; hover highlights apply to matches in timeline fields. Use **Clear timeline search** to clear the results.
 
 Local LLM assist sends the selected material to your configured Local LLM endpoint. Use a server on the same machine to keep manuscript text on-device.
-
-## Rotate the timeline
-In Narrative and Progress modes you can use the **rotation toggle** (arrow icon near the outer ring) to rotate the timeline for easier reading. The rotation offset is **act-aware** (based on your configured **Act count**) and keeps scene number squares oriented correctly.

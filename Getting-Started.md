@@ -7,10 +7,12 @@ You get two workspaces: the **[Radial Timeline View](Radial-Timeline-View)** for
 
 The Welcome screen offers these starting points:
 
-1.  **Explore a finished book** — add a free, fully analyzed demo such as [Pride & Prejudice](Sample-Vault) or [The Odyssey](Odyssey-Demo-Vault) to this vault from the demo chooser. No API key needed to explore it.
+1.  **Explore a finished book** — add a free, fully analyzed Story Vault such as [Pride & Prejudice](Sample-Vault) or [The Odyssey](Odyssey-Demo-Vault) to this vault with **Choose a story**. No API key needed to explore it.
 2.  **Set Book Project** — choose the manuscript folder that drives the timeline, exports, Inquiry scope, and Book Manager. Use this when starting scene notes yourself, or follow **→ or open Book Designer** to plan the book first.
 3.  **Import a manuscript** — bring an existing draft in from a [Scrivener export, a Word document, or one big file](Onboard-Existing-Manuscript), with **Structure only — no AI** as the default.
 4.  **Visit the website** — [radialtimeline.com](https://radialtimeline.com) for support docs and the [Community](Settings-Community), where you can share your writing journey at your own comfort level.
+
+A new book opens on an empty timeline that says **Your timeline is ready**. **Open Timetable** leads to Outline, where you add an outline document to begin.
 
 > [!TIP]
 > **Coming from Scrivener, Word, or another tool?** [Import a manuscript](Onboard-Existing-Manuscript) lets you select an export directly and review scene notes before writing them. A supplied Scrivener outline CSV determines import order; without one, numbered filenames determine it. You map exported metadata once during import. See [Scene Properties (Core + Advanced)](YAML-Frontmatter) for the full schema.
@@ -25,7 +27,7 @@ Choose a vault layout and stick with it: a single-book vault, a single vault wit
 
 **2. Bring in scenes.**
 
-*   *Fresh vault:* run **Radial timeline: Book designer** to generate a scaffold (acts, subplots, optional beats), or run **Radial timeline: Create note… → Scene → Core scene** to start with a single scene.
+*   *Fresh vault:* run **Radial timeline: Book designer** to generate a scaffold (acts, subplots, optional beats), or run **Radial timeline: Note create → Scene → Core scene** to start with a single scene.
 *   *Existing vault:* your scene notes should use `Class: Scene`. The main scene properties are `Act`, `Synopsis`, and `Subplot`. Chronologue uses `When` and `Duration`; Progress uses `Status` and `Publish Stage`. If your vault uses different property names, enable **Remap frontmatter field keys** under **Settings → Advanced → Configuration**.
 
 **3. Choose a beat system (optional).** Pick from the built-in systems (**Save the Cat**, **Hero's Journey**, **Classic Dramatic Structure**, plus podcast, video, documentary, romance, and thriller arcs) or build a **Custom** system in [Settings → Core → Story beats system](Settings-Core#story-beats-system). Use **Create beat notes** to generate beat notes, and **Repair beat notes** to realign existing ones after changes.
@@ -43,7 +45,7 @@ The four modes in the Radial Timeline View — switch with `1`/`2`/`3`/`4` or th
 *   **Chronologue** (`3`) — story-world time, duration, and gaps
 *   **Gossamer** (`4`) — beat-level scoring across Momentum, Tension, Activity, Interiority
 
-**Day to day:** write scenes, keep `Synopsis` current, update `Status` from Todo → Working → Complete. Use **Timeline search** to find scenes across metadata. See [How to](How-to) for task recipes (reordering, subplots, rotation, search).
+**Day to day:** write scenes, keep `Synopsis` current, update `Status` from Todo → Working → Complete. Use **Timeline search** to find scenes across metadata. See [How to](How-to) for task recipes (reordering, subplots, search).
 
 **When you're ready to share:** run **Radial timeline: Manuscript export** to compile to Markdown, an outline, Word (DOCX), or PDF. Word requires Pandoc; PDF requires [Pandoc](https://pandoc.org/installing.html) and a LaTeX distribution; configure under **Settings → Publish**. See [Publishing](Publishing) for templates and Signature setup.
 

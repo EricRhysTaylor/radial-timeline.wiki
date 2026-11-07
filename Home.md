@@ -23,7 +23,7 @@ Radial Timeline maps your manuscript in Obsidian. Explore scenes, subplots, stor
 ## What It Does
 Arrange scenes by act, subplot, and manuscript or chronological order. Hover for a synopsis and saved Pulse feedback; highlight a scene across its subplots to follow connected story threads.
 
-The [Timetable](Timetable) opens beside the wheel: review scene properties, write sketches, and promote notes to scenes. [Manuscript export](Manuscript-Export) also publishes folders and standalone Markdown files.
+The [Timetable](Timetable) opens beside the timeline as a table, scene panels, or an outline: review scene properties, write sketches, drag notes into the book, promote notes to scenes, map subplots on a Canvas, and turn a Canvas straight into scenes. [Manuscript export](Manuscript-Export) also publishes folders and standalone Markdown files.
 
 ## The 4 Critical Timelines
 Radial Timeline™ captures and visualizes all 4 critical timelines:
@@ -57,7 +57,7 @@ Radial Timeline™ captures and visualizes all 4 critical timelines:
 
 *   **[Getting Started](Getting-Started)** — fresh vault setup, existing vault setup, migrating from Scrivener, and the core workflow.
 *   **[Book Designer](Book-Designer)** — instantly generate a manuscript set with acts, subplots, and beats.
-*   **[Demo vaults](Sample-Vault)** — explore *Pride & Prejudice*, [*The Odyssey*](Odyssey-Demo-Vault), and *Sherlock Holmes*, fully analyzed, with no API key needed.
+*   **[Story Vaults](Sample-Vault)** — explore *Pride & Prejudice*, [*The Odyssey*](Odyssey-Demo-Vault), and *Sherlock Holmes*, fully analyzed, with no API key needed.
 *   **[Radial Timeline View](Radial-Timeline-View)** — the four modes at a glance: Progress, Narrative, Chronologue, Gossamer.
 *   **[Community](Settings-Community)** and **[Desk Lamps](Desk-Lamps)** — share your progress with other writers, and see when your writing friends are at their desks.
-*   **[How to](How-to)** — task recipes for reordering scenes, managing subplots, search, and rotation.
+*   **[How to](How-to)** — task recipes for reordering scenes, managing subplots, and search.

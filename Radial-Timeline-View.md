@@ -3,7 +3,7 @@ The Radial Timeline View is the main workspace: you work with scenes, subplots, 
 <p align="center"><img src="images/view-radialtimeline-chronologue.png" alt="Radial Timeline View in Chronologue mode" width="720"></p>
 <p align="center"><sub>Radial Timeline View — shown in Chronologue mode</sub></p>
 
-**Open**: Command palette → **`Radial timeline: Open`**, or click the Radial Timeline logo icon in the ribbon.
+**Open**: Command palette → **`Radial timeline: Timeline open`**, or click the Radial Timeline logo icon in the ribbon.
 
 ## Overview
 
@@ -22,6 +22,7 @@ A radial manuscript workspace with four modes:
 ## What You Can Do
 
 *   write, add, or reorganize scenes
+*   drag a note from the file explorer onto the wheel to add it to the book; in Narrative or Progress, drop it on a scene to place it right after that scene (see [Add a note to the book](Timetable#add-a-note-to-the-book))
 *   switch between books or view an entire Saga from the title-bar book selector
 *   open a writing session from the title-bar count/session button
 *   use the timeline legend to read scene actions and mode-specific controls
@@ -41,11 +42,11 @@ See [Narrative Mode](Narrative-Mode#book-and-saga-scope) for Saga behavior and l
 
 ### In a narrow pane
 
-The title bar fits the pane you give it. When the right side needs room, the mode buttons slide left to make it. In a narrower pane the command, print, bug, and settings icons fold into one menu button, then the search field and book selector get shorter. Only in the narrowest panes do the inactive modes shrink to their number, such as **1 2 Narrative 3 4**.
+The title bar fits the pane you give it. When the right side needs room, the mode buttons slide left to make it. In a narrower pane the title bar icons (**Timetable**, **Canvas create subplot map**, commands, manuscript export, bug report, **Help**, and **Settings**) fold into one **Timeline actions** menu button, then the search field and book selector get shorter. Only in the narrowest panes do the inactive modes shrink to their number, such as **1 2 Narrative 3 4**.
 
 ## Getting Help
 
-**GET HELP** in the corner of the timeline opens the Community help page: how-to answers, the Guide, private requests to the Radial Timeline team, and known issues, all in one place.
+**Help** in the title bar opens the Community help page: how-to answers, the Guide, private requests to the Radial Timeline team, and known issues, all in one place.
 
 ## Bug Reports
 

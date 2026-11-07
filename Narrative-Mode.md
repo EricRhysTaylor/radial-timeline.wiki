@@ -112,6 +112,24 @@ Turn placards on with **Settings → Advanced → Configuration → Show part an
 <p align="center"><img src="images/feature-parts-chapters.png" alt="Narrative Mode chapter and part markers around the perimeter" width="560"></p>
 <p align="center"><sub>Publishing markers on the perimeter — chapter starts, part boundaries, and combined Part/Chapter breaks</sub></p>
 
+## Character Lanes
+
+Character lanes follow the main characters through the book, in the order a reader meets the scenes. Up to four thin lanes sit just inside the outer ring, one per character, each in its own color.
+
+<p align="center"><img src="images/character-lanes.webp" alt="Pride and Prejudice in Narrative mode with four character lanes inside the outer ring, and the ring key open listing the six rings and the lanes for Elizabeth Bennet, Mr. Bennet, Jane Bennet and Mrs. Bennet, their names also shown on the wheel" width="600"></p>
+<p align="center"><sub>Character lanes with the ring key open — titles across the bottom of the wheel read upright</sub></p>
+
+*   **Who gets a lane**: the four characters who are POV in the most scenes. If fewer than four characters ever hold POV, the remaining lanes go to the characters who appear in the most scenes.
+*   **Tall mark**: a scene told from that character's point of view.
+*   **Short mark**: a scene the character is in.
+*   **No mark**: the character is absent, so a run of empty lane shows how long they are gone.
+
+A scene's characters come from its `Character:` list. The first name is the POV character, or the first several when the scene's `POV:` asks for more, following the **Global POV** setting. Hover a mark to outline it, light its scene and show the character's name right beside it.
+
+The names are in the **ring key**: hover or click the layers icon in the title bar, or hold **Shift**. The key lists the lanes below the rings, each beside its color, and while it is open the names also appear on the wheel, stepped back from 12 o'clock along their lanes. Hover a character in the key to light every scene they're in, across all the rings. The eye button beside **Character lanes** in the key shows or hides the lanes.
+
+The lanes take a little room from the rings. Turn them on with the eye button in the ring key, or with **Settings → Core → Point of view → Character lanes**.
+
 ## Dominant Subplots
 
 When a scene belongs to multiple subplots, the outer All Scenes ring must choose one color. You control which subplot wins:

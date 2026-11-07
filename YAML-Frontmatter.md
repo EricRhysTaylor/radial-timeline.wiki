@@ -21,6 +21,7 @@ Subplot: Main Plot        # Single subplot (or use array format below for multip
 Character:                # Characters in the scene (use array format below for multiple)
 POV:                      # blank, first, you, third, omni, narrator, two, all, count
 Words:                    # Optional word count/statistics
+Total Time:               # Hours on this scene, added from writing sessions you approve
 Runtime:                  # Optional runtime estimate or override
 Publish Stage: Zero       # Progress stage (Zero/Author/House/Press)
 Status: Todo              # Scene status (Todo/Working/Complete)
@@ -29,7 +30,7 @@ Pulse Update:             # AI-generated scene pulse analysis flag
 Summary Update:           # Summary scene refresh flag
 ```
 
-Book Designer and Create note generate the core scaffold above. `ID` is inserted automatically for stable scene citations, and the advanced properties editor can maintain the current core and advanced field order.
+Book Designer and Note create generate the core scaffold above. `ID` is inserted automatically for stable scene citations, and the advanced properties editor can maintain the current core and advanced field order.
 
 <p align="center"><img src="images/scene-properties.png" alt="A scene note's core properties in Obsidian's Properties view" width="420"></p>
 <p align="center"><sub>A scene’s core properties as Obsidian shows them at the top of the note</sub></p>
@@ -123,6 +124,37 @@ When:
 ```
 
 Use **Promote to scene** when it is ready; existing values and prose are preserved. See [Promoting notes](Timetable#promote-a-note-to-a-scene).
+
+When you place a sketch in the Timetable, Canvas or Outline, Radial Timeline records where it sits:
+
+```yaml
+Place after scene: scn_8f3a2c1e   # the ID of the scene it follows
+Sketch order: 20                  # its order among sketches at that spot
+Source: "[[Story Outline]]"       # only for sketches created from an outline document
+```
+
+Leave these to the Timetable: dragging a sketch, or **Move up** and **Move down** when converting Canvas cards, rewrites them. A sketch without **Place after scene** sits at the end of its act. See [Place scenes and sketches from the table](Timetable#place-scenes-and-sketches-from-the-table).
+
+## Outline Notes (YAML)
+
+`Class: Outline` marks a planning document in a book folder, such as a chapter outline or a synopsis. The Timetable’s **Outline** layout lists it under **Outline documents** without attaching it by hand, and **Create sketches from this document** turns its headings into sketches. See [Outline](Timetable#outline).
+
+```yaml
+Class: Outline
+```
+
+## Images for Timetable Panels
+
+**Panels** and Canvas cards show an image on each card. An image file named after a character or place, such as `Elizabeth Bennet.webp`, is found anywhere in the vault; numbered copies such as `Elizabeth Bennet 2.webp` are further portraits of the same character, and each scene keeps the one it was given. To choose the image yourself, name it in an `Image` property, such as `Image: Elizabeth Bennet.png`; it takes the place of the match by name. The cards read these properties:
+
+| Property | On | Shows |
+|---|---|---|
+| `Image` | a character note | the portrait to use for that character, instead of the image found by name |
+| `Image` | a Place note | the place, for the first place in a scene’s **Place** list, instead of the image found by name |
+| `Place image` | a scene or sketch | the place art for that note only, instead of the Place note’s image |
+| `Scene image` | a scene | artwork for the scene itself |
+
+Each value names an image in the vault, such as `Elizabeth Bennet.png` or `"[[Longbourn.webp]]"`. PNG, JPEG, GIF, WebP and AVIF work. See [Panels](Timetable#panels).
 
 ## Beat Notes (YAML)
 
