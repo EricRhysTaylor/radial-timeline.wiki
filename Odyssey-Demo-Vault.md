@@ -16,7 +16,7 @@ The poem doesn't run in a straight line, which makes it a good test of a circula
 
 ## What's inside
 
-*   **89 scenes and 12 beats.** The complete narrative, divided into scenes across all 24 books, plus 12 Hero's Journey beat notes. Every scene has a synopsis, act, story-time date and duration, subplot, point of view, character and place links, and a citation back to the source.
+*   **89 scenes and 12 beats.** The complete narrative, divided into scenes across all 24 books, plus 12 Hero's Journey beat notes. Every scene has a synopsis, act, story-time date and duration, subplot, narration, character and place links, and a citation back to the source.
 *   **Three acts.** *Search and exile* (Books 1–9), *Wanderings and return in disguise* (Books 10–16), and *Reckoning and restoration* (Books 17–24).
 *   **Five rings in Narrative mode.** The Main Plot follows Ulysses's homecoming. Four motif rings offer other reading paths: *Telemachus Comes of Age*, *Hospitality and Loyalty*, *Penelope and the Suitors*, and *Recognition and Restoration*.
 *   **51 characters and 27 places.** Selected for the scenes that need them, with Butler's names first and familiar Greek names as aliases (Ulysses is also Odysseus).
@@ -30,7 +30,7 @@ The poem doesn't run in a straight line, which makes it a good test of a circula
 
 Books 9–12 are Ulysses's own account of his wanderings, told at the Phaeacian court years after the events. The vault dates those scenes to when their events happened, so **Chronologue** moves them to the start of the timeline, ahead of scene 1. Shorter stories told inside a scene, such as Nestor's and Menelaus's, keep the date of the telling.
 
-**About the dates:** Radial Timeline counts years forward and has no BCE, so the vault uses a notional calendar. It anchors the fall of Troy at the year 1184 and counts forward from there, keeping the poem's intervals, including a year with Circe and seven years with Calypso. The years shown are illustrative coordinates, not historical dates.
+**About the dates:** Radial Timeline reads dates before the common era, such as `When: 1184 BCE`. This edition of the vault still uses a notional calendar: it anchors the fall of Troy at the year 1184 and counts forward from there, keeping the poem's intervals, including a year with Circe and seven years with Calypso. The years shown are illustrative coordinates, not historical dates.
 
 ## Every scene annotated
 
@@ -41,7 +41,7 @@ Hover any scene to read its synopsis and Pulse analysis. The AI readings are cur
 
 ## Editorial choices
 
-*   **Point of view is set per scene.** Homer's narrator is omniscient (`omni`). Scenes told in the first person, such as Ulysses's wanderings, Menelaus's story of Proteus, and the invented Cretan tales, are `first`, with the storyteller listed first under `Character`.
+*   **Narration follows the teller.** The book is narrated by Homer's omniscient narrator (`omni`). Scenes told in the first person, such as Ulysses's wanderings, Menelaus's story of Proteus, and the invented Cretan tales, are `first`, with the storyteller listed first under `Character`.
 *   **The Hero's Journey is an interpretation.** The beats follow manuscript order. They are a reading of the poem, not a claim that it fits a modern template.
 *   **Selective notes.** Character and place notes cover the figures that matter to the story, not every name that appears once.
 

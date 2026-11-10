@@ -31,6 +31,8 @@ If you delete the Radial Timetable view or change it beyond repair, choose **Res
 
 ## Read the rows
 
+![The timeline beside the TimeTable table, showing scene rows, dates, characters, places, and synopses](images/homepage-timetable-full.webp)
+
 - **Scene number:** the number cell carries writing status and Publish Stage colors. Story beats have their own number treatment; sketches remain distinct from scenes. Click a scene's number cell to set its Status or Publish Stage, or click a Status, Publish Stage, or Act cell for that property's values. Marking a scene Complete sets Due to today, as it does from the wheel.
 - **Row controls:** beside each number, each control in its own place so they line up down the table:
   - the stage letter (**Z** Zero, **A** Author, **H** House, **P** Press) in its stage color, or a sketch’s chevron;
@@ -50,7 +52,7 @@ If you delete the Radial Timetable view or change it beyond repair, choose **Res
 
 The **✱** button in the table’s corner opens the Timetable keys: what the row marks mean (including the row controls, **+** and **++**, and the Words bar), what each click does, and the corner buttons. A badge names the mode the table follows, and a section on top explains what that mode changes (Chronologue’s date dividers and its Gap or Running time column, Progress’s act totals and overdue dates, Gossamer’s beats and scores). The timeline’s own **✱** key covers the wheel, including the open-query mark and the clicks that link to a Timetable.
 
-Hover a scene row to highlight it on the wheel and give its row a solid leading accent and a muted color wash. The color follows the rendered scene: subplot color in Narrative and Chronologue, status or Publish Stage color in Progress, or the active column coloring. Hover a scene on the wheel to reveal its row in that specific cell’s color. Click a scene row to open its note; **Shift-click** brings the timeline forward and highlights that scene. Right-click a scene row for the timeline’s scene menu.
+Hover a scene row to highlight it on the wheel and give its row a solid leading accent and a muted color wash. The color follows the rendered scene: subplot color in Narrative and Chronologue, status or Publish Stage color in Progress, or the active column coloring. Hover a scene on the wheel to light its row in that specific cell’s color; hold **Shift** as you hover to bring the row into view, centered, as Canvas does with its cards. A plain hover never scrolls, so a pointer or a dragged file crossing the timeline leaves Table, Panels, and Outline where they are. Click a scene row to open its note; **Shift-click** brings the timeline forward and highlights that scene. Right-click a scene row for the timeline’s scene menu.
 
 Hold **Shift** while hovering a cell its column cuts off, such as a long Synopsis, a list of characters, or a beat’s purpose, to read its full text in a panel under the cell. Letting go of Shift, leaving the cell, or scrolling puts it away.
 
@@ -71,7 +73,7 @@ Expand the reference control beside a scene number to see its dated passages, th
 
 ### Follow the timeline’s mode
 
-The Timetable draws itself in the timeline’s mode, and **Mode** in its toolbar shows which. Choose a mode from its menu to pin the table to it; a lock marks a pinned mode, and **Follow the timeline** releases it. A sort set in the Bases toolbar still wins over the mode’s order. The Outline layout always follows narrative order.
+The Timetable draws itself in the timeline’s mode, and **Mode** in its toolbar shows which. Choose a mode from its menu to pin the table to it; a lock marks a pinned mode, and **Follow the timeline** releases it. While the timeline is in the pinned mode, the table shows what the timeline shows, such as Chronologue's Shift gaps or Narrative's running times; pinned to any other mode, it shows that mode's plain order. A sort set in the Bases toolbar still wins over the mode’s order. The Outline layout always follows narrative order.
 
 | Timeline mode | What the table shows |
 |---|---|
@@ -88,7 +90,7 @@ A view with a filter of its own (**This view** in the Filter menu) turns the len
 
 ### Color the timeline by a column
 
-Right-click a stored scene-property column header to color the timeline’s scenes by values such as Character, Place, POV, Type, or your own categories. Every list member is available, including a character never listed first. Unfilled template fields such as `{{Character}}` count as no value.
+Right-click a stored scene-property column header to color the timeline’s scenes by values such as Character, Place, Narration, Type, or your own categories. Every list member is available, including a character never listed first. Unfilled template fields such as `{{Character}}` count as no value.
 
 The timeline takes its colors at once: up to eight categories, starting with the eight that have the most scenes. **Edit key**, in the key above the timeline, chooses others, with a search for a long list. Other scenes stay muted. The key shows each category’s scene count and states when only part of the column is colored. A scene takes the color of its rarest colored category, so a character in nearly every scene leaves room for the others.
 
@@ -123,22 +125,26 @@ Notes you open from the Timetable appear in a pane below the table, so the wheel
 
 ## Panels
 
+![The timeline beside TimeTable Panels, with scene cards and character portraits](images/homepage-timeline-panels.webp)
+
 **Panels** shows each scene, beat and sketch as a card, act by act: number, title, date, rings, characters and the synopsis, with an image beside them. Beats show their purpose; sketches show their text, and **Expand sketch** opens the rest.
 
-<p align="center"><img src="images/timetable-panels.webp" alt="Timetable Panels beside the wheel: Pride and Prejudice scene cards with a character portrait, date, rings, characters and synopsis, and the Image, Image sizing and Panel size controls above them" width="800"></p>
+<p align="center"><img src="images/timetable-panels.webp" alt="Timetable Panels beside the wheel: Pride and Prejudice scene cards, each with a character portrait over a picture of the place, the date, rings, characters and synopsis" width="800"></p>
 
-- **Image** chooses what each card shows: **Character** (a portrait of one of the scene’s characters, chosen by **Character selection**), **Place**, **Place + character** (the place, or the character when the scene has no place image), **Place background + character** (the character’s portrait over the place, with the card’s text on a backing you set with **Text backing**: **Subtle**, **Balanced** or **Strong**), **Scene artwork**, or **None**. An image file named after a character or place is matched by itself, and an `Image` on the character or Place note comes first; see [Images for Timetable Panels](YAML-Frontmatter#images-for-timetable-panels).
+- **Image** chooses what each card shows: **Character** (a portrait of one of the scene’s characters, chosen by **Character selection**), **Place**, **Place + character** (the place and the character side by side, or whichever one the scene has), **Place background + character** (the character’s portrait over the place, with the card’s text on a backing you set with **Text backing**: **Subtle**, **Balanced** or **Strong**), or **None**. A character’s or place’s picture comes from its note’s `Image`, or else a picture named after it; see [Images for Timetable Panels](YAML-Frontmatter#images-for-timetable-panels).
 - **Character selection** decides whose portrait a card shows, among the scene’s characters who have one: **Most distinctive** (the default, the character who appears in the fewest scenes of the book, so each card tells you something), **First listed**, **Second character**, **POV character**, or **Balanced variety** (like Most distinctive, but avoids showing the same face on two cards in a row).
-- **Choose card image…**, on a card, sets that scene’s image by hand: pick one of its characters, **Next portrait** to step through a character’s portraits, choose any image, or **Choose place background…**. **Return to automatic images** hands the choice back to **Character selection**.
-- **Image sizing:** **Fill** crops the image to the card, **Fit** shows all of it. **Set image focus**, on a card, picks the part of the image that stays in view: click the image or use the sliders, or **Center** to reset.
+- **Card images**, the picture button on a card, says where the card’s portrait and place come from (*Portrait: from Elizabeth Bennet’s note*, *Place: picture named Longbourn 2.webp*), and changes them for that card only: pick one of its characters, **Next portrait** to step through a character’s numbered portraits, **Choose portrait…**, or **Choose place image…**. **Return to automatic images** hands the choice back.
+- **Image sizing:** **Fill** crops the image to the card, **Fit** shows all of it. **Set image focus**, on a card, picks the part of the image that stays in view: click the image or use the sliders, or **Center** to reset. A focus point belongs to the picture, so Canvas cards crop it the same way.
 - **Portrait shape:** **Square** or **Landscape**.
 - **Panel size:** **Small**, **Medium** or **Large**.
-- In a narrow pane these choices fold into **Image settings**, the image button in the toolbar, grouped as **Image combinations**, **Background treatment**, **Character selection** and **Formatting**.
+- In a narrow pane these choices fold into **Image settings**, the image button in the toolbar, under **Image combinations**, **Background treatment**, **Character selection**, **Image sizing**, **Portrait shape** and **Panel size**.
 - **Synopsis:** click it, or **Add synopsis** on a card without one, to edit it in place, then **Save**. If the note changed elsewhere meanwhile, your edit stays in the field so you can copy it.
 
-The layout, image and size choices are saved with the view. **Character selection** applies across your books, and a card’s own image choice stays with that note.
+The layout and panel size are saved with the view. The image choices (**Image**, **Text backing**, **Image sizing**, **Portrait shape** and **Character selection**) are shared with Canvas cards and apply across your books, and a card’s own picture choices stay with that note.
 
 ## Outline
+
+![The TimeTable outline beside an open scene note](images/homepage-outline-note.webp)
 
 **Outline** lists the book act by act in narrative order, whatever mode the timeline is in, with each scene’s synopsis. **Show beats** adds the story beats between them.
 
@@ -168,18 +174,29 @@ Each scene appears in every subplot lane it belongs to, as a card linked to its 
 
 <p align="center"><img src="images/canvas-subplot-map.webp" alt="Wickham's Story hovered on the wheel, and its four cards lit across the subplot lanes of the Canvas map beside it, with the story navigation bar reading Scene 16 of 61" width="800"></p>
 
+<p align="center"><img src="images/homepage-timeline-canvas.webp" alt="The timeline beside a Canvas subplot map of Pride and Prejudice" width="800"></p>
+
 - **Story navigation**, the bar along the top of the map: drag the slider to travel scene by scene (*Scene 16 of 61 · Wickham’s Story*), **Zoom to selection** to frame the selected cards, or **Fit all**. Act labels stay readable when you zoom out.
-- **Canvas card view**, in the Canvas title bar: **Preview** (synopsis or opening text), **Title**, or **Full note**. Notes in your books open in **Preview** on any Canvas, and a choice here lasts until you close that Canvas. Other notes keep Obsidian's usual look, and a Canvas with no book notes has no **Canvas card view** button. Double-click a card to edit its note. The same menu has **Character selection**, **Show place background**, **Landscape**, **Show overdue scenes**, which marks late scenes, and **Follow Shift-hover from timeline in Canvas**: hold Shift while you hover a scene on the wheel, and the map travels to it and holds it in view. Cards carry their subplot colors.
+- **Canvas card view**, in the Canvas title bar: **Preview** (synopsis or opening text), **Title**, or **Full note**. Notes in your books open in **Preview** on any Canvas, and a choice here lasts until you close that Canvas. Other notes keep Obsidian's usual look, and a Canvas with no book notes has no **Canvas card view** button. Double-click a card to edit its note. The same menu has the Panels image choices (**Image combinations**, **Background treatment**, **Character selection**, **Image sizing** and **Portrait shape**, shared with Panels), **Show overdue scenes**, which marks late scenes, and **Follow Shift-hover from timeline in Canvas**: hold Shift while you hover a scene on the wheel, and the map travels to it and holds it in view. Cards carry their subplot colors.
 - **The map and the wheel point at each other.** Hold Shift as you hover a scene on the timeline and its cards light up on the map; click a card and its scene lights on the timeline and in the Timetable. A card’s menu adds **Radial Timeline: Show in Timetable**, **Radial Timeline: Show on timeline** and, for sketches and notes without a Class, **Radial Timeline: Promote to scene**.
 
 ## Bring ideas from Canvas
 
-Open an Obsidian Canvas and select **Turn Canvas cards into scenes or sketches** in its title bar, or run **Radial timeline: Canvas convert cards to scenes or sketches**. You can also find the action in the active Canvas file’s menu. Choose the book, then what to **Create**. Each selected card becomes a note in the book folder; its text stays in the note body, and its Canvas card becomes a link to the same note. Its position, color and connections stay in place. Cards you leave out stay on the Canvas as they are, and existing file cards are left alone. The first line suggests the note’s title.
+Open an Obsidian Canvas and select **Turn Canvas cards into scenes or sketches** in its title bar, or run **Radial timeline: Canvas convert cards to scenes or sketches**. You can also find the action in the active Canvas file’s menu. Choose the book, then what to **Create**. Each selected card becomes a note in the book folder; its text stays in the note body, and its Canvas card becomes a link to the same note. Its position and connections stay in place, and so does its color, except that a scene’s card takes its subplot’s timeline color. Cards you leave out stay on the Canvas as they are, and existing file cards are left alone. The first line suggests the note’s title.
 
 **Scenes** suit a story you have mapped out. Each selected card becomes a numbered scene at the end of its act, with its subplot and the scene template, and the timeline opens.
 
 - **Acts:** a card named *Act 2* starts that act, and the cards after it join, reading down the map, or left to right when the Act cards run along the top. Cards ahead of every Act card join Act 1. With no Act cards, scenes spread evenly across the acts. The **Act** menu can put them all in one act instead. The dialog’s list shows where each act starts. **Move up** and **Move down** set the order; moving a card past an act break moves it into that act first.
-- **Subplots:** select idea cards and click a swatch on the bar at the top left of the Canvas. The swatches are your [subplot ring colors](Settings-Core#subplot-ring-colors), named as they are in Settings. In the dialog, each color gets a row: type a new subplot name, or pick one from the list of the book’s subplots, each shown with its timeline color. Cards of that color join that subplot, and cards with no name join Main Plot. A color starts on its subplot when the linked cards of that color on the Canvas already share one, so cards you add later keep the same meaning, or when the color exactly matches a ring. The dot at the end of the row shows the color the ring will have: ring colors follow a ring’s place on the timeline, and that place follows its scene count.
+- **Subplots:** give each branch of cards its subplot on the Canvas. Right-click an idea card, or a selection of them, and choose **Radial Timeline: Color by subplot**. The list shows the active book’s subplots in ring order, each in its timeline color, then its new subplots marked *new*, with a check by the one the cards already stand for. Choose one and every card takes that subplot’s exact color. **New subplot…** at the bottom names a new subplot and gives its cards a free color from your [subplot ring colors](Settings-Core#subplot-ring-colors); the colors other subplots wear are shown with their names, and can’t be chosen. A new subplot belongs to its book: every Canvas of that book lists it, and no other new subplot can take its name or color, until its scenes exist or no card on any Canvas still wears it. Cards you color with Canvas’s own color tools are matched by their color in the dialog.
+
+  Radial Timeline remembers which subplot the menu gave each card, as long as the card keeps that color, and checks whenever a Canvas changes or opens and when Obsidian starts. A palette color can pass to another subplot as rings change order, so the dialog trusts that memory before the color. A card you copy keeps its original’s subplot when no other subplot was given that color on the Canvas. Rename a subplot with the [Subplot manager](Commands#manage-subplots) and its color and the cards given it follow the new name. If you rename it by hand in the scenes’ properties, or remove it, those cards are matched by their color again. A card colored back after an undo (a redo) keeps its subplot.
+
+  In the dialog, each card color gets a row, and cards the menu gave different subplots get separate rows. A row starts filled in when its cards stand for a subplot: the one the menu gave them, the one their linked cards on the Canvas share, or the subplot, or new subplot, that wears exactly that color. **Ring color changed** marks a row whose subplot wears another color than its cards. Change any row by typing or picking from the same list; **New subplot…** there names one in a free palette color. Cards of that color join that subplot.
+  - **A new subplot** wears the palette color chosen for it, and the other rings keep theirs. When that color is the one its ring would take anyway, it simply follows the palette; otherwise the subplot keeps it as its own color. Typing a new name on a free palette color gives the subplot that color. Two rows given the same new name make one subplot in the first color; two new names can’t share a color, so the later one asks for its own (**Choose color**).
+  - **One of your subplots** keeps the color it already has.
+  - **Every card color needs a subplot.** A row with none is marked **Needs a subplot**, and a color outside the timeline’s colors, such as another Canvas color or a custom one, is marked **Not a timeline color**. **Create** waits until each such row has one of your subplots, or a new name with a palette color (**Choose color**). Cards with no color join Main Plot.
+
+  When you click **Create**, each new scene’s card takes its subplot’s timeline color, so the Canvas and the timeline match. A dot at the end of a row shows that color when it differs from the cards’, as the ring will look once the scenes join it: rings without a color of their own take palette colors in ring order, and ring order follows scene counts. The timeline opens, or an open one redraws, once Obsidian has read every new scene, so it appears complete and only once. Change or reset a subplot’s own color in [Settings → Core → Subplot ring colors](Settings-Core#subplot-ring-colors).
 
 **Sketches** suit loose ideas. Choose an optional act, then where they go: **Place after scene** puts them after a scene you choose, and **End of act or unassigned** at the end of the act. **Move up** and **Move down** set their order. Sketches without an act appear unassigned in the Timetable. Review a sketch’s placement when you promote it to a scene.
 
@@ -199,7 +216,7 @@ Drag selected text from any note onto the timeline or the Timetable. At **Drop t
 
 ## Add a note to the book
 
-Drag a note from the file explorer onto the Timetable to add it to the book. **Add note to the book** asks how to **Use this note as**: a **Scene**, which needs a **Scene number** when its filename has none, or a **Sketch**, with **Place sketch after** a scene or **End of act**. A note with an Act lists the scenes of that act, and a note with none lists the whole book. Select **Add note**. The note moves into the book’s folder if it isn’t there already, and gains its Class and, for a placed sketch, **Place after scene**, plus that scene’s Act when the note has none; its text and other properties stay as they are. A note that already has a Class is left alone.
+Drag a note from the file explorer onto the Timetable to add it to the book. **Add note to the book** asks how to **Use this note as**: a **Scene**, which needs a **Scene number** when its filename has none, or a **Sketch**, with **Place sketch after** a scene or **End of act**. A note with an Act lists the scenes of that act, and a note with none lists the whole book. Select **Add note**. The note moves into the book’s folder if it isn’t there already, and gains its Class, plus, for a placed sketch, that scene’s Act when the note has none; its text and other properties stay as they are. Where a placed sketch sits is kept with the rest of the [sketch placement](YAML-Frontmatter#sketch-notes-yaml), not in the note. A note that already has a Class is left alone. With no book set up yet, **Create book** in the dialog makes your first one and carries on with the note.
 
 On the timeline, drop a note in the empty space around the wheel for the same dialog. In Narrative or Progress, drop it on a scene instead to add it as a scene right after that one: it takes a number that fits after the scene, the scene’s act and the subplot of the ring you dropped it on. If the note already names a different act or subplot, the dialog asks whether to change it. Chronologue takes notes only in the empty space.
 

@@ -10,7 +10,7 @@ The optional **Time References** list records other dates or periods mentioned w
 ID: scn_00000000          # Auto-generated stable scene reference
 Class: Scene              # Type: Scene
 Act: 1                    # Act number within your configured act count
-When:                     # Optional story chronology date (YYYY-MM-DD, optionally 12:34pm)
+When:                     # Optional story chronology date (YYYY-MM-DD, optionally 12:34pm; add BCE for dates before the common era)
 Duration:                 # How long the scene lasts (e.g., "45 seconds", "45s", "45sec", "2 hours", "3days")
 Part:                     # Optional part marker — `true` for numeral only, or a title
 Chapter:                  # Optional chapter marker for publishing and perimeter placards
@@ -18,8 +18,8 @@ Synopsis:                 # Concise present-tense snapshot for hovers/outlines (
 Summary:                  # Extended scene expansion (events, emotional turns, subtext, outcome)
 Pending Edits:            # Notes for next revision (especially for zero draft mode)
 Subplot: Main Plot        # Single subplot (or use array format below for multiple)
-Character:                # Characters in the scene (use array format below for multiple)
-POV:                      # blank, first, you, third, omni, narrator, two, all, count
+Character:                # Characters in the scene; the first name is the POV character
+Narration:                # Leave empty to follow the book's narration; see Narration Keywords
 Words:                    # Optional word count/statistics
 Total Time:               # Hours on this scene, added from writing sessions you approve
 Runtime:                  # Optional runtime estimate or override
@@ -52,15 +52,28 @@ Place:
 
 Obsidian links are supported in properties. Use the double-bracket wikilink format inside quotes if you want a field to link to a note.
 
-## POV Keywords
+<a name="narration-keywords"></a>
+## Narration Keywords
 
-*   `pov: first` — first listed character gets a `¹` marker.
-*   `pov: second` / `pov: you` — inserts `You²` ahead of the cast.
-*   `pov: omni` — shows `Omni³` to signal an omniscient narrator.
-*   `pov: objective` — shows `Narrator°` for camera-eye scenes.
-*   `pov: two`, `pov: 4`, `pov: count`, `pov: all` — highlight multiple carriers.
+Each book sets how it is narrated in its book details (**Settings → Core → Books**, the tag button on the book's card). The POV character is always the first name in `Character`. A scene narrated differently from its book says so in its `Narration` property:
 
-You can control how POV is displayed in **Settings → Core → Point of view**.
+```yaml
+Character:
+  - "Watson"
+  - "Holmes"
+Narration: omni           # This scene only: an omniscient narrator
+```
+
+*   `Narration: first` — the first listed character gets a `¹` marker.
+*   `Narration: second` / `Narration: you` — inserts `You²` ahead of the cast.
+*   `Narration: third` — the first listed character gets a `³` marker.
+*   `Narration: omni` — shows `Omni³` to signal an omniscient narrator.
+*   `Narration: objective` — shows `Narrator°` for camera-eye scenes.
+*   `Narration: two`, `Narration: 4`, `Narration: count`, `Narration: all` — marks that many names at the start of `Character`, for a scene several characters carry, with the book's narration marker.
+
+Descriptions built from these words, such as `third person limited` or `close third`, work too. The scene properties check in **Settings → Core** lists any scene whose `Narration` holds something else, such as a character's name, with its value, so you can open the scene and choose a narration or clear the field; until then the scene follows its book.
+
+New scenes get an empty `Narration` property; a scene that follows its book leaves it empty, or without the property at all. Scenes written before Radial Timeline 8 may carry the field under its earlier name, `POV`. Radial Timeline reads it the same way until you apply **Scene field POV is now Narration** at the top of **Settings → Core**, which renames `POV` to `Narration` and keeps its value. See [Narration](Settings-Core#narration).
 
 <a name="advanced-scene-template"></a>
 ## Advanced Scene Properties
@@ -125,15 +138,15 @@ When:
 
 Use **Promote to scene** when it is ready; existing values and prose are preserved. See [Promoting notes](Timetable#promote-a-note-to-a-scene).
 
-When you place a sketch in the Timetable, Canvas or Outline, Radial Timeline records where it sits:
+A sketch created from an outline document records where it came from, a link you see in Properties and Backlinks:
 
 ```yaml
-Place after scene: scn_8f3a2c1e   # the ID of the scene it follows
-Sketch order: 20                  # its order among sketches at that spot
 Source: "[[Story Outline]]"       # only for sketches created from an outline document
 ```
 
-Leave these to the Timetable: dragging a sketch, or **Move up** and **Move down** when converting Canvas cards, rewrites them. A sketch without **Place after scene** sits at the end of its act. See [Place scenes and sketches from the table](Timetable#place-scenes-and-sketches-from-the-table).
+Where a sketch sits among the scenes, the scene it follows and its order there, is not a property. Radial Timeline keeps it in `Radial Timeline/Sketch Placement/placements.json`, which syncs with your vault, and follows the sketch when you rename or move it. Dragging a sketch in the Timetable, **Move up** and **Move down** when converting Canvas cards, and placing ideas from an outline all set it there. A sketch with no place after a scene sits at the end of its act. See [Place scenes and sketches from the table](Timetable#place-scenes-and-sketches-from-the-table).
+
+Earlier versions wrote this as `Place after scene` and `Sketch order` in the sketch note. The first time Radial Timeline 8 opens your vault, it copies those values into the placement file, so every sketch keeps its place. The lines stay in your notes as you have them, and Radial Timeline no longer reads them after that copy; you can delete them whenever you like.
 
 ## Outline Notes (YAML)
 
@@ -145,16 +158,19 @@ Class: Outline
 
 ## Images for Timetable Panels
 
-**Panels** and Canvas cards show an image on each card. An image file named after a character or place, such as `Elizabeth Bennet.webp`, is found anywhere in the vault; numbered copies such as `Elizabeth Bennet 2.webp` are further portraits of the same character, and each scene keeps the one it was given. To choose the image yourself, name it in an `Image` property, such as `Image: Elizabeth Bennet.png`; it takes the place of the match by name. The cards read these properties:
+**Panels** and Canvas cards show the pictures of a scene’s people and places. A picture belongs to the person or place, never to the scene, and a card finds it this way:
+
+1. **The note’s own `Image` property**, on a character note or a Place note, such as `Image: Elizabeth Bennet.png`.
+2. **Otherwise, a picture named after the character or place**, such as `Elizabeth Bennet.webp`, found anywhere in the vault. Numbered copies such as `Elizabeth Bennet 2.webp` are further portraits; each scene keeps the one it was given.
 
 | Property | On | Shows |
 |---|---|---|
-| `Image` | a character note | the portrait to use for that character, instead of the image found by name |
-| `Image` | a Place note | the place, for the first place in a scene’s **Place** list, instead of the image found by name |
-| `Place image` | a scene or sketch | the place art for that note only, instead of the Place note’s image |
-| `Scene image` | a scene | artwork for the scene itself |
+| `Image` | a character note | that character’s portrait, instead of the picture found by name |
+| `Image` | a Place note | that place, for the first place in a scene’s **Place** list, instead of the picture found by name |
 
-Each value names an image in the vault, such as `Elizabeth Bennet.png` or `"[[Longbourn.webp]]"`. PNG, JPEG, GIF, WebP and AVIF work. See [Panels](Timetable#panels).
+Each value names an image in the vault, such as `Elizabeth Bennet.png` or `"[[Longbourn.webp]]"`. PNG, JPEG, GIF, WebP and AVIF work.
+
+Scenes have no picture properties. To change what one card shows, use the card’s own picture menu (**Card images**): choose a character, step to the **Next portrait**, **Choose portrait…**, **Choose place image…**, or **Return to automatic images**. The top of that menu says where each picture comes from. See [Panels](Timetable#panels).
 
 ## Beat Notes (YAML)
 

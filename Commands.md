@@ -122,7 +122,7 @@ Opens the subplot manager for bulk cleanup. Use it when subplot names have drift
 
 Lists active subplots with scene counts and gives you bulk actions:
 
-*   **Rename** a subplot in the active book's scene files.
+*   **Rename** a subplot in the active book's scene files. Its own color, if it has one, and the Canvas cards given it go with the new name; renaming here rather than in each scene's properties is what keeps them.
 *   **Remove** a subplot from the timeline.
 
 <p align="center"><img src="images/panel-manage-subplots-rename.png" alt="Subplot manager — rename detail" width="450"></p>
@@ -269,7 +269,7 @@ Writes a timeline file you can upload on your Community **My Share** page. To sh
 Before anything is written, a dialog lists what the file contains:
 
 *   **Shared when you activate:** scene numbers, acts, subplot names, status, publish stage, book title, and author.
-*   **Held for per-scene reveal:** scene titles, synopses, characters, POV, and story dates. They stay hidden on your public timeline until you reveal each scene from My Share.
+*   **Held for per-scene reveal:** scene titles, synopses, characters, narration, and story dates. They stay hidden on your public timeline until you reveal each scene from My Share.
 
 If your subplot names could themselves reveal plot, turn on **Generic ring names** in the dialog to export them as "Subplot 1, Subplot 2…".
 
