@@ -1,10 +1,22 @@
-<p align="center"><img src="images/settings-social.jpg" alt="Settings → Social tab" width="600"></p>
+<p align="center"><img src="images/settings-social.png" alt="Settings → Social tab: the Reports list with the Default report and a Kickstarter campaign, and Progress tracking" width="600"></p>
 <p align="center"><sub>Settings → Social</sub></p>
 
 The Author Progress Report (APR) creates a spoiler-safe progress graphic for newsletters, social posts, Patreon, and Kickstarter updates.
 
-<p align="center"><img src="images/panel-apr.png" alt="Author Progress Report panel with preview and export options" width="500"></p>
-<p align="center"><sub>Author Progress Report — configure, preview, and export your progress graphic</sub></p>
+<p align="center"><img src="images/panel-apr.png" alt="The Default report open: preview, share file, Publish, Style and export settings" width="500"></p>
+<p align="center"><sub>An open report — preview, share file, Publish, style and settings</sub></p>
+
+## Reports
+
+Settings → Social lists your reports. Every vault has the **Default** report, and you can add a **campaign** for any audience that needs its own look, book or schedule. They work the same way and have the same settings.
+
+Open a report with the arrow at the right of its row. One report is open at a time, and it shows:
+
+- **Preview**: the report exactly as it will be published.
+- **Share file**: the image the report last published, ready to drag into a post.
+- **Publish**: writes the image file now.
+- **Style**: the saved style the report is drawn with, and the designer that edits it.
+- **Book**, **File format**, **Export quality**, **Posting mode**, **Send to Community** and **Teaser reveal**.
 
 ## Progress Tracking
 
@@ -31,22 +43,9 @@ Date Goal measures progress through a date range. Set a start date and target da
 > [!NOTE]
 > APR tracking is separate from the timeline's Estimated Completion feature, which projects pace inside the working manuscript view.
 
-## Reveal Options
-
-Control how much of your story structure is visible:
-
-| Option | What It Shows |
-|--------|---------------|
-| **Subplots** | Multiple concentric rings for each subplot |
-| **Acts** | Act boundary spokes dividing the timeline |
-| **Status Colors** | Scene stage/status colors (Todo, Working, Complete, etc.) |
-| **% Complete** | Large percentage number in the center |
-
-**Tip**: Uncheck all options for a simple progress ring—perfect for early teasers or minimal updates. Manual reveal options are disabled when Teaser Reveal is enabled.
-
 ## Teaser Reveal
 
-For campaigns, enable **Teaser Reveal** to automatically show more detail as your book progresses.
+Turn on **Teaser reveal** for a report to show more detail automatically as your book progresses. New campaigns start with it on; the Default report starts with it off.
 
 Reveal stages:
 
@@ -65,19 +64,11 @@ Preset schedules:
 
 You can click the middle stages in the preview (Scenes, Colors) to skip them and jump to the next stage.
 
-## Preview Size
-
-The **Size** selector (Small, Medium, Large) controls the **design intent** of the graphic — which elements are shown and how dense the layout is — not the final export resolution. The dimensions below refer to the panel's preview only. For a bare progress ring with no text or labels, switch the view mode to **Ring**.
-
-| Size | Preview | Design Intent |
-|------|---------|---------------|
-| Small | 150×150 px | Compact graphic for inline embeds |
-| Medium | 300×300 px | Default — balanced density and labels |
-| Large | 450×450 px | Full layout with all reveal elements |
+With Teaser reveal off, **View** sets how much the report always shows: Complete, Color, Scenes or Ring.
 
 ## Export Quality
 
-The exported file is always rendered at one of three pixel sizes, chosen via **Export quality**:
+Each report is published at one of three pixel sizes, chosen with its **Export quality** setting:
 
 | Quality | Output | File Size | Best For |
 |---------|--------|-----------|----------|
@@ -85,49 +76,54 @@ The exported file is always rendered at one of three pixel sizes, chosen via **E
 | Ultra | 2400 px | ~400 KB | Crisp embeds on high-DPI displays |
 | Print | 4800 px | ~1.2 MB | Print-quality graphics, large banners |
 
-The combination of **Size** (design intent) and **Export quality** (resolution) determines the final PNG: e.g., Medium + Ultra produces the medium layout rendered at 2400 px.
+## Styles
 
-## Styling Options
+Every report is drawn with a saved **style**: its colors, fonts, background and borders. A new vault has one style, **Default**. Choose a report's style from the **Style** list, and open the designer with the arrow beside it.
+
+- Changes in the designer are saved to the style as you make them, and show in every report that uses that style. The Style row names the other reports that share it.
+- **Save as new** copies the style under a new name and switches the open report to the copy. Use it to change one report without changing the others.
+- Deleting a style sends the reports that used it back to Default. The Default style cannot be deleted.
+
+The designer has these controls:
 
 - **Choose Palette**: Applies curated colors across the text elements, seeded from the Title color.
-- **Title**, **Author**, **% Number**, **Stage / RT**: Font, weight, and color for each text element. The Radial Timeline logo follows the Publish Stage color.
-- **Transparent mode**: No background fill, so the graphic adapts to any page. Works for PNG and SVG on platforms that keep transparency.
-- **Background color**: Bakes in a solid background for email newsletters, Kickstarter, PDF exports, or platforms that rasterize SVGs.
+- **Title**, **Author**, **% Number**, **Stage / RT**: Font, weight, and color for each text element. The Radial Timeline logo follows the Publish Stage color. The author name is shared by every report.
+- **Background**: **Transparent**, or a solid color. Picking a color, or a site under **Platform backgrounds**, turns transparency off. Use a color for sites such as Bluesky that show a transparent image on black.
 - **Borders**: Scene borders and act division lines in white, black, none, or a custom color.
 
-## Export And Refresh
+## Publish And Share
 
-APR exports a static **PNG or SVG** file. The **Output file** row in the panel is clickable and reveals the current export file in your system file manager.
+Each report publishes a **PNG or SVG** file, chosen with **File format**. The file's name and folder follow the report's settings and its book, under `Radial Timeline/Social/`.
 
-*   **Update frequency**: Manual Only, Daily, Weekly, or Monthly. Manual mode requires clicking the update button in the APR panel.
-*   **Refresh alert threshold**: Days before showing a refresh reminder in the Radial Timeline View.
-*   **Output file**: Shows the current export file path for the default report or the selected campaign. Click it to reveal the file.
-*   **Auto-update export paths**: When size or schedule changes, updates the default export path if it still matches the default pattern.
+- **Publish** in the open report writes the file. The **Author progress report** command opens a dialog that does the same for any report.
+- The **share file** card shows the published image. Drag it into a post or onto your desktop, choose **Copy image** to paste a PNG, or choose **Show in file manager** to find the file.
+- **Posting mode**: Manual, Daily, Weekly, or Monthly. A Daily, Weekly or Monthly report republishes itself when it is due.
+- **Reminder** (Manual only): days before the report shows a refresh reminder in the Radial Timeline View.
 
 ## Campaigns
 
-Create multiple APR configurations for different platforms:
+Add a campaign with **Add campaign**, or start from a preset:
 
 - **Kickstarter**: 7-day refresh reminders
 - **Patreon**: 14-day refresh reminders
 - **Newsletter**: 14-day refresh reminders
 - **Website**: 30-day refresh reminders
 
-Each campaign can have its own update frequency, refresh alert threshold, output file, export size, and reveal settings. Teaser Reveal can be enabled per campaign, and manual reveal options are available when Teaser Reveal is disabled.
+Each campaign has its own style, book, file format, export quality, posting mode and teaser reveal. Pause a campaign to skip its schedule, or delete it; the Default report can be neither paused nor deleted.
 
-### Send A Campaign To Community
+### Send A Report To Community
 
 Community sharing is available when this vault is connected and **Level 2 — Profile, books + APR** or **Level 3 — Profile, books + writing activity** is selected in Community settings.
 
-For each campaign:
+For each report:
 
-1. Choose the campaign's target book.
+1. Choose the report's book.
 2. Enable **Send to Community**.
-3. Click **Send now** to upload the current APR directly to your private My Share area, or use the campaign's Daily, Weekly, or Monthly update frequency.
+3. Click **Send now** to upload the current APR directly to your private My Share area, or use the report's Daily, Weekly, or Monthly posting mode.
 4. Review the exact image on **My Share**, then activate it when you are ready. Its book must be public first.
 
-The local **Update** action still creates the campaign's PNG or SVG export. **Send now** renders and uploads without requiring a separate local export. A scheduled campaign can do both when it becomes due.
+**Publish** writes the report's PNG or SVG file and, with Send to Community on, uploads it too. **Send now** renders and uploads without writing the local file. A scheduled report does both when it becomes due.
 
 Community uploads always land privately first. Level 2 permits the visual APR but does not share writing-day, streak, minutes, inactivity, or session statistics. Level 3 is the separate opt-in for broader writing activity.
 
-Campaign schedules run while the plugin is open. Due campaigns are checked on plugin startup and hourly while the vault is open. If an update is missed while Obsidian is closed, it runs on the next startup.
+Schedules run while the plugin is open. Due reports are checked on plugin startup and hourly while the vault is open. If an update is missed while Obsidian is closed, it runs on the next startup.
