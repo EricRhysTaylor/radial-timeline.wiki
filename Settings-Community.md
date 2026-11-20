@@ -92,13 +92,11 @@ From Level 2 upward, an [Author Progress Report](Author-Progress-Report) campaig
 
 ## Share Your Timeline
 
-Turn on **Share timeline** to send a book's timeline to your Community account. It arrives private: nobody can see it until you review it and go live. **Open preview** opens the Complete Preview on the website, where you reveal scenes. Going live is always your click.
+Turn on **Keep timeline updated** to send a book's timeline to your Community account. It arrives private: nobody can see it until you review it and go live. **Open preview** opens the Complete Preview on the website, where you reveal scenes. Going live is always your click.
 
 Radial Timeline sends scene order, acts, subplots, status and publish stage. Titles, synopses, cast, narration and story dates are stored privately until you reveal a scene. Under **Details readers can see on a revealed scene**, choose which of those a reader sees. **Generic ring names** shows Subplot 1, Subplot 2 instead of your subplot names.
 
 A live timeline updates with your book sync. Pausing Community sharing stops every update. Sharing a timeline needs a sharing level above Private, and the book needs a source folder in Book Manager.
-
-To share from a file instead, run the [Community timeline share export](Commands#community-timeline-share-export) command and upload the file on My Share.
 
 ## Private Scenes
 
@@ -109,6 +107,8 @@ Under **Private scenes**, turn on **Share scene body** to release the text of a 
 **Preview and release** shows exactly what readers will see: the scene's prose, with its properties, comments, callouts, link syntax and block IDs removed. Choose a rating, **General** or **Mature**, then press **Release**. Scenes with sex in them can't be shared yet. The text is sent on that press. For a released scene, **Preview and update** shows the current text, and **Update for every reader** replaces it; feedback on the earlier version is kept, marked with its version.
 
 A release shares the text with nobody until you choose its readers: **Choose readers on the website** opens that page. **Take down** deletes the text on the website and readers lose it at once. You keep the feedback you received.
+
+**Release from the website.** The Community website's release buttons open Radial Timeline with a link. A book's button opens **Release scenes** for that book, and a scene's button opens the preview for that scene. A scene that is already released opens the list, with that scene highlighted, where you can update or take it down. The link names only the book and the scene, never your vault or any text, and nothing is sent until you press **Release** or **Update**. Open it from the vault connected to that book. When **Share scene body** is off for the book, the link opens this section so you can turn it on. For links you build yourself, the format is `obsidian://radial-timeline-release?book=<Community book id>`, with `&scene=<scene ID>` added for one scene.
 
 The Community's terms of use apply to private scenes too. A reader can report a scene that violates them. A reported scene is hidden from every reader and its text is sent to the Community's AI provider to be checked. The scene is restored if the check finds no violation. If it stays hidden, the website's Private scenes page says why, and updating the scene there sends it through the check again. If you take a scene down while it is hidden this way, the scenes you release or update afterwards are checked the same way before your readers see them. If the check found that the scene you took down breaks a content rule, and it finds that of a scene you release afterwards, your account is flagged: your author page, timelines and scenes are hidden, and posting and sharing stop, until the flag is reviewed. A hold over a scene's rating doesn't count. To fix a held scene, update its text on the website's Private scenes page.
 

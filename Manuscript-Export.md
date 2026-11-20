@@ -12,7 +12,7 @@ Choose from:
 *   outline-style exports
 *   filtered or ranged exports by order and subplot
 
-Export includes compiled Markdown, Word submission export, and Pandoc PDF export with the Basic, Standard, Professional, Signature, Screenplay, and Podcast Script layouts, plus custom Pandoc metadata and a custom LaTeX preamble. You can also make a PDF style of your own from any of the four novel layouts: see [Design Your Own PDF Style](#design-your-own-pdf-style). **Import template…** is in beta and not yet in release builds.
+Export includes compiled Markdown, Word submission export, and Pandoc PDF export with the Basic, Standard, Professional, Signature, Screenplay, and Podcast Script layouts, plus custom Pandoc metadata and a custom LaTeX preamble. You can also make a PDF style of your own from any of the four novel layouts: see [Design Your Own PDF Style](#design-your-own-pdf-style). To use a LaTeX template you already have, see [Import Your Own LaTeX Template](#import-your-own-latex-template).
 
 The panel supports ordering, selection range, output presets, and publishing-oriented layout decisions in one place.
 
@@ -119,6 +119,85 @@ The **Font** menu lists only fonts this computer can print with:
 A style cannot be saved with a font that is not installed. The designer shows the same install steps as the export panel's checks.
 
 The Basic layout uses Arial, which comes with macOS and Windows but not with most Linux systems; its card in **Settings → Publish** reads "Uses Arial from this computer". To print Basic's design without Arial, start a style from Basic and choose TeX Gyre Heros.
+
+## Import Your Own LaTeX Template
+
+**Settings → Publish → PDF style → Import template…** turns a Pandoc LaTeX template you already have (a `.tex` file) into a PDF style. Use it for a design the style designer's settings cannot reach. An imported style is your own template, used exactly as written: Radial Timeline has not tested it, and it is marked **Imported template** in Settings and in the export dialog.
+
+The dialog has four steps:
+
+1.  **Choose** — pick the `.tex` file from your vault, or drop one in from anywhere on your computer.
+2.  **Check** — Radial Timeline builds a short test PDF with the template, using Pandoc and LaTeX on this computer. The template is **Ready** once that PDF is built. If a font or a LaTeX package the template needs is not on this computer, the step names it. For any other stop, the step shows what LaTeX reported; correct the file and choose it again.
+3.  **Set up** — name the style, choose which manuscript preset lists it (Novel, Screenplay, or Podcast), and add a description if you like.
+4.  **Save** — the summary, then **Save template**.
+
+The Check and Save steps, and the style's card in **Settings → Publish**, show what was read from your file and measured from the test PDF. Each row ends with an **i** icon: rest the pointer on it for the full explanation. Where a row leaves you something to do, it shows where to do it.
+
+*   **Test PDF** — its page count, page size, and the day it was built, with a picture of the page where the sample manuscript starts
+*   **Document class**, **Fonts**, and **LaTeX packages** — under the names your template gives them, which are the names to search for or install. Each font is listed with its use (body text, sans-serif, monospace, math). Anything the template loads only when one of its fields is filled is marked.
+*   **Book Details** — whether the template prints the title and author
+*   **Fields to fill** — fields the template reads that Radial Timeline does not fill, such as `publisher`. The row shows where they go: **Settings › Publish › Custom Pandoc metadata**. On the card, click that location to open it. Add each field as its own line (`publisher: Your Press`); a field you leave out prints nothing. Fields you have filled are listed as filled.
+*   **Chapters and parts** — whether the template prints them. When it does not, the row names the template file to edit and links to [Add chapters and parts](#add-chapters-and-parts).
+*   **Binding margin** — shown only when the template cannot receive the paperback binding margin (see [What your template receives](#what-your-template-receives))
+*   **Template file** — Radial Timeline's copy of the template. On the card, **Open** opens it in your computer's editor for `.tex` files and **Show in folder** shows it in your file manager.
+
+### Your file and Radial Timeline's copy
+
+Radial Timeline saves its own copy of the template in your Pandoc folder, under `imported/`, and exports with that copy. A picture of the test PDF's page is saved beside it. Your original file is left as it was.
+
+To change the style, edit the copy: the **Template file** row on its card opens it. The card then reads **Changed**, and exports with it wait until you choose **Check again**, which builds a new test PDF. If the copy is deleted, the card reads **File missing**: remove the style and import the template again. Removing a style from the list leaves its files in the `imported` folder.
+
+### Fonts and LaTeX packages
+
+Radial Timeline does not install fonts or LaTeX packages for an imported template; the template prints with what is on the computer. The **Fonts** and **LaTeX packages** rows list what the template names.
+
+A missing font or package is reported at the Check step, as soon as you choose the file and before anything is saved: the step names the font or package and stops. Install it, or change the template, then choose the file again.
+
+The test PDF shows that the template prints on the computer that built it. If your vault is on a second computer, the card there reads **Not checked here**, and exports with the style wait until you choose **Check again** on that computer. A font missing there is then named in Settings, not in the middle of an export.
+
+If a font is removed or switched off after the check, the export stops and names it.
+
+### Add chapters and parts
+
+An imported template prints each scene as a heading, and no chapters or parts, until it defines three commands of its own: `\rtPart`, `\rtChapter`, and `\rtSceneSep`. When all three are defined, Radial Timeline calls them in place of the scene headings:
+
+*   `\rtPart{number}{title}{epigraph}{attribution}` where a part starts. The number is a Roman numeral.
+*   `\rtChapter{number}{title}` where a chapter starts
+*   `\rtSceneSep{number}` at the start of every scene, with the scene's number in lowercase Roman numerals. Scene titles are not sent to a template that defines these commands.
+
+To add them, find the style's card in **Settings → Publish** and choose **Open** in its **Template file** row. Paste these lines above `\begin{document}`:
+
+```latex
+% Part page. #1 number, #2 title, #3 epigraph, #4 who said it
+\newcommand{\rtPart}[4]{\cleardoublepage\thispagestyle{empty}\vspace*{2in}%
+  \begin{center}{\LARGE Part #1}\par\bigskip{\Large #2}\par\bigskip{\itshape #3}\par #4\end{center}\cleardoublepage}
+% Chapter opening. #1 number, #2 title
+\newcommand{\rtChapter}[2]{\clearpage\thispagestyle{plain}\vspace*{1in}%
+  \begin{center}{\large Chapter #1}\par\medskip{\LARGE #2}\end{center}\vspace{0.5in}}
+% Start of each scene. #1 the scene's number within its part, in lowercase Roman numerals
+\newcommand{\rtSceneSep}[1]{\par\bigskip\begin{center}#1\end{center}\par\medskip}
+```
+
+Change the design inside each command to suit your book, and save the file. Then choose **Check again** on the card. The **Chapters and parts** row now reads "Printed in the template's own styles", and the test PDF's part page and chapter openings show your design.
+
+A copy of the built-in Signature layout's `.tex` file is a fuller working example.
+
+### What your template receives
+
+*   The manuscript arrives at `$body$`. A template without `$body$` cannot be imported.
+*   `$title$` and `$author$` come from Book Details.
+*   Each scene arrives as a second-level heading (`\subsection` in the `book` and `article` classes), with the scene number and title. To print headings without LaTeX's section numbers, add `\setcounter{secnumdepth}{-1}` to the template.
+*   Chapters and parts print only when the template defines `\rtPart`, `\rtChapter`, and `\rtSceneSep` itself, as the built-in Signature layout does. See [Add chapters and parts](#add-chapters-and-parts).
+*   The paperback binding margin and the custom LaTeX preamble reach the template through `$header-includes$`. Include that line in the preamble to use them.
+*   If the template loads other files (a `.sty` file, an image, a font file), give their full paths. LaTeX runs in the export folder, so a path relative to the template is not found.
+*   Front and back matter pages use `\pagestyle{fancy}`, so load the `fancyhdr` package if your book has them.
+*   A font that comes with LaTeX is loaded by file name (`\setmainfont{texgyrepagella}[Extension=.otf, UprightFont=*-regular, …]`); a font installed on the computer is loaded by its family name.
+
+The test PDF is built from a short sample manuscript with a part, two chapters, three scenes, a block quote, and a scene break. It shows that the template prints on this computer. Your own book can still use something the sample does not, such as front matter or a contents page; if an export stops, the export dialog shows what LaTeX reported under **Details**.
+
+### What Radial Timeline does and does not control
+
+A LaTeX template is a program that your LaTeX installation runs. Radial Timeline builds imported templates with LaTeX's shell access switched off, builds the test PDF in a temporary folder outside your vault, and never writes to your original file. It does not read or change what the template itself does: import only templates you wrote or trust.
 
 ## Review the Actual PDF
 
