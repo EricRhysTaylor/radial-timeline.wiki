@@ -82,6 +82,22 @@ The Timetable draws itself in the timeline’s mode, and **Mode** in its toolbar
 | **Progress** | Each heading counts complete scenes, words, and overdue scenes; overdue Due cells stand out. |
 | **Gossamer** | Beats come forward with their latest score for the selected signal, its change since the previous run, the expected range (flagged when a score is outside it), and the justification. Other rows recede. |
 
+### Chapters
+
+In Narrative, each chapter has a heading above its scenes, with the number of scenes in it. Click the arrow to fold a chapter. Hover a heading and click **Read chapter** to read the chapter in [Writing Studio](Writing-Studio).
+
+<p align="center"><img src="images/release-8-3-timetable-chapters.webp" alt="The Pride &amp; Prejudice Timetable in Narrative: under Act 1, the chapter headings Netherfield Is Let (3), The Meryton Assembly (4) with its Read chapter button showing, and Jane at Netherfield (3), each above its scenes and beats" width="800"></p>
+
+- A chapter that runs past the end of an act shows its heading again in the next act, marked *(continued)*. Each heading counts the scenes under it.
+- A beat sits inside a chapter when the scene after it belongs to that chapter.
+- Headings appear when the table is in manuscript order. Sorting by a column hides them until you choose **Clear sort**.
+
+Chapters come from the **Chapter** property on your scenes, or from folders. Choose in **Settings → Advanced → Chapter source**; see [Settings → Advanced](Settings-Advanced#timeline-display).
+
+### Move a beat in Narrative
+
+In the active book's Timetable, drag a beat by its grip to the top or bottom half of a scene row to place it before or after that scene. The move must stay within the same act and between the beat's existing neighbors, including any beats hidden by a filter. The confirmation shows the new beat number and how many notes will be renamed. Drop it anywhere else and a notice explains the rule, with a link to **Settings → Core → Story beats**, where the beat system's order and act assignments are changed.
+
 ### Light up the table on the timeline
 
 Turn on the lens in the Timetable’s corner, or as a view option saved in the `.base` file. The table’s scenes stay lit on the wheel and the rest recedes, as in Chronologue’s Shift mode: scenes outside the table, their numbers and titles, void cells and spokes fade, and the subplot ring titles hide. Hovering a receded scene still shows it. A pill names the view, with a button that turns the lens off. Any Bases filter becomes a pattern on the wheel, so a saved view is a saved lens.
@@ -127,20 +143,29 @@ Notes you open from the Timetable appear in a pane below the table, so the wheel
 
 ![The timeline beside TimeTable Panels, with scene cards and character portraits](images/homepage-timeline-panels.webp)
 
-**Panels** shows each scene, beat and sketch as a card, act by act: number, title, date, rings, characters and the synopsis, with an image beside them. Beats show their purpose; sketches show their text, and **Expand sketch** opens the rest.
+**Panels** shows each scene, beat and sketch as a panel, act by act: number, title, date, rings, characters and the synopsis, with an image beside them. Beats show their purpose. Sketches show their text, and **Expand sketch** opens the rest.
 
-<p align="center"><img src="images/timetable-panels.webp" alt="Timetable Panels beside the wheel: Pride and Prejudice scene cards, each with a character portrait over a picture of the place, the date, rings, characters and synopsis" width="800"></p>
+<p align="center"><img src="images/timetable-panels.webp" alt="Timetable Panels beside the wheel: Pride and Prejudice scene panels, each with a character portrait over a picture of the place, the date, rings, characters and synopsis" width="800"></p>
 
-- **Image** chooses what each card shows: **Character** (a portrait of one of the scene’s characters, chosen by **Character selection**), **Place**, **Place + character** (the place and the character side by side, or whichever one the scene has), **Place background + character** (the character’s portrait over the place, with the card’s text on a backing you set with **Text backing**: **Subtle**, **Balanced** or **Strong**), or **None**. A character’s or place’s picture comes from its note’s `Image`, or else a picture named after it; see [Images for Timetable Panels](YAML-Frontmatter#images-for-timetable-panels).
-- **Character selection** decides whose portrait a card shows, among the scene’s characters who have one: **Most distinctive** (the default, the character who appears in the fewest scenes of the book, so each card tells you something), **First listed**, **Second character**, **POV character**, or **Balanced variety** (like Most distinctive, but avoids showing the same face on two cards in a row).
-- **Card images**, the picture button on a card, says where the card’s portrait and place come from (*Portrait: from Elizabeth Bennet’s note*, *Place: picture named Longbourn 2.webp*), and changes them for that card only: pick one of its characters, **Next portrait** to step through a character’s numbered portraits, **Choose portrait…**, or **Choose place image…**. **Return to automatic images** hands the choice back.
-- **Image sizing:** **Fill** crops the image to the card, **Fit** shows all of it. **Set image focus**, on a card, picks the part of the image that stays in view: click the image or use the sliders, or **Center** to reset. A focus point belongs to the picture, so Canvas cards crop it the same way.
+### Read a scene on its panel
+
+Click **Read scene**, the book button in a scene panel's top-right corner. The panel turns over and shows the scene's text. A scale beside the text shows where you are in the scene. Click a passage to open the scene in a pop-out window at that spot. Click **Show front of panel** to turn it back.
+
+<p align="center"><img src="images/release-8-3-panel-reader.webp" alt="Three Pride and Prejudice scene panels: First Ball turned over to its text, with a passage highlighted under the pointer and the position scale beside it, between the fronts of Mr Bennet Visits and Jane's Admiration" width="800"></p>
+
+### Panel options
+
+- **Scene options**, the **⋯** button under **Read scene**, holds **Open note**, **Set image focus** and **Set place image focus** (when the panel has that picture), and the panel's image choices.
+- **Image** chooses what each panel shows: **Character** (a portrait of one of the scene’s characters, chosen by **Character selection**), **Place**, **Place + character** (the place and the character side by side, or whichever one the scene has), **Place background + character** (the character’s portrait over the place, with the panel’s text on a backing you set with **Text backing**: **Subtle**, **Balanced** or **Strong**), or **None**. A character’s or place’s picture comes from its note’s `Image`, or else a picture named after it; see [Images for Timetable Panels](YAML-Frontmatter#images-for-timetable-panels).
+- **Character selection** decides whose portrait a panel shows, among the scene’s characters who have one: **Most distinctive** (the default, the character who appears in the fewest scenes of the book, so each panel tells you something), **First listed**, **Second character**, **POV character**, or **Balanced variety** (like Most distinctive, but avoids showing the same face on two panels in a row).
+- **The panel's image choices**, in **Scene options**, say where the panel’s portrait and place come from (*Portrait: from Elizabeth Bennet’s note*, *Place: picture named Longbourn 2.webp*). Change them for that panel only: pick one of its characters, **Next portrait** to step through a character’s numbered portraits, **Choose portrait…**, or **Choose place image…**. **Return to automatic images** hands the choice back.
+- **Image sizing:** **Fill** crops the image to the panel, **Fit** shows all of it. **Set image focus**, in **Scene options**, picks the part of the image that stays in view: click the image or use the sliders, or **Center** to reset. A focus point belongs to the picture, so Canvas cards crop it the same way.
 - **Portrait shape:** **Square** or **Landscape**.
 - **Panel size:** **Small**, **Medium** or **Large**.
 - In a narrow pane these choices fold into **Image settings**, the image button in the toolbar, under **Image combinations**, **Background treatment**, **Character selection**, **Image sizing**, **Portrait shape** and **Panel size**.
-- **Synopsis:** click it, or **Add synopsis** on a card without one, to edit it in place, then **Save**. If the note changed elsewhere meanwhile, your edit stays in the field so you can copy it.
+- **Synopsis:** click it, or **Add synopsis** on a panel without one, to edit it in place, then **Save**. If the note changed elsewhere meanwhile, your edit stays in the field so you can copy it.
 
-The layout and panel size are saved with the view. The image choices (**Image**, **Text backing**, **Image sizing**, **Portrait shape** and **Character selection**) are shared with Canvas cards and apply across your books, and a card’s own picture choices stay with that note.
+The layout and panel size are saved with the view. The image choices (**Image**, **Text backing**, **Image sizing**, **Portrait shape** and **Character selection**) are shared with Canvas cards and apply across your books. A panel’s own picture choices stay with that note.
 
 ## Outline
 
@@ -180,7 +205,7 @@ Each scene appears in every subplot lane it belongs to, as a card linked to its 
 
 - **Story navigation**, the bar along the top of the Canvas: drag the slider to travel scene by scene (*Scene 16 of 61 · Wickham’s Story*), **Zoom to selection** to frame the selected cards, or **Fit all**. Act labels stay readable when you zoom out. **Switch to vertical lanes** turns the branches so their lanes run down the page, and **Switch to horizontal lanes** turns them back. **Review subplot branches** opens the [review](#review-subplot-branches).
 - **Canvas card view**, in the Canvas title bar: **Preview** (synopsis or opening text), **Title**, or **Full note**. Notes in your books open in **Preview** on any Canvas, and a choice here lasts until you close that Canvas. Other notes keep Obsidian's usual look, and a Canvas with no book notes has no **Canvas card view** button. Double-click a card to edit its note. The same menu has the Panels image choices (**Image combinations**, **Background treatment**, **Character selection**, **Image sizing** and **Portrait shape**, shared with Panels), **Show overdue scenes**, which marks late scenes, and **Follow Shift-hover from timeline in Canvas**: hold Shift while you hover a scene on the timeline, and the Canvas travels to it and holds it in view. Cards carry their subplot colors.
-- **The branches and the timeline point at each other.** Hold Shift as you hover a scene on the timeline and its cards light up on the Canvas; click a card and its scene lights on the timeline and in the Timetable. A card’s menu adds **Radial Timeline: Show in Timetable**, **Radial Timeline: Show on timeline** and, for sketches and notes without a Class, **Radial Timeline: Promote to scene**.
+- **The branches and the timeline point at each other.** Hold Shift as you hover a scene on the timeline and its cards light up on the Canvas; click a card and its scene lights on the timeline and in the Timetable. A card’s menu adds **Show in Timetable**, **Show on timeline** (each named “Radial Timeline: …” in native menus, the default on a Mac) and, for sketches and notes without a Class, **Radial Timeline: Promote to scene**.
 
 ### Review subplot branches
 
