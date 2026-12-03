@@ -3,6 +3,7 @@
     *   [Import a manuscript](Onboard-Existing-Manuscript)
     *   [Story Vault: Pride & Prejudice](Sample-Vault)
     *   [Story Vault: The Odyssey](Odyssey-Demo-Vault)
+    *   [Writing on several computers](Writing-On-Several-Computers)
 *   [How to](How-to)
 *   [FAQ](FAQ)
 *   [Settings](Settings)
@@ -48,6 +49,10 @@
     *   [Book Designer](Book-Designer)
     *   [Manuscript export](Manuscript-Export)
     *   [Author progress report (APR)](Author-Progress-Report)
+*   **Community website**
+    *   [Writing Studio on Community](Writing-Studio-on-Community)
+    *   [Release a scene](Release-a-scene)
+    *   [Reader feedback](Reader-feedback)
 *   **Reference**
     *   [Scene Properties (Core + Advanced)](YAML-Frontmatter)
     *   [Beat Audit and Repair](Settings-Core#beat-audit-and-repair)
