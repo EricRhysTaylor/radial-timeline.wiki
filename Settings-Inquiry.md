@@ -1,46 +1,46 @@
-The Inquiry tab controls how Inquiry scans your vault, manages prompts, tunes corpus thresholds, and writes action notes.
+Open **Settings → Inquiry** to choose the questions you ask and the material Inquiry reads. **Questions** opens first when your book has the sources it needs. If setup is incomplete, **Sources & corpus** opens first.
 
-<p align="center"><img src="images/settings-inquiry.png" alt="Settings → Inquiry tab" width="600"></p>
-<p align="center"><sub>Settings → Inquiry</sub></p>
+<p align="center"><img src="images/settings-inquiry.png" alt="Inquiry settings with the Setup questions visible" width="600"></p>
 
-For the operating guide to the Inquiry View itself, see [Inquiry](Inquiry).
+To run questions and read the results, see [Inquiry](Inquiry). To configure your AI provider and key, click **AI settings**.
 
 <a name="prompts"></a>
-## Inquiry Prompts
+## Questions
 
-*   **Built-in questions**: Each zone (Setup, Pressure, Payoff) ships with 9 built-in questions: 4 core questions and 5 signature questions.
-*   **Custom questions**: Add your own prompts per zone on top of the built-ins, up to 8 per zone.
-*   **Order and defaults**: Drag to reorder questions within a zone, toggle individual questions on or off, and use the restore button to return to the built-in defaults.
+Use **Question set** to choose the questions Inquiry asks in all three zones:
 
-> [!NOTE]
-> The behavior of these prompts in the live view is documented in [Inquiry](Inquiry#prompts).
+- **Starter** has 12 questions, 4 per zone. A new vault starts here.
+- **Full** has all 27 built-in questions, 9 per zone.
+- **Custom** is your own list. It turns on after your first edit.
+
+Any change to the list saves the whole list as your **Custom** set and switches to **Custom**. A change is adding a question, editing or rewording one, replacing one with **Load wording from template…**, deleting one, or moving one. You have one **Custom** set.
+
+Click **Starter** or **Full** at any time. Your **Custom** set stays saved, and **Custom** brings it back with your wording and order. If you edit **Starter** or **Full** while a **Custom** set is saved, Radial Timeline asks before your edit replaces it.
+
+Choose **Setup**, **Pressure** or **Payoff**. Each zone holds up to nine questions. Every question gets both a Flow score (outer ring) and a Depth score (inner ring). Drag the handle beside a question to move it within the zone.
+
+- Click **+ Add question** to write a custom question at the end of the zone or prefill wording from a template.
+- Click the pencil to edit a question. Choosing an item in **Load wording from template…** fills in that template's wording so you can use it as-is or adjust it. **Done** saves your changes. If you edit the last template in a zone, **Save as custom question** keeps the template and adds your version beside it.
+- Click the trash button to remove a question. Each zone keeps at least one template question.
+
+Unsaved edits stay in place while you switch zones or check **Sources & corpus**. Save your edits before closing Settings.
 
 <a name="sources"></a>
-## Inquiry Sources
+## Sources & corpus
 
-*   **Books for Inquiry**: Choose which book profiles Inquiry scans. Use **Open Book Manager** to edit the profiles themselves.
-*   **Material rules**: Class table controlling which YAML classes are scanned and whether each applies to the **Book**, **Saga**, and/or **Reference** scope.
-*   **Supporting material folders**: Add support-material vault paths beyond the book folders. Supports wildcards (e.g., `/Book 1-7 */`) and `/` for vault root.
-*   **Presets**: **Default** (recommended), **Light** (fast, lower token usage), and **Deep** (comprehensive, higher token usage) apply preconfigured source selections.
+**Books for Inquiry** shows the scenes and outlines found in each book. Click **Manage books** to change folders or the `B1`, `B2` book order in **Core → Books**. Book analysis reads the active book. Saga analysis can read several books together.
 
-### How Inquiry Identifies Books
-
-Inquiry uses the book profiles you configure in **Settings -> Core -> Books**.
-
-Each book profile contributes one book folder to Inquiry. In **Book** scope, Inquiry uses the active book profile. In **Saga** scope, it can scan across the included book profiles together.
-
-**Supporting material folders** are separate. They add reference material alongside your book profiles.
+- Choose **Default**, **Light** or **Deep** under **Material preset** to set the class rules. When you customize individual rules, **Material preset** marks the rules as **Custom** and summarizes what is included.
+- Expand **Supporting material folders** to scan extra folders outside Book Manager for characters, places or research. Folder paths support wildcards such as `/Book 1-7 */`. Enter `/` to include the whole vault.
+- Expand **Class rules** to choose which note classes contribute to Book, Saga and Reference analysis.
 
 <a name="corpus"></a>
-## Corpus (CC)
+### Corpus thresholds (CC)
 
-*   **Thresholds**: Tune the word-count tiers (`Empty`, `Sketchy`, `Medium`, `Substantive`) used in Corpus cards. Counts are content-only (frontmatter excluded). A reset control restores the defaults.
+Expand **Corpus thresholds (CC)** to set the word-count cutoffs for **Empty**, **Medium** and **Substantive**. **Sketchy** automatically covers word counts between **Empty** and **Medium**. Inquiry counts only the text below a note's properties. **Reset thresholds** restores the default cutoffs.
 
-Corpus automatically marks notes in the `Empty` and `Sketchy` tiers.
+See [Corpus & Material Modes](Inquiry#corpus-material-modes) for how these tiers appear during a run.
 
-> [!NOTE]
-> See [Corpus & Material Modes](Inquiry#corpus-material-modes) for how Inquiry uses these settings in actual runs.
+### Auto-populate Pending Edits
 
-## Configuration
-
-*   **Auto-populate Pending Edits**: Automatically write Inquiry action notes to the `Pending Edits` YAML field on hit scenes after each run. The target field is fixed to `Pending Edits`.
+Turn this on to write action notes to the `Pending Edits` property on cited scenes after single-question runs. **Ask all** runs do not write `Pending Edits` automatically. When this switch is off, write action notes from **Recent Inquiry Sessions**.

@@ -3,14 +3,16 @@
 
 Configure book profiles, progress tracking, runtime estimation, story beats, scene properties, chronology, narration, planetary time, and ring colors.
 
+The **Core** title bar names the active book and changes when you switch books.
+
 ## Books
 
 To import an existing draft, use **Choose manuscript**. **Scan for exports** suggests potential local exports; scanning runs automatically when no configured book folder is usable. Review export completeness, narrative order, and metadata in [Import a manuscript](Onboard-Existing-Manuscript).
 
 *   **Book profile manager**: Create one profile per book, set the title, and link each profile to its manuscript folder.
-*   **Active book**: The active book drives the timeline view, central title, and exports.
+*   **Active book**: The active book drives the timeline view, central title, and exports. Its card shows a check mark. A card whose folder is missing shows a crossed circle instead.
 *   **Linked folder**: Each book profile stores its own folder path. That is where Radial Timeline looks for that book's notes.
-*   **Book details**: Set how the book is narrated (see [Narration](#narration)), and add optional genre, project stage, public label, and description. The description adds optional details on the Community website.
+*   **Book setup**: Set how the book is narrated (see [Narration](#narration)) and its **Home time zone**. The book's public name and its Description are in **Settings → Publish → Book details** (see [Your book's public name](Publishing#your-books-public-name)).
 *   **Scene count**: Each book card shows how many `Class: Scene` notes are currently found in that folder.
 *   **Reorder books**: Drag books to control saga order.
 *   **Create draft**: Make a sibling draft copy of a book folder and add it as a new book profile.
@@ -18,7 +20,7 @@ To import an existing draft, use **Choose manuscript**. **Scan for exports** sug
 
 ## Progress And Status
 
-Manage your project milestones and status tracking.
+Choose **Progress** in Quick links to see how many scenes have cleared the active stage. Below the count are your weekly pace and a monthly projection, one bar per month until the stage is done. When the pace is going stale, the projected months turn amber, then red. This month takes the pace colour too, because its number is a projection. Hover this month's number to see how many scenes you have already completed at this stage this month. When the pace is too old or too thin for a finish date, the pace line ends with **last known pace**. With no completions in the last 30 days, the bars use your pace in the 30 days before your last completion, in dark red with a question mark. The pace line then names that date: *0.5 per week in the 30 days before Sep 11*. With fewer than two dated completions, the row shows only the latest completion or a short setup hint. Completing a stage or finishing the book unlocks a short message in the same row.
 
 **Stage target dates:**
 
@@ -37,12 +39,11 @@ Target dates are validated to ensure proper stage ordering. Overdue dates are hi
 
 **How the completion estimate works**
 
-*   Scope: Only the active stage (highest stage with any incomplete scenes). Other stages do not affect pace or remaining.
-*   Total scenes for the active stage: `max(unique stage scenes, highest scene number seen anywhere)`. This lets an early high-numbered scene (for example, `Scene 70`) set a floor even if few notes exist.
-*   Remaining: Total - Completed (stage-scoped, deduped by path, clamped to `>= 0`).
-*   Date: Requires at least 2 completed scenes in the window for a confident pace. With fewer, the geometry stays but the label shows `?`.
-*   Pace window: The estimate uses completions from the last 30 days.
-*   Staleness colors: fresh (`<= 7d`), warn (`8-10d`), late (`11-20d`), stalled (`>20d` or no pace/insufficient samples, red `?`).
+*   The active stage is the one with the most dated completions in the past 30 days. Ties favor the later stage. Without recent completions, the highest stage with unfinished work takes priority.
+*   The count uses unique scene paths in the active book. A scene clears this stage when it is complete here or has advanced to a later stage.
+*   Pace uses dated completions across stages. Use the timeline’s **Complete** action to set the status and completion date together.
+*   A finish date needs two or more completions in the 30-day window and at least one in the last 20 days. When the pace is too old or too thin for a finish date, the timeline's estimated completion tick sits on the same date as the bars, and its tooltip ends with **last known pace**. The tooltip says **insufficient data** only when there is no pace at all.
+*   The projection bars keep the colors of the pace: normal up to 7 days after your last completion, amber from 8 to 10 days, red from 11 to 20 days, and dark red with a question mark after 20 days.
 
 > [!NOTE]
 > Learn more in [Workflow Overview](Getting-Started#daily-workflow) and [Progress Mode](Progress-Mode).
@@ -58,7 +59,7 @@ Sessions is a Core workflow for writing accountability and basic planning.
 *   **Daily word target**: Optional typed-word target for writing sessions.
 *   **Daily target type**: Choose whether the session control and writing stats track time, typed words, or both.
 *   **Weekly writing goal**: How many days per week you want to meet the daily session target.
-*   **Writing stats**: A collapsible local stats panel summarizes today, the last 7 days, and the last 30 days from timer records and scene completion dates.
+*   **Writing stats**: Expand this panel to review today, the last 7 days, the last 30 days and the year to date. Periods without recorded activity share a short summary.
 *   **Timeline count/session button**: The compact title-bar button opens the writing-session popover. Start an open-ended session or a countdown sprint, then pause, resume, stop, or discard it there.
 *   **Session ring**: While a session is active, a thin timer ring appears just outside the rainbow progress ring. It fills toward the active time or word target.
 *   **Save session details**: Saving a timer session opens a confirmation panel for minutes, words added, scenes completed, pages edited, and an optional note. Tick **Allocate this session to scenes** to give each scene its minutes and words, and **Update scene Total Time with this session** to add those minutes to each scene's hours.
@@ -98,7 +99,7 @@ Runtime estimation is configured from the Core tab.
 
 Configure the structural pacing guide for your story. [Gossamer Mode](Gossamer-Mode) scores the beats you set up here.
 
-*   **Story beats system**: Choose a built-in structure (**Save the Cat**, **Hero's Journey**, **Classic Dramatic Structure**, **Podcast Narrative Arc**, **YouTube Explainer Arc**, **Documentary Narrative Arc**, **Romance Tropes Ladder**, **Thriller Escalation Ladder**) or a custom system.
+*   **Story beats system**: Each beat system you've loaded has its own tab; click a tab to show that system's settings below it, or **Add system** to open the library. Choose a built-in structure (**Save the Cat**, **Hero's Journey**, **Classic Dramatic Structure**, **Podcast Narrative Arc**, **YouTube Explainer Arc**, **Documentary Narrative Arc**, **Romance Tropes Ladder**, **Thriller Escalation Ladder**) or a custom system.
 *   **Custom story beat system editor**: Name your system (the name is written to each beat note's `Beat Model` field), add beats with **+**, assign each beat to an act, and drag to reorder within or across acts. Edit names inline; after renaming or reordering, use **Repair beat notes** to update existing files. **Create blank system** starts a new one: give it a **System name** before you save it, and **Save changes** adds it to your library under that name, so its beat notes carry it too.
 *   **Create beat notes**: Generates one beat note per beat in the active book folder, with `Class: Beat`, `Purpose`, `Beat Model`, `Range` and the other beat properties filled in, so Gossamer recognizes them at once. The button is disabled when every beat already has a note, and shows how many notes it will create.
 *   **Beat filename numbering**: Generated beat notes use decimal minor prefixes (for example, `7.01 Midpoint.md`) so scene integer slots remain canonical.
@@ -163,7 +164,7 @@ Configure the high-level structure of your narrative ring.
 Manage the scene note properties that Radial Timeline maintains and shows in hover metadata.
 
 *   **Core properties**: Always included in scene notes and maintained automatically.
-*   **Advanced properties**: Optional scene note properties you can enable, edit, and reveal in hover.
+*   **Advanced properties**: Optional scene note properties you can enable, edit, and reveal in hover. Each is one row with its icon, name, default value and **Hover** checkbox. See [Advanced properties editor](YAML-Frontmatter#advanced-yaml-editor).
 *   **Scene hover preview**: Preview how enabled scene note properties appear in hover metadata.
 *   **Scene note maintenance**: Check notes, add missing properties, add missing IDs, reorder maintained properties, and clean up duplicate IDs. The check also lists each scene whose `Narration` holds something other than a narration, such as a character's name, with its value, for you to review.
 
@@ -172,7 +173,7 @@ Important behavior:
 *   Radial Timeline-maintained scene normalization only manages the **core** and current **advanced** scene-property fields.
 *   Scene-property maintenance preserves your custom fields and fields from other plugins.
 *   Reordering keeps custom fields beside the managed property directly above them.
-*   **Remap frontmatter field keys** lives in [Settings → Advanced → Configuration](Settings-Advanced#configuration).
+*   **Remap frontmatter field keys** lives in [Settings → Advanced → Schema & manuscript](Settings-Advanced#schema--manuscript).
 
 > [!NOTE]
 > Use [Scene Properties (Core + Advanced)](YAML-Frontmatter) for the full schema and examples.
@@ -194,7 +195,7 @@ Configure the time-based visualization of your story.
 
 Show how each book is narrated, and mark each scene's POV character in the synopsis and the character lanes. The POV character is always the first name in a scene's `Character` list.
 
-*   **Book narration**: Each book sets its own narration in its book details, the tag button on its card under **Books**: first person, second person, third person, omniscient, or objective. **Open book details** opens the active book's. A saga marks every scene by its own book's narration. A book with no narration set marks its first listed character with `¹`.
+*   **Book narration**: Each book sets its own narration in its book setup, the sliders button on its card under **Books**: first person, second person, third person, omniscient, or objective. **Open book setup** opens the active book's. A saga marks every scene by its own book's narration. A book with no narration set marks its first listed character with `¹`.
 *   **Scene overrides**: A scene narrated differently from its book carries a `Narration` property, such as `Narration: first` for a letter inside a third-person novel, or `Narration: two` for a scene two characters carry. New scenes get an empty `Narration` property; leave it empty and the scene follows its book.
 *   **Character lanes**: In Narrative mode, shows a lane under the outer ring for each of the four characters who are POV in the most scenes. See [Character Lanes](Narrative-Mode#character-lanes).
 *   **Narration examples**: A preview of how each override marks the cast.
@@ -204,13 +205,17 @@ Scenes from before Radial Timeline 8 may carry this property under its earlier n
 > [!NOTE]
 > See [Narration Keywords](YAML-Frontmatter#narration-keywords).
 
-## Planetary Time
+<a name="planetary-time"></a>
+## Planetary calendar system
 
-Configure custom calendars for sci-fi and fantasy worlds.
+Configure custom calendars for sci-fi and fantasy worlds. Its quick link in Settings → Core reads **Planet Calendar**.
 
 *   **Enable planetary conversions**: Activates planetary time conversion features.
 *   **Active profile**: Selects which custom calendar profile is currently active.
-*   **Profiles**: Create and edit profiles with day length, year length, epoch offsets, and custom month/day names.
+*   **Profiles**: Create and edit profiles with day length, year length, time zones, and custom month/day names.
+*   **Looks like**: How the world is drawn on its map in Scene time and beside its clocks in Planet time: Earth-like, Desert, Airless moon, Lava, Water world, Ice or Gas giant. A new Mars starts as Desert. **Plain (none chosen)** draws it grey.
+*   **Linked to Earth**: On, the world's scenes are placed among Earth scenes. **The link** shows how the world is tied to Earth, as a sentence: *18 Landing at Jezero happens 30 Earth days after 4 Launch.* To make it, right-click a scene on that world in the timeline and choose **Link Mars through this scene…**. **Change in Planet time** opens the same panel. **Remove link** keeps the world where it is, as a number. See [Scenes on other worlds](Chronologue-Mode#scenes-on-other-worlds).
+*   **Epoch offset (Earth days)**: The same tie as a number of days from 1970. Click **Set by number** to show it, for a world with no scenes yet. A world not linked to Earth shows it in the list: its **Alt** view still reads Earth dates on its calendar through it.
 
 > [!NOTE]
 > See [Planetary Calendar](Chronologue-Mode#alt-sub-mode).
@@ -220,7 +225,7 @@ Configure custom calendars for sci-fi and fantasy worlds.
 Configure the Chronologue backdrop ring and micro-backdrop rings.
 
 *   **Show backdrop ring**: Display the backdrop ring in Chronologue mode.
-*   **Micro backdrops**: Create thin ring segments with a title, color, and date range for eras, seasons, or milestones without creating full backdrop note files.
+*   **Micro backdrops**: Create thin ring segments with a title, color, and date range for eras, seasons, or milestones without creating full backdrop note files. You can [type a color name or hex code](#color-names-and-hex-codes) beside the swatch.
 
 > [!NOTE]
 > See [Backdrop](Chronologue-Mode#backdrop-notes-and-micro-backdrop-rings).
@@ -231,12 +236,38 @@ Configure the Chronologue backdrop ring and micro-backdrop rings.
 *   **Working pattern**: Choose the live motif used on the timeline for `Working` scenes.
 *   **Custom patterns**: A custom-pattern editor for author-defined motifs.
 
+## Color Names And Hex Codes
+
+Click a swatch to open the color picker, or type a color name or hex code in the field beside it.
+
+In **Settings → Core → Publishing stage colors**, type `Forest Green` in the **Zero** field. The swatch turns green as you type. Press **Enter** or click outside the field to save the color. The field now shows `#228B22`.
+
+<p align="center"><img src="images/settings-color-name.webp" alt="Zero stage with Forest Green in the text field and a green preview swatch" width="272"> <img src="images/settings-color-hex.webp" alt="Zero stage after pressing Enter, with #228B22 beside the same green swatch" width="272"></p>
+
+Radial Timeline recognizes all 148 standard CSS color names in English. Spaces and capitalization are optional, so `Forest Green` and `forestgreen` give you the same color.
+
+| Color name | Saved hex code |
+| --- | --- |
+| `Blue` | `#0000FF` |
+| `cyan` | `#00FFFF` |
+| `Coral` | `#FF7F50` |
+| `MidnightBlue` | `#191970` |
+| `Forest Green` | `#228B22` |
+
+You can also type a hex code with or without the `#`. Six digits save immediately. A three-digit code such as `#f0c` expands to `#ff00cc` when you press **Enter** or leave the field.
+
+If you enter an unrecognized name or an incomplete code, the field briefly shows a red outline. Your previous color stays in place and you can correct the text.
+
 <a name="progress-stage-colors"></a>
 ## Progress Stage Colors
 
-*   **Progress stage colors**: Customize the colors used for the progress stages (`Zero`, `Author`, `House`, `Press`).
+Under **Publishing stage colors**, choose a color for **Zero**, **Author**, **House**, and **Press**. Click a swatch or [type a color](#color-names-and-hex-codes). Use the reset arrow beside a stage to restore its default color.
+
+The stage and subplot palettes keep each swatch, field, and reset arrow together. They show two columns in the default Settings window, one in a narrow window and four when there’s room.
 
 ## Subplot Ring Colors
+
+To change a ring, find its subplot name or ring number and [type a color name or hex code](#color-names-and-hex-codes) beside the swatch.
 
 *   **Subplot ring colors**: Customize the 16-color palette used for subplot rings. Each swatch is named for the subplot that wears it now. Rings take palette colors in ring order, outermost first, and Main Plot always wears the first. A palette color that another subplot wears as its own color goes to no other ring, so no two subplots share a color while the palette has colors left.
 *   **Subplots with their own color**: A subplot created from a Canvas card color keeps that color wherever Radial Timeline shows it: the timeline rings, the subplot key, the Timetable, Panels, Outline and Canvas cards. It takes no palette color, so the next ring takes the one it would have worn. These subplots are listed under the palette for the active book. Change a color there, or reset it to return that subplot to its ring’s palette color. To rename a subplot and keep its color, use the [Subplot manager](Commands#manage-subplots): its color and the Canvas cards given it follow the new name. A name changed by hand in your scenes’ properties is a new subplot to Radial Timeline, which takes a palette color; the old name’s color stays listed here, holding nothing, until you reset it. The color is saved with the book in Radial Timeline’s settings, never in your scenes’ properties. See [Bring ideas from Canvas](Timetable#bring-ideas-from-canvas).

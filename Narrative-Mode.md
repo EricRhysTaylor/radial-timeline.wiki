@@ -18,12 +18,20 @@ Narrative Mode is your primary manuscript-order workspace. It displays all scene
 *   **Beat names in your book's terms**: Hold **Shift** to swap the beat labels to each beat's [In This Book](YAML-Frontmatter#beat-notes-yaml) name — "Debate" becomes "The Flight from Detection". Shift also shows the subplot ring key.
 *   **Interactive Reordering**: You can drag scenes on the outer ring to reorder them. See [Reorder Scenes](How-to#reorder-scenes) for details.
 *   **Scene right-click menu**: Add a scene after the current one, set a chapter marker, change Status, change Publish Stage, or flag it for Pulse — see below.
-*   **Recent moves overlay**: Narrative Mode can show a top-left list of recent committed scene and beat moves. Toggle it in [Settings → Advanced → Configuration](Settings-Advanced#configuration).
+*   **Recent moves overlay**: Narrative Mode can show a top-left list of recent committed scene and beat moves. Toggle it in [Settings → Advanced → Timeline display](Settings-Advanced#timeline-display).
 *   **Runtime view**: Click **RT** to see how long each scene runs and the running time of the book in reading order. See [Runtime view](#runtime-view).
 *   **Heatmap**: Click **Heatmap** to color each scene by its Pulse grade. See [Heatmap](#heatmap).
 
 <p align="center"><img src="images/mode-narrative-beats.png" alt="Narrative Mode with Save the Cat beats around the outer ring and the recent moves overlay at top left" width="480"></p>
 <p align="center"><sub>Save the Cat beats around the outer ring, with the recent moves overlay at top left</sub></p>
+
+## Pin Scene Details
+
+Hover a scene to see its synopsis and other details on the wheel. The reading side of the wheel dims, and solid backgrounds behind the preview and both shortcut hints keep the text readable. Press **P** with focus on the timeline, or right-click the scene and choose **Pin scene details**, to keep the preview open. The **Scene details** button in the title bar opens the panel for the current scene.
+
+A slanted pushpin marks the scene held in the panel. Hovering another scene highlights its wedge. **Settings → Advanced → Auto-expand clipped scene titles** also lets that wedge widen on hover. Press **P** over another scene to pin its details, or open that scene in the editor while the panel stays on the first one. Use the arrows to move through the manuscript, **Move to right** or **Move to left** to switch sides, and **Swap with editor** to exchange the pinned scene with the one open beside the timeline. Press **Escape** or click **Close scene details** to dismiss the panel.
+
+<p align="center"><img src="images/release-9-0-scene-details.webp" alt="Pinned Scene Details for Bingley Arrives, including synopsis, cast and Pulse notes" width="499"></p>
 
 ## Subplot Alignment: Fill vs Sequence
 
@@ -129,7 +137,7 @@ Placards show the markers you place on scene notes. Set them from the scene righ
 
 Placards appear whether or not the selected PDF layout prints them — the marker is your structure, and the layout only decides what reaches the page. Hovering a **P** tells you what the current layout will do with it, including when that layout prints no Parts at all.
 
-Turn placards on with **Settings → Advanced → Configuration → Show part and chapter markers**.
+Turn placards on with **Settings → Advanced → Chapters & scene notes → Show part and chapter markers**.
 
 <p align="center"><img src="images/feature-parts-chapters.png" alt="Narrative Mode chapter and part markers around the perimeter" width="560"></p>
 <p align="center"><sub>Publishing markers on the perimeter — chapter starts, part boundaries, and combined Part/Chapter breaks</sub></p>

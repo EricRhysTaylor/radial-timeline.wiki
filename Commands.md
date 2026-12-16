@@ -7,7 +7,7 @@ Open the Obsidian Command Palette and type `Radial timeline` to filter the list:
 
 ## Command Index
 
-These are the command-palette entries, in alphabetical order. Each name starts with the feature it belongs to, so a feature's commands sit together. The palette lists the commands you used recently first.
+To browse alphabetically, leave the search box empty and scroll to **Radial timeline**. Recently used commands appear at the top. Once you type, Obsidian ranks the results by how closely they match. Type a feature name like `Inquiry` or `Timetable` to narrow the list.
 
 1. **[Author progress report (APR)](Author-Progress-Report)** ← standalone guide
 2. **[Book designer](Book-Designer)** ← standalone guide
@@ -16,30 +16,31 @@ These are the command-palette entries, in alphabetical order. Each name starts w
 5. **[Canvas create subplot branches](#canvas-create-subplot-branches)**
 6. **[Date audit](#date-audit)**
 7. **[Date scaffold](#date-scaffold)**
-8. **[Export to PDF, Word, Markdown](Manuscript-Export)** ← standalone guide
-9. **[Gossamer analysis](#gossamer-analysis)**
-10. **[Gossamer score manager](#gossamer-score-manager)**
-11. **[Inquiry ask all questions](#inquiry-ask-all-questions)**
-12. **Inquiry open**: opens the [Inquiry View](Inquiry).
-13. **[Manuscript import](#onboard-manuscript)**
-14. **[Marker add](Manuscript-Markers)**: adds a marker to the scene you're editing.
-15. **[Markers open](Manuscript-Markers)**: opens the Markers sidebar.
-16. **[Note create](#create-note)**
-17. **[Planetary time calculator](#planetary-time-calculator)**
-18. **[Runtime estimator](#runtime-estimator)**
-19. **[Scene promote note](#scene-promote-note)**
-20. **[Scene pulse analysis (manuscript order)](#scene-pulse-analysis-manuscript-order)**
-21. **[Scene pulse analysis (subplot order)](#scene-pulse-analysis-subplot-order)**
-22. **[Scene time assignment](Scene-Time)** ← standalone guide
-23. **[Subplot manager](#manage-subplots)**
-24. **[Summary scene refresh](#summary-refresh)**
-25. **Timeline open**: opens the [Radial Timeline View](Radial-Timeline-View).
-26. **[Timeline search](#search-timeline)**
-27. **[Timetable open](#timetable-open)**
-28. **[Timetable reset columns to recommended](#timetable-reset-columns-to-recommended)**
-29. **[Timetable restore a Radial Timetable view](#timetable-restore-a-radial-timetable-view)**
-30. **[Welcome screen](#welcome-screen)**
-31. **[Writing Studio open](Writing-Studio)** ← standalone guide
+8. **[Edit scene time](Scene-Time#edit-scene-time)**
+9. **[Export to PDF, Word, Markdown](Manuscript-Export)** ← standalone guide
+10. **[Gossamer analysis](#gossamer-analysis)**
+11. **[Gossamer score manager](#gossamer-score-manager)**
+12. **[Inquiry ask all questions](#inquiry-ask-all-questions)**
+13. **Inquiry open**: opens the [Inquiry View](Inquiry).
+14. **[Manuscript import](#onboard-manuscript)**
+15. **[Marker add](Manuscript-Markers)**: adds a marker to the scene you're editing.
+16. **[Markers open](Manuscript-Markers)**: opens the Markers sidebar.
+17. **[Note create](#create-note)**
+18. **[Planetary time calculator](#planetary-time-calculator)**
+19. **[Runtime estimator](#runtime-estimator)**
+20. **[Scene promote note](#scene-promote-note)**
+21. **[Scene pulse analysis (manuscript order)](#scene-pulse-analysis-manuscript-order)**
+22. **[Scene pulse analysis (subplot order)](#scene-pulse-analysis-subplot-order)**
+23. **[Scene time assignment](Scene-Time)** ← standalone guide
+24. **[Subplot manager](#manage-subplots)**
+25. **[Summary scene refresh](#summary-refresh)**
+26. **Timeline open**: opens the [Radial Timeline View](Radial-Timeline-View).
+27. **[Timeline search](#search-timeline)**
+28. **[Timetable open](#timetable-open)**
+29. **[Timetable reset columns to recommended](#timetable-reset-columns-to-recommended)**
+30. **[Timetable restore a Radial Timetable view](#timetable-restore-a-radial-timetable-view)**
+31. **[Welcome screen](#welcome-screen)**
+32. **[Writing Studio open](Writing-Studio)** ← standalone guide
 
 ## Conditional Visibility
 
@@ -148,10 +149,11 @@ Related: [Date scaffold](#date-scaffold), [Chronologue Mode](Chronologue-Mode).
 
 Opens the subplot manager for bulk cleanup. Use it when subplot names have drifted.
 
-Lists active subplots with scene counts and gives you bulk actions:
+The title bar names the active book and how many subplots it has. Each subplot shows its ring color and a bar for its scene count, with **Rename** and **Delete** buttons on its row:
 
 *   **Rename** a subplot in the active book's scene files. Its own color, if it has one, and the Canvas cards given it go with the new name; renaming here rather than in each scene's properties is what keeps them.
-*   **Remove** a subplot from the timeline.
+*   **Delete** a subplot from the timeline. The row asks you to confirm before anything changes.
+*   **Create subplot** at the bottom of the dialog starts a new one.
 
 The main plot is marked with a map pin. It stays in ring 1 whatever it is called and includes any scene without a Subplot. Each book names its own main plot (**Main Plot** until you rename it): renaming it updates only the active book's scenes, the dialog says how many before anything is written, and a name another subplot already uses is refused. The main plot can't be deleted. Removing a subplot moves any scenes that only belonged to it back to the main plot.
 
@@ -241,11 +243,18 @@ Related: [Gossamer Mode → Manual Entry](Gossamer-Mode#manual-entry).
 <a name="planetary-time-calculator"></a>
 ## Planetary time calculator
 
-Opens the planetary conversion panel.
+Opens **Planet time**: the active book on Earth's clock and a world's clock, side by side.
 
-Uses the active planetary profile from [Settings → Core](Settings-Core) and lets you select a date and time, convert that Earth timestamp to local planetary time, and copy a YAML-friendly result block. The panel is designed for quick planet calendar checks while writing. Select an active planetary profile in Settings → Core before converting dates.
+*   **The book's span** shows two bars, Earth and the world, lined up by the real moment. Each scene is a dot on its bar. The two scenes the world is linked through are joined by a dashed line, with the distance between them.
+*   **Link Mars to Earth** opens at the top when you choose **Link Mars through this scene…** on a scene's right-click menu. While you pick, the bars show the new link. **Link Mars** saves it, and **Cancel** keeps the old one. See [Scenes on other worlds](Chronologue-Mode#scenes-on-other-worlds).
+*   **Drag the time bar** across either bar to read any moment. The bar lights up when the pointer is over the bars, and a small ↔ above it shows it moves. Click a dot to put the time bar on that scene. With the time bar focused, the arrow keys move it an hour and Page Up and Page Down move it a day.
+*   **One day at the time bar** shows twelve Earth hours each side of the time bar, with a lane for each time zone the book uses: its home first, then each city its scenes are in, then each of the world's zones its scenes use. Night is shaded. On Earth that is when the sun is down in the lane's city. On a world, it is the first and last quarter of each of its days.
+*   **Each lane's time** sits in a tag on the time bar, where the bar crosses the lane. A tag also gives the day when that lane is on a different day from the date line under the lanes, such as "12:37 AM Tue" in Rome. That line gives the full date on Earth and on the world.
+*   **Convert a date** converts between Earth and the world. **Convert** moves the time bar to that moment. The Earth date is read on the book's clock: its **Home time zone**, or no time zone when the book has none, as the book's Whens are read. The copy button copies a YAML-friendly result block.
 
-Related: [Planetary Calendar](Chronologue-Mode#alt-sub-mode).
+Pick the world in **Active profile** at the top. It uses the planetary profiles from [Settings → Core](Settings-Core).
+
+Related: [Scenes on other worlds](Chronologue-Mode#scenes-on-other-worlds), [Planetary Calendar](Chronologue-Mode#alt-sub-mode).
 
 ---
 

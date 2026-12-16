@@ -21,12 +21,12 @@ Install Pandoc and a LaTeX distribution:
 **macOS**
 1. **Pandoc** — download the macOS `.pkg` installer from [pandoc.org/installing](https://pandoc.org/installing.html) and run it.
 2. **LaTeX** — download **MacTeX** from [mactex.org](https://www.tug.org/mactex/) and run it. (Full MacTeX is large, ~5 GB; the ~100 MB **BasicTeX** package from the same page also works for exporting.)
-3. In Obsidian: **Settings → Publish → Auto locate**. It checks common installation locations and updates the saved paths.
+3. In Obsidian: **Settings → Publish → Export tools → Paths → Auto locate**. It checks common installation locations and updates the saved paths.
 
 **Windows**
 1. **Pandoc** — the Windows installer from [pandoc.org/installing](https://pandoc.org/installing.html).
 2. **LaTeX** — [MiKTeX](https://miktex.org/download) (lets LaTeX fetch what it needs on first export).
-3. **Settings → Publish → Auto locate**.
+3. **Settings → Publish → Export tools → Paths → Auto locate**.
 
 For Word (DOCX), install Pandoc and use **Auto locate** to configure its path.
 
@@ -36,7 +36,13 @@ For Word (DOCX), install Pandoc and use **Auto locate** to configure its path.
 
 ## Template Catalog
 
-Bundled templates live in **Settings → Publish → PDF Styles**. Each row shows a status pill (**Installed** / **Not installed**), a preview card, and buttons for **Install** and **Duplicate**.
+Open **Settings → Publish → PDF styles**. Check the active book at the top. Choose a novel style to compare sample spreads, paper size, type and spacing. When there are additional designs or imported templates, open **Library** to select one. Your selected style appears beside the bundled styles.
+
+<p align="center"><img src="images/publishing-styles.png" alt="Professional selected in PDF styles with a sample opening spread and scene heading choices" width="720"></p>
+
+Choose **PDF** to start an export for the active book with the selected style. **Word** and **Markdown** start an export in those formats. If a setup check fails, follow its link to the setting that needs attention. **Export manuscript** reopens the export panel with your saved choices, including a folder or file source.
+
+The sample pages illustrate the style. Use the **PDF proof** in the export panel to check your own text and page breaks.
 
 ### Novel templates
 
@@ -72,19 +78,35 @@ PDF layouts use the fonts listed below. Installing PDF styles copies bundled fon
 
 ## Installing a Template
 
-1. Open **Settings → Publish → PDF Styles**.
-2. Find the template you want in the list. If the pill says **Not installed**, click **Install**.
-3. The plugin copies the template's `.tex` file into `Radial Timeline/Pandoc/` inside your vault and installs bundled fonts into `Radial Timeline/Pandoc/fonts/`. The pill changes to **Installed**.
+1. Open **Settings → Publish → PDF styles** and choose a template. Open **Library** for additional layouts.
+2. Choose **Install** if the template is missing.
+3. The plugin copies the template into `Radial Timeline/Pandoc/` and installs bundled fonts in `Radial Timeline/Pandoc/fonts/`.
 
 Only installed templates can be used for export. The export panel and **Settings → Publish** use the same template rules. If the saved layout isn't available in a vault, the export uses **Basic** instead.
 
 ## Book Details and Matter Pages
 
-**Auto configure publishing** is part of Core. It creates a Book Details note, optional inline LaTeX Book Pages examples, bundled PDF layout files, and required bundled fonts.
+Open **Settings → Publish → Export tools**. In the **Templates and starter notes** row, click **Set up this book**. It finds Pandoc and LaTeX and installs the bundled PDF layouts and fonts in the vault. Then it asks whether to add starter notes: choose **Create starter notes** to add a Book Details note and sample pages.
 
 Fill in Book Details to generate title, copyright, dedication, epigraph, acknowledgments, author note, about the author, and other works pages directly.
 
-Use a standalone LaTeX matter note only when you want a custom page body:
+In **Publish → Book pages**, choose **Choose pages…** to leave a generated page out of this book. Check it again to restore it. The text in **Book details** stays intact. A custom note with the same role takes precedence while enabled. Turn it off to let the generated page appear if selected. Word always opens with its own title page. Edit the contact block under **Book details → Word title page**.
+
+### Your book's public name
+
+The **Title** in **Settings → Publish → Book details** is your book's public name. It goes on the title page, on your exports and on Community. Until you type one, Community shows the book's name from **Settings → Core → Books**.
+
+Under **Title**, a line says what Community shows for the book, with **Open on Community**. If Community shows another name, choose **Send “…”** to give it this Title.
+
+The **Description** below it shows on the book's Community page. Click away from the box to save it.
+
+A book with a **Public label** from before 9.0.0 and no Title shows the label once as a row: **Use as Title** makes it the book's Title. Until then, Community shows the label. A book with a Title always shows its Title.
+
+On Community, **My Books** shows the Title read-only. **Open in Radial Timeline** opens this place in your vault.
+
+Drag pages into order within each group, use the arrow buttons, or focus a row and press **Option/Alt + Up or Down**. If a copyright page uses the book’s rights details, fill in the year under **Book details → Publication details** before exporting that page.
+
+Use a standalone LaTeX matter note for a custom page body.
 
 ```yaml
 ---
@@ -111,13 +133,16 @@ Example body:
 
 Inline LaTeX pages use the content in their matter notes.
 
-Auto configure publishing refreshes exact retired starter examples while preserving edited author files. If a matter note no longer matches the old bundled starter content, Radial Timeline treats it as author-owned.
+Set up this book refreshes exact retired starter examples while preserving edited author files. If a matter note no longer matches the old bundled starter content, Radial Timeline treats it as author-owned.
 
-## Duplicating a Template
+## Designing a PDF style
 
-Every bundled template has a **Duplicate** button next to Install. Duplicating copies the `.tex` into your vault under a new name (e.g., `rt_modern_classic-copy.tex`), gives it a new display name ("Signature Copy"), and leaves the original untouched.
+1. Under **PDF styles**, choose **Customize a copy** to start with the selected novel layout. Or choose **Design your own…** and pick a starting style.
+2. Name your design. Select **Page** for paper and margins or **Body** for type and spacing. The other sections control headers, folios, parts, chapters, scenes and epigraphs. Reset a section to undo changes there.
+3. Use the page sketch to compare proportions. **View LaTeX** shows the generated template. **Save style** creates a separate design and leaves the bundled style intact.
+4. Reopen a saved design using the style selector or **Library**, then choose **Edit style**. **Update style** changes that design. Check the PDF proof before exporting.
 
-Use **Duplicate** to customize a copy of a bundled template. The copy shows the same preview card as the bundled template and accepts edits to its `.tex` file directly in your vault.
+<p align="center"><img src="images/publishing-wizard.png" alt="Design wizard showing a page sketch, paper sizes and margin options for a copy of Professional" width="720"></p>
 
 ## The `Chapter:` Field
 
@@ -143,7 +168,7 @@ Mark the first scene of each chapter.
 
 You can add or clear chapter markers from the scene right-click menu in Narrative mode, or edit the `Chapter:` field directly in the scene note.
 
-**Chapters from folders.** If your scenes already sit in one folder per chapter, you can use those folders instead. Choose the folder level in **Settings → Advanced → Chapter source**, and each folder becomes a chapter named after it. See [Settings → Advanced](Settings-Advanced#timeline-display).
+**Chapters from folders.** If your scenes already sit in one folder per chapter, you can use those folders instead. Choose the folder level in **Settings → Advanced → Chapter source**, and each folder becomes a chapter named after it. See [Settings → Advanced](Settings-Advanced#chapters--scene-notes).
 
 ---
 
@@ -190,7 +215,7 @@ Add or clear part markers from the scene right-click menu in Narrative mode (**S
 
 A Part page can carry a quote and an attribution. Set them in the active book’s layout options.
 
-**Settings → Publish → (your layout) → Part epigraphs**
+**Settings → Publish → PDF styles → (your layout) → Part epigraphs (optional)**
 
 Entries pair with markers **by position**: the first entry prints on Part I, the second on Part II, and so on.
 
@@ -216,7 +241,7 @@ Here's the full setup, step by step.
 
 ### Step 1 — Install Signature
 
-**Settings → Publish → PDF Styles → Signature → Install**
+**Settings → Publish → PDF styles → Signature → Install**
 
 The template file writes to `Radial Timeline/Pandoc/rt_modern_classic.tex` in your vault.
 
@@ -226,7 +251,7 @@ Add a `Part:` marker to the scene that opens each part, from the scene right-cli
 
 ### Step 3 — Add part epigraphs (optional)
 
-**Settings → Publish → Signature → Part epigraphs**. Entries pair with your markers by position; see [Part Epigraphs](#part-epigraphs).
+**Settings → Publish → PDF styles → Signature → Part epigraphs (optional)**. Entries pair with your markers by position; see [Part Epigraphs](#part-epigraphs).
 
 ### Step 4 — Add `Chapter:` markers
 
@@ -247,7 +272,7 @@ The exporter:
 4. Emits scene prose separated by ornaments inside each chapter.
 5. Hands the assembled markdown to Pandoc, which produces a PDF.
 
-Output goes to `Radial Timeline/Export/` by default. You can change the destination in **Settings → Advanced → Configuration → Export folder** — type or pick any folder inside your vault, and the chip beside the field reveals it in Obsidian's file explorer. Because exports are written through the vault, the folder must live inside the vault; to keep exports on an external drive (for example a Google Drive folder), point a sync/symlink at your chosen Export folder, or copy the generated files out after exporting.
+Output goes to `Radial Timeline/Export/` by default. You can change the destination in **Settings → Advanced → Files & logs → Export folder** — type or pick any folder inside your vault, and the chip beside the field reveals it in Obsidian's file explorer. Because exports are written through the vault, the folder must live inside the vault; to keep exports on an external drive (for example a Google Drive folder), point a sync/symlink at your chosen Export folder, or copy the generated files out after exporting.
 
 ### Minimum viable Signature manuscript
 
@@ -268,7 +293,7 @@ Templates that have the **Scene opener heading options** capability let you choo
 - **Scene number + title** — `3 — Opening Beat` (default)
 - **Title only** — `Opening Beat` (no number)
 
-Find this in **Settings → Publish → PDF Styles → [template] → +** (expand) → **Scene openers**.
+Find this in **Settings → Publish → PDF styles → [template] → Opener scene heading**.
 
 **Signature** separates scenes with ornaments. Use Basic, Standard, or Professional for labeled scene openers.
 
@@ -288,7 +313,7 @@ If you're migrating a manuscript that already carries Pandoc/LaTeX markup, this 
 
 **Removed only when the matching cleanup toggle is on:** `%%comments%%`, `%%query: author queries%%` (and the older `%%ai:` spelling), HTML comments, links (label kept), callouts, block IDs, and (PDF/Word) task-list markers. In a Word export, author queries that are kept become margin comments (see [Manuscript Export](Manuscript-Export#author-queries-as-word-comments)).
 
-**Document metadata:** `title` and `author` always come from your BookMeta note. A YAML metadata block at the top of your old manuscript is *not* forwarded — use **Settings → Publish → Advanced Pandoc** instead:
+**Document metadata:** `title` and `author` always come from your BookMeta note. A YAML metadata block at the top of your old manuscript is *not* forwarded — use **Settings → Publish → Export tools → Advanced Pandoc** instead:
 - **Custom Pandoc metadata** — extra `--metadata key: value` pairs for custom/imported templates (`lang`, `subtitle`, or any variable your template reads). The card of an [imported template](Manuscript-Export#import-your-own-latex-template) lists the ones it reads under **Fields to fill**, and links here.
 - **Custom LaTeX preamble** — raw LaTeX injected into the PDF preamble after the layout's own setup, so your `\usepackage`/`\newcommand` definitions win. This is the escape hatch for reproducing an existing Pandoc setup exactly.
 
@@ -302,7 +327,7 @@ If you're migrating a manuscript that already carries Pandoc/LaTeX markup, this 
 
 **Parts don't appear in my Signature export.** Parts emit where a scene carries a `Part:` field. Check that at least one exported scene has one, and that the value is not empty — an empty `Part:` is not a marker. If you are exporting a scene range, check a marked scene falls inside it.
 
-**I set a part but no badge appears on the timeline.** Turn on **Settings → Advanced → Configuration → Show part and chapter markers**. The markers are saved either way; that toggle only controls whether the ring displays them.
+**I set a part but no badge appears on the timeline.** Turn on **Settings → Advanced → Chapters & scene notes → Show part and chapter markers**. The markers are saved either way; that toggle only controls whether the ring displays them.
 
 **Chapter numbering is wrong.** The exporter numbers chapters by the order `Chapter:` values appear in the timeline. If a `Chapter:` value appears out of order, renumbering will reflect that. Check narrative order in [Narrative Mode](Narrative-Mode).
 

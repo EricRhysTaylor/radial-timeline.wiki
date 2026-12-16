@@ -14,7 +14,7 @@ The Welcome screen offers these starting points:
 
 The Welcome screen shows once in a new vault. Close it and an empty book opens on an empty timeline that says **Your timeline is ready**, with three empty rings waiting for your scenes and subplots. Drag a note or a block of text onto it to add a sketch or scene, or **Open Timetable** to start from an outline. The small **Welcome** link under it, or **Radial timeline: Welcome screen** in the Command Palette, brings the Welcome screen back.
 
-The timeline always shows at least three rings in Narrative and Progress. Until your book has enough subplots to fill them, the inner rings are empty placeholders; each new subplot takes one.
+The timeline always shows at least three rings in Narrative, Progress and Chronologue. Until your book has enough subplots to fill them, the inner rings are empty placeholders; each new subplot takes one.
 
 > [!TIP]
 > **Coming from Scrivener, Word, or another tool?** [Import a manuscript](Onboard-Existing-Manuscript) lets you select an export directly and review scene notes before writing them. A supplied Scrivener outline CSV determines import order; without one, numbered filenames determine it. You map exported metadata once during import. See [Scene Properties (Core + Advanced)](YAML-Frontmatter) for the full schema.
@@ -30,11 +30,11 @@ Choose a vault layout and stick with it: a single-book vault, a single vault wit
 **2. Bring in scenes.**
 
 *   *Fresh vault:* run **Radial timeline: Book designer** to generate a scaffold (acts, subplots, optional beats), or run **Radial timeline: Note create → Scene → Core scene** to start with a single scene.
-*   *Existing vault:* your scene notes should use `Class: Scene`. The main scene properties are `Act`, `Synopsis`, and `Subplot`. Chronologue uses `When` and `Duration`; Progress uses `Status` and `Publish Stage`. If your vault uses different property names, enable **Remap frontmatter field keys** under **Settings → Advanced → Configuration**.
+*   *Existing vault:* your scene notes should use `Class: Scene`. The main scene properties are `Act`, `Synopsis`, and `Subplot`. Chronologue uses `When` and `Duration`; Progress uses `Status` and `Publish Stage`. If your vault uses different property names, enable **Remap frontmatter field keys** under **Settings → Advanced → Schema & manuscript**.
 
 **3. Choose a beat system (optional).** Pick from the built-in systems (**Save the Cat**, **Hero's Journey**, **Classic Dramatic Structure**, plus podcast, video, documentary, romance, and thriller arcs) or build a **Custom** system in [Settings → Core → Story beats system](Settings-Core#story-beats-system). Use **Create beat notes** to generate beat notes, and **Repair beat notes** to realign existing ones after changes.
 
-**4. Enable AI (optional).** New installs ship with AI off. Turn it on under **Settings → AI → Enable AI LLM features** — this is required to run new [Inquiry](Inquiry) questions, [AI Pulse Triplet Analysis](AI-Pulse-Analysis), Gossamer AI analysis, and Summary scene refresh. Inquiry itself opens with AI off, so you can read saved sessions without an API key. Configure a cloud provider key or a [Local LLM](Settings-AI#local-llm), then check model readiness before running analysis.
+**4. Enable AI (optional).** New installs ship with AI off. Turn it on under **Settings → AI → Enable AI features** — this is required to run new [Inquiry](Inquiry) questions, [AI Pulse Triplet Analysis](AI-Pulse-Analysis), Gossamer AI analysis, and Summary scene refresh. Inquiry itself opens with AI off, so you can read saved sessions without an API key. Configure a cloud provider key or a [Local LLM](Settings-AI#local-llm), then check model readiness before running analysis.
 
 ---
 

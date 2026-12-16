@@ -11,6 +11,7 @@ ID: scn_00000000          # Auto-generated stable scene reference
 Class: Scene              # Type: Scene
 Act: 1                    # Act number within your configured act count
 When:                     # Optional story chronology date (YYYY-MM-DD, optionally 12:34pm; add BCE for dates before the common era)
+Time zone:                # Optional zone the When is read in (e.g., Europe/Rome, or Mars / Tharsis Gate). Empty: the Place note's zone, else the book's Home time zone
 Duration:                 # How long the scene lasts (e.g., "45 seconds", "45s", "45sec", "2 hours", "3days")
 Part:                     # Optional part marker — `true` for numeral only, or a title
 Chapter:                  # Optional chapter marker for publishing and perimeter placards
@@ -32,6 +33,8 @@ Summary Update:           # Summary scene refresh flag
 
 Book Designer and Note create generate the core scaffold above. `ID` is inserted automatically for stable scene citations, and the advanced properties editor can maintain the current core and advanced field order.
 
+New scenes get an empty `Time zone` line right after `When`. Leave it empty for a scene that happens where the book does. **Save** in the **Scene time** window fills it from **Where**. A scene without the line reads its time the same way as one with it empty, so you never need to add it to older scenes. See [Edit scene time](Scene-Time#edit-scene-time).
+
 **For multiple subplots or characters, use YAML list format:**
 ```yaml
 Subplot:
@@ -52,7 +55,7 @@ Obsidian links are supported in properties. Use the double-bracket wikilink form
 <a name="narration-keywords"></a>
 ## Narration Keywords
 
-Each book sets how it is narrated in its book details (**Settings → Core → Books**, the tag button on the book's card). The POV character is always the first name in `Character`. A scene narrated differently from its book says so in its `Narration` property:
+Each book sets how it is narrated in its book setup (**Settings → Core → Books**, the sliders button on the book's card). The POV character is always the first name in `Character`. A scene narrated differently from its book says so in its `Narration` property:
 
 ```yaml
 Character:
@@ -116,11 +119,16 @@ The advanced properties editor lets you tailor the advanced scene properties whi
 
 *   Open **Settings → Core → Scene properties** and choose **Show advanced properties editor**.
 *   Required base keys stay locked and auto-included in order.
-*   Optional keys can be drag-reordered, renamed, deleted, or added.
+*   Each property is one row: its icon, its name, its default value and a **Hover** checkbox.
+*   Click a property's icon to choose another from a grid. Type in the search box to find more icons. The arrow keys move through the grid, **Enter** picks and **Escape** closes it.
+*   Tick **Hover** to show the property in scene hovers.
+*   Drag a row by its handle to reorder it. Rename a property in its row, or remove it with the trash icon. Its hover choice follows the rename and the new order.
+*   **Chapter** is a core property: only its icon and its hover choice can change.
+*   **Add property** at the bottom adds a row. **Reset to built-in** asks before it brings back the shipped defaults.
+*   In a narrow Settings window, the default value moves under the property's name.
 *   Radial Timeline-managed maintenance only governs the core and current advanced scene-property fields.
 *   Scene-property maintenance preserves custom fields and fields from other plugins.
 *   Reordering keeps custom fields beside the managed property directly above them.
-*   Use the restore icon to revert to the shipped defaults.
 
 ## Sketch Notes (YAML)
 
@@ -190,7 +198,9 @@ Gossamer2 Justification:
 
 **In This Book** says what a beat is in your novel, where `Purpose` says what the beat does in any story. When it's filled, the beat hover opens with your line and shows the generic `Purpose` beneath it in smaller, dimmer text, and timeline search finds the beat by its words. Unfilled beats show `Purpose` alone. In Narrative mode, hold **Shift** to swap the beat labels around the outer ring to their In This Book names (a long line is cut short on the ring; the hover keeps all of it). New beat notes include the field; to add it to existing beat notes, run **Insert missing fields** from the beat properties audit in **Settings → Core → Story beats system**.
 
-Beat notes have their own **Beat properties editor** in **Settings → Core → Story beats system**. Use it to add custom keys and choose which fields appear in beat hovers. Beat properties are stored per beat system.
+Beat notes have their own **Beat properties editor** in **Settings → Core → Story beats system**. Use it to add custom keys and choose which fields appear in beat hovers. Its rows look like the [scene rows](#advanced-yaml-editor), and so do the backdrop properties rows: an icon you click to change, the name, the default value and a **Hover** checkbox. Chapter is locked, as in scene properties: it shows once, with a lock, and you can still pick its icon and **Hover**. One thing differs from the scene rows: dragging a row changes the order of the properties in new notes, not the order in the hover. **Reset to built-in** asks first and names the custom properties you would lose.
+
+Beat properties are stored per beat system.
 
 ## Backdrop Notes (YAML)
 
@@ -207,13 +217,13 @@ Backdrop notes can be extended using the **Backdrop properties editor** in Setti
 
 *   **Advanced properties editor**: In **Settings → Core → Scene properties**, choose **Show advanced properties editor** to customize advanced scene properties and hover metadata.
 *   **Beat properties editor**: Customize beat note fields and beat hover metadata.
-*   **Remap frontmatter field keys**: In **Settings -> Advanced -> Configuration**, map your existing keys to Radial Timeline keys without rewriting your files.
+*   **Remap frontmatter field keys**: In **Settings → Advanced → Schema & manuscript**, map your existing keys to Radial Timeline keys without rewriting your files.
 
 See [Scene properties](Settings-Core#scene-properties), [Configuration](Settings-Advanced#configuration), and [Story beats system](Settings-Core#story-beats-system) for configuration details.
 
 ## Remap Frontmatter Field Keys
 
-If your vault already uses different property names for scene notes, you can map them to Radial Timeline's system keys in **Settings -> Advanced -> Configuration** with **Remap frontmatter field keys**.
+If your vault already uses different property names for scene notes, you can map them to Radial Timeline's system keys in **Settings → Advanced → Schema & manuscript** with **Remap frontmatter field keys**.
 
 Example: If you use `Timeline: 2024-01-01` instead of `When: 2024-01-01`, create a mapping from `Timeline` to `When`.
 

@@ -45,6 +45,14 @@ The card now shows **Linked** and the scene's name. The marker also appears unde
 
 To point the marker at another scene, click **⋯** on the card and choose **Change linked scene**. **Unlink** takes the link away and keeps the marker.
 
+## Create a sketch for an unwritten payoff
+
+1. Click **Link scene…** on the marker’s card and choose **Create linked sketch…**.
+2. Give the sketch a title and click **Create sketch**. You return to the same spot in your draft.
+3. Open the new note from the **Linked** line on the card. When you’re ready, use **Promote to scene** and choose its **Position**. The link follows the scene onto the wheel.
+
+An unwritten sketch stays visible as **Sketch (off timeline)** on the card. If the note saves and the link needs another try, click **Retry link** to attach that sketch. [Working with sketches](Timetable#write-sketches-beside-scenes)
+
 ## See your markers on the wheel
 
 In **Whole book**, the sidebar draws your book as a small wheel above the list. Each wedge is a scene, in manuscript order.
@@ -65,6 +73,16 @@ If you change the words you marked, the card reads **Passage moved or changed.**
 2.  Click **Re-anchor to selection** on the card.
 
 The card now quotes the new passage.
+
+## When you copy a scene
+
+Each scene in a book needs its own `ID` property. Markers use it to find the scene.
+
+When you copy a scene with Obsidian's **Make a copy**, Radial Timeline gives the copy a new ID. A message names the copy, for example "“08 Rain 1” is a copy of “08 Rain”, so it now has its own ID." The original keeps its ID and its markers.
+
+A scene you copied with an earlier version may still share its ID with the original. When you add a marker there, a message names the other note. Click **Give the copy a new ID**, then add your marker again.
+
+If you renamed the copy, Radial Timeline can't tell which note came first. Add the marker in the copy, and click **Give this scene a new ID**.
 
 ## Export your markers
 
