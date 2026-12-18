@@ -41,7 +41,9 @@ With a note open that is not a scene, **This scene** reads "Open a scene to add 
 1.  Click **Link scene…** on the marker's card.
 2.  Choose a scene from the list. It holds the other scenes of the same book.
 
-The card now shows **Linked** and the scene's name. The marker also appears under **This scene** when you open that scene.
+The card now shows **Linked** and the scene's name. For links within the same book, the marker also appears under **This scene** when you open that scene.
+
+If you move the setup to another book in Saga, the sidebar and Markdown export still show the linked scene in its original book. The wheel shows positions in the current book only. If two included notes share the same ID, the sidebar leaves the link unresolved until it can identify one note.
 
 To point the marker at another scene, click **⋯** on the card and choose **Change linked scene**. **Unlink** takes the link away and keeps the marker.
 
@@ -67,7 +69,9 @@ Click a marker's number, on its card or on the wheel. Both scenes light up, a li
 
 ## When you rewrite a marked passage
 
-If you change the words you marked, the card reads **Passage moved or changed.**
+A marker can follow a quotation through changes to surrounding sentences, spacing and smart quotes. Short or repeated phrases need enough nearby text to identify the right one. If the words change or the match is uncertain, the card reads **Passage moved or changed.**
+
+You can also [repair the setup in Saga](Timetable#repair-a-setup). To do it in the Markers sidebar, follow these steps.
 
 1.  Open the source scene and select the new passage.
 2.  Click **Re-anchor to selection** on the card.
@@ -91,3 +95,19 @@ Click **⋯** at the top of the sidebar and choose **Export Markdown**. Radial T
 ## Where markers are kept
 
 Radial Timeline saves your markers in the `Radial Timeline/Markers` folder of your vault. Your scene's text and properties stay as you wrote them.
+
+## Your markers in Book Designer
+
+The first time you open your vault after updating, Radial Timeline adds a note for each existing marker in your included books. You don’t need to move anything. The original passage, sidebar annotation and any linked sketch stay in place.
+
+In the Timetable, open **Book Designer** and choose **Saga** or **Show threads**. Select a marker to see its passage and links. You can turn its note into a sketch or scene and keep writing in the same file. An existing linked sketch remains a separate note.
+
+When you mark another passage, its new note starts with your annotation as the synopsis. You can change the synopsis independently. Use **New marker** for a standalone thought.
+
+### If a note is missing
+
+Radial Timeline keeps the original marker records. If an update stops partway through, reopen the vault to let it finish. If you see a warning, keep both versions and check your sync history. A changed note will never be overwritten to complete the update.
+
+If two devices created copies of the same marker while offline, let sync finish on both devices. In Book Designer, select **Choose a copy** on one device. Choose **Keep edited copy** if one version changed. If both changed, open each title to read the full note and choose **Keep this copy** below your preferred version. The other version moves to `Radial Timeline/Book Designer/Recovered copies`. You can copy passages from there into your book. Let the repair sync before continuing on another device.
+
+If you deleted a finished marker note, restore it from your backup. Radial Timeline won’t recreate a note you’ve already developed, moved or removed.
