@@ -3,7 +3,7 @@ The Radial Timeline View is the main workspace: you work with scenes, subplots, 
 <p align="center"><img src="images/view-radialtimeline-chronologue.png" alt="Radial Timeline View in Chronologue mode" width="720"></p>
 <p align="center"><sub>Radial Timeline View — shown in Chronologue mode</sub></p>
 
-**Open**: Command palette → **`Radial timeline: Timeline open`**, or click the Radial Timeline logo icon in the ribbon.
+**Open**: Command palette → **`Radial Timeline: Timeline open`**, or click the Radial Timeline logo icon in the ribbon.
 
 ## Overview
 
@@ -104,3 +104,9 @@ The [Timetable](Timetable) opens beside the wheel from its title-bar table butto
 ## Writing Studio
 
 Click the open-book button, first in the title bar, to read the active book as one continuous text. See [Writing Studio](Writing-Studio).
+
+## Long books
+
+When a book has more scenes than its numbers have room for, the timeline shows round numbers only: every 10th at 300 scenes, every 20th at 1,000. Where space allows, each scene keeps a small mark in its [Pulse](AI-Pulse-Analysis) grade color. In a crowded act the timeline hides overlapping titles, fine borders and grade marks so you can still see the shape of the story.
+
+Point at a scene to see its number. Pause there to read the nearby titles. Move to the next title and pause again to keep reading. Sweep across the ring to move farther away. Scenes you have open, and scenes a search finds, show theirs too.
